@@ -96,3 +96,51 @@ nav{grid-area:2/1/3/3;justify-content:space-around}nav button{padding:10px 2px;g
 @media(max-width:560px){.cards{grid-template-columns:1fr;max-width:405px;margin:auto}.thumb{aspect-ratio:1.68}.art{width:82%;margin:0}.body h2{font-size:27px}.body p{margin:4px 0 12px;font-size:18px}.body .primary{font-size:19px;min-height:41px;padding:7px}.tag{right:10px;top:10px}.rays{width:.65em}.ray0{left:-.85em}.ray1{right:-.85em}.body{padding:14px}}
 @media(max-width:390px){.filters button{font-size:15px;padding:6px 9px}nav button svg{display:none}.brand{font-size:18px}h1{font-size:34px}.lesson h1{font-size:29px}.controls:has(.slider){column-gap:11px}.slider{font-size:14px}.slider output{font-size:14px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.gauss{--bg:#e8f3ff;--dot:#c7daf6}
+.card:is(:hover,:focus-visible) .goldStep{animation:completeStairs 1.9s ease-in-out infinite}
+@keyframes completeStairs{0%,100%{transform:translateY(0)}45%,60%{transform:translateY(-16px)}}
+@media(min-width:1001px){
+ .catalog.wrap{max-width:1320px}
+ .cards:has(.card:nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+ .cards:has(.card:nth-child(4)) .body h2{font-size:clamp(22px,2vw,29px)}
+ .cards:has(.card:nth-child(4)) .body p{font-size:18px;line-height:1.4}
+ .cards:has(.card:nth-child(4)) .body{padding:16px 13px}
+}
+@media(min-width:761px) and (max-width:1000px){.cards:has(.card:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr))}}
+.presets,.pairFoot,.gActions{display:flex;align-items:center;justify-content:space-between;gap:7px}
+.presets button{flex:1;background:#f5f5fc;border:1px solid var(--border);font-size:15px;padding:7px 3px;white-space:nowrap;border-radius:11px}
+.presets button:hover,.presets button[aria-pressed=true]{color:#5625be;background:#efe8ff;border-color:#976cf3}
+.gResult,.gRule{padding:12px 16px;border-radius:16px;background:#f5f2ff;border:1px solid #e4dbff;font-weight:700}
+.gResult>div:first-child{display:flex;align-items:center;justify-content:space-between}
+.gResult b,.gRule div{color:var(--brand);font-size:26px}
+.gResult div[dir]{font-size:20px;text-align:center;margin-top:4px}
+.numGrid{display:grid;gap:4px;width:min(100%,480px)}
+.numGrid button{font:700 16px/1 Arial;padding:0;border-radius:8px;min-height:clamp(28px,3.9vh,38px);background:white;border:1px solid #d8dbeb;box-shadow:0 1px 1px #1227650e}
+.numGrid.few button{min-height:54px;font-size:19px}
+.numGrid button:hover{border-color:#673bde;box-shadow:0 0 0 1px #673bde}
+.numGrid .chosen,.pairLine span:first-child,.gRows span{color:#12499a;background:#d4eaff;border:2px solid #4987eb}
+.numGrid .partner,.pairLine span:nth-child(2),.gRows .back{color:#00644d;background:#c2f5e7;border:2px solid #0aa17f}
+.numGrid .single,.pairLine span.single{color:#8d4803;background:#ffea9f;border:2px solid #ec9d10}
+.pairLine{display:flex;align-items:center;justify-content:center;gap:12px;font-size:25px;font-weight:bold}
+.pairLine span,.pairLine strong{padding:1px 9px;min-width:62px;border-radius:12px}
+.pairLine strong,.gRows strong{color:#5b24bc;background:#eee4ff;border:2px solid #9155ec}
+.pairFoot{width:min(100%,480px);font-size:16px;margin-top:8px}
+.pairFoot button:disabled{visibility:hidden}
+.gExamples{display:grid;gap:12px}.gRows{width:min(100%,480px);display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:20px 0}
+.gRows>div{display:grid;gap:5px;font-size:23px;font-weight:700}
+.gRows span,.gRows strong{border-radius:10px;padding:7px 0}
+.gRows strong{margin-top:9px;animation:gaussIn .4s backwards}
+@keyframes gaussIn{from{opacity:0;transform:translateY(-16px)}}
+.gActions .primary{flex:1;font-size:17px}
+.gDemo{gap:20px;min-height:430px}.gRule p{margin-top:8px;background:none}
+@media(max-width:1000px){.numGrid{gap:3px}.numGrid button{font-size:14px}.gResult div[dir]{font-size:17px}.presets button{font-size:14px}.pairsBoard{padding:12px}}
+@media(max-width:760px){
+ .gaussLab .controls:has(.slider){display:flex}
+ .pairsBoard{gap:5px}.numGrid{gap:2px}.numGrid button{font-size:clamp(12px,3.6vw,16px);min-height:28px;border-radius:6px}
+ .numGrid.few button{min-height:40px;font-size:16px}
+ .gRows{gap:3px;margin:8px auto}.gRows>div{font-size:18px}.gDemo{min-height:330px;gap:10px}
+ .pairLine{font-size:20px;gap:9px}.pairLine span,.pairLine strong{min-width:52px}
+ .pairFoot{margin-top:3px}.gaussLab .controls{gap:10px}.gResult{padding:9px 12px}
+ .gaussLab .slider{font-size:16px}
+}
+@media(max-width:370px){.numGrid button{font-size:11px}.numGrid .chosen,.numGrid .partner,.numGrid .single{border-width:1px}}

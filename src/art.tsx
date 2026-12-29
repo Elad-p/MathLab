@@ -28,7 +28,18 @@ export function Stack({x,n,i,h=23,w=41}){
  <circle cy={h/2+1} r={h*.22} fill={edge} opacity=".48"/></g>)}</g>
 }
 export function Art({id}){return <svg viewBox="0 0 340 238" aria-hidden="true" className="art">
- {id==='pythagoras'?<g transform="translate(140 148)"><g className="grow">
+ {id==='gauss'?<g transform="translate(47 55)">
+ <ellipse cx="123" cy="156" rx="137" ry="9" fill="#bed4fa" opacity=".5"/>
+ {Array.from({length:6},(_,i)=><g key={i} transform={'translate('+i*41+' 0)'}>
+ {Array.from({length:7},(_,j)=>{
+   const top=j<6-i
+   return <g key={j} transform={'translate(0 '+(2+j*22)+')'}><g className={top?'goldStep':''}>
+    <rect width="40" height="21" rx="4" fill={top?'#ffce43':'#569ffa'} stroke={top?'#b87309':'#155bb6'} strokeWidth="1.6"/>
+    <path d="M4 4H35" stroke="white" strokeWidth="3" opacity=".45" strokeLinecap="round"/>
+   </g></g>
+ })}
+ </g>)}</g>:
+ id==='pythagoras'?<g transform="translate(140 148)"><g className="grow">
  <GridSquare x={-54} y={-54} n={3} size={54} idx={0}/><GridSquare x={0} y={0} n={4} size={72} idx={2}/><GridSquare x={54} y={-126} n={5} size={90} idx={1} angle={36.8699}/>
  <path fill="#ffea60" stroke="#1c2544" strokeWidth="2.4" d="M0 0V-54L72 0ZM0 -10H10V0"/></g></g>:
  id==='lever'?<g transform="translate(170 148)"><ellipse cy="62" rx="131" ry="8" fill="#bc7141" opacity=".17"/><path d="M-34 63Q-39 63 -36 56L-5 4Q0 -4 5 4L36 56Q39 63 34 63Z" stroke="#aa6100" strokeWidth="2.5" fill="#ffcc21"/><path d="M-27 54L-1 10" stroke="#fff396" strokeWidth="5" strokeLinecap="round"/><g className="rock"><rect x="-151" y="-7" width="302" height="14" rx="5" fill="#19bfc3" stroke="#096879" strokeWidth="2.5"/><path d="M-147 -3H147" stroke="#82efef" strokeWidth="3"/><g transform="translate(0 -7)"><Weight x={-76}/><Weight x={116} scale={.67} blue/></g></g></g>:

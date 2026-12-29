@@ -96,6 +96,54 @@ nav{grid-area:2/1/3/3;justify-content:space-around}nav button{padding:10px 2px;g
 @media(max-width:560px){.cards{grid-template-columns:1fr;max-width:405px;margin:auto}.thumb{aspect-ratio:1.68}.art{width:82%;margin:0}.body h2{font-size:27px}.body p{margin:4px 0 12px;font-size:18px}.body .primary{font-size:19px;min-height:41px;padding:7px}.tag{right:10px;top:10px}.rays{width:.65em}.ray0{left:-.85em}.ray1{right:-.85em}.body{padding:14px}}
 @media(max-width:390px){.filters button{font-size:15px;padding:6px 9px}nav button svg{display:none}.brand{font-size:18px}h1{font-size:34px}.lesson h1{font-size:29px}.controls:has(.slider){column-gap:11px}.slider{font-size:14px}.slider output{font-size:14px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.gauss{--bg:#e8f3ff;--dot:#c7daf6}
+.card:is(:hover,:focus-visible) .goldStep{animation:completeStairs 1.9s ease-in-out infinite}
+@keyframes completeStairs{0%,100%{transform:translateY(0)}45%,60%{transform:translateY(-16px)}}
+@media(min-width:1001px){
+ .catalog.wrap{max-width:1320px}
+ .cards:has(.card:nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+ .cards:has(.card:nth-child(4)) .body h2{font-size:clamp(22px,2vw,29px)}
+ .cards:has(.card:nth-child(4)) .body p{font-size:18px;line-height:1.4}
+ .cards:has(.card:nth-child(4)) .body{padding:16px 13px}
+}
+@media(min-width:761px) and (max-width:1000px){.cards:has(.card:nth-child(4)){grid-template-columns:repeat(2,minmax(0,1fr))}}
+.presets,.pairFoot,.gActions{display:flex;align-items:center;justify-content:space-between;gap:7px}
+.presets button{flex:1;background:#f5f5fc;border:1px solid var(--border);font-size:15px;padding:7px 3px;white-space:nowrap;border-radius:11px}
+.presets button:hover,.presets button[aria-pressed=true]{color:#5625be;background:#efe8ff;border-color:#976cf3}
+.gResult,.gRule{padding:12px 16px;border-radius:16px;background:#f5f2ff;border:1px solid #e4dbff;font-weight:700}
+.gResult>div:first-child{display:flex;align-items:center;justify-content:space-between}
+.gResult b,.gRule div{color:var(--brand);font-size:26px}
+.gResult div[dir]{font-size:20px;text-align:center;margin-top:4px}
+.numGrid{display:grid;gap:4px;width:min(100%,480px)}
+.numGrid button{font:700 16px/1 Arial;padding:0;border-radius:8px;min-height:clamp(28px,3.9vh,38px);background:white;border:1px solid #d8dbeb;box-shadow:0 1px 1px #1227650e}
+.numGrid.few button{min-height:54px;font-size:19px}
+.numGrid button:hover{border-color:#673bde;box-shadow:0 0 0 1px #673bde}
+.numGrid .chosen,.pairLine span:first-child,.gRows span{color:#12499a;background:#d4eaff;border:2px solid #4987eb}
+.numGrid .partner,.pairLine span:nth-child(2),.gRows .back{color:#00644d;background:#c2f5e7;border:2px solid #0aa17f}
+.numGrid .single,.pairLine span.single{color:#8d4803;background:#ffea9f;border:2px solid #ec9d10}
+.pairLine{display:flex;align-items:center;justify-content:center;gap:12px;font-size:25px;font-weight:bold}
+.pairLine span,.pairLine strong{padding:1px 9px;min-width:62px;border-radius:12px}
+.pairLine strong,.gRows strong{color:#5b24bc;background:#eee4ff;border:2px solid #9155ec}
+.pairFoot{width:min(100%,480px);font-size:16px;margin-top:8px}
+.pairFoot button:disabled{visibility:hidden}
+.gExamples{display:grid;gap:12px}.gRows{width:min(100%,480px);display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:20px 0}
+.gRows>div{display:grid;gap:5px;font-size:23px;font-weight:700}
+.gRows span,.gRows strong{border-radius:10px;padding:7px 0}
+.gRows strong{margin-top:9px;animation:gaussIn .4s backwards}
+@keyframes gaussIn{from{opacity:0;transform:translateY(-16px)}}
+.gActions .primary{flex:1;font-size:17px}
+.gDemo{gap:20px;min-height:430px}.gRule p{margin-top:8px;background:none}
+@media(max-width:1000px){.numGrid{gap:3px}.numGrid button{font-size:14px}.gResult div[dir]{font-size:17px}.presets button{font-size:14px}.pairsBoard{padding:12px}}
+@media(max-width:760px){
+ .gaussLab .controls:has(.slider){display:flex}
+ .pairsBoard{gap:5px}.numGrid{gap:2px}.numGrid button{font-size:clamp(12px,3.6vw,16px);min-height:28px;border-radius:6px}
+ .numGrid.few button{min-height:40px;font-size:16px}
+ .gRows{gap:3px;margin:8px auto}.gRows>div{font-size:18px}.gDemo{min-height:330px;gap:10px}
+ .pairLine{font-size:20px;gap:9px}.pairLine span,.pairLine strong{min-width:52px}
+ .pairFoot{margin-top:3px}.gaussLab .controls{gap:10px}.gResult{padding:9px 12px}
+ .gaussLab .slider{font-size:16px}
+}
+@media(max-width:370px){.numGrid button{font-size:11px}.numGrid .chosen,.numGrid .partner,.numGrid .single{border-width:1px}}
 </style></head><body style="margin:0"><div id="root"></div><script>(()=>{/*This distribution includes React, React DOM and Scheduler (MIT).
 Copyright (c) Meta Platforms, Inc. and affiliates.
 Copyright (c) Facebook, Inc. and its affiliates.
@@ -181,28 +229,234 @@ function Stack({ x, n, i, h = 23, w = 41 }) {
             react_1.default.createElement("circle", { cy: h / 2 + 1, r: h * .22, fill: edge, opacity: ".48" }))));
 }
 function Art({ id }) {
-    return react_1.default.createElement("svg", { viewBox: "0 0 340 238", "aria-hidden": "true", className: "art" }, id === 'pythagoras' ? react_1.default.createElement("g", { transform: "translate(140 148)" },
-        react_1.default.createElement("g", { className: "grow" },
-            react_1.default.createElement(GridSquare, { x: -54, y: -54, n: 3, size: 54, idx: 0 }),
-            react_1.default.createElement(GridSquare, { x: 0, y: 0, n: 4, size: 72, idx: 2 }),
-            react_1.default.createElement(GridSquare, { x: 54, y: -126, n: 5, size: 90, idx: 1, angle: 36.8699 }),
-            react_1.default.createElement("path", { fill: "#ffea60", stroke: "#1c2544", strokeWidth: "2.4", d: "M0 0V-54L72 0ZM0 -10H10V0" }))) :
-        id === 'lever' ? react_1.default.createElement("g", { transform: "translate(170 148)" },
-            react_1.default.createElement("ellipse", { cy: "62", rx: "131", ry: "8", fill: "#bc7141", opacity: ".17" }),
-            react_1.default.createElement("path", { d: "M-34 63Q-39 63 -36 56L-5 4Q0 -4 5 4L36 56Q39 63 34 63Z", stroke: "#aa6100", strokeWidth: "2.5", fill: "#ffcc21" }),
-            react_1.default.createElement("path", { d: "M-27 54L-1 10", stroke: "#fff396", strokeWidth: "5", strokeLinecap: "round" }),
-            react_1.default.createElement("g", { className: "rock" },
-                react_1.default.createElement("rect", { x: "-151", y: "-7", width: "302", height: "14", rx: "5", fill: "#19bfc3", stroke: "#096879", strokeWidth: "2.5" }),
-                react_1.default.createElement("path", { d: "M-147 -3H147", stroke: "#82efef", strokeWidth: "3" }),
-                react_1.default.createElement("g", { transform: "translate(0 -7)" },
-                    react_1.default.createElement(Weight, { x: -76 }),
-                    react_1.default.createElement(Weight, { x: 116, scale: .67, blue: true })))) :
-            react_1.default.createElement("g", { transform: "translate(0 212)" },
-                react_1.default.createElement("ellipse", { rx: "145", ry: "8", cx: "170", fill: "#18846b", opacity: ".14" }),
-                [2, 4, 1, 6, 2].map((n, i) => react_1.default.createElement("g", { className: 'bounce s' + i, key: i, style: { animationDelay: i * .065 + 's' } },
-                    react_1.default.createElement(Stack, { i: i, x: 50 + i * 60, h: 25, n: n }))),
-                react_1.default.createElement("path", { d: "M19 -75H321", stroke: "#7326d2", strokeWidth: "3.5", strokeDasharray: "9 9", strokeLinecap: "round" })));
+    return react_1.default.createElement("svg", { viewBox: "0 0 340 238", "aria-hidden": "true", className: "art" }, id === 'gauss' ? react_1.default.createElement("g", { transform: "translate(47 55)" },
+        react_1.default.createElement("ellipse", { cx: "123", cy: "156", rx: "137", ry: "9", fill: "#bed4fa", opacity: ".5" }),
+        Array.from({ length: 6 }, (_, i) => react_1.default.createElement("g", { key: i, transform: 'translate(' + i * 41 + ' 0)' }, Array.from({ length: 7 }, (_, j) => {
+            const top = j < 6 - i;
+            return react_1.default.createElement("g", { key: j, transform: 'translate(0 ' + (2 + j * 22) + ')' },
+                react_1.default.createElement("g", { className: top ? 'goldStep' : '' },
+                    react_1.default.createElement("rect", { width: "40", height: "21", rx: "4", fill: top ? '#ffce43' : '#569ffa', stroke: top ? '#b87309' : '#155bb6', strokeWidth: "1.6" }),
+                    react_1.default.createElement("path", { d: "M4 4H35", stroke: "white", strokeWidth: "3", opacity: ".45", strokeLinecap: "round" })));
+        })))) :
+        id === 'pythagoras' ? react_1.default.createElement("g", { transform: "translate(140 148)" },
+            react_1.default.createElement("g", { className: "grow" },
+                react_1.default.createElement(GridSquare, { x: -54, y: -54, n: 3, size: 54, idx: 0 }),
+                react_1.default.createElement(GridSquare, { x: 0, y: 0, n: 4, size: 72, idx: 2 }),
+                react_1.default.createElement(GridSquare, { x: 54, y: -126, n: 5, size: 90, idx: 1, angle: 36.8699 }),
+                react_1.default.createElement("path", { fill: "#ffea60", stroke: "#1c2544", strokeWidth: "2.4", d: "M0 0V-54L72 0ZM0 -10H10V0" }))) :
+            id === 'lever' ? react_1.default.createElement("g", { transform: "translate(170 148)" },
+                react_1.default.createElement("ellipse", { cy: "62", rx: "131", ry: "8", fill: "#bc7141", opacity: ".17" }),
+                react_1.default.createElement("path", { d: "M-34 63Q-39 63 -36 56L-5 4Q0 -4 5 4L36 56Q39 63 34 63Z", stroke: "#aa6100", strokeWidth: "2.5", fill: "#ffcc21" }),
+                react_1.default.createElement("path", { d: "M-27 54L-1 10", stroke: "#fff396", strokeWidth: "5", strokeLinecap: "round" }),
+                react_1.default.createElement("g", { className: "rock" },
+                    react_1.default.createElement("rect", { x: "-151", y: "-7", width: "302", height: "14", rx: "5", fill: "#19bfc3", stroke: "#096879", strokeWidth: "2.5" }),
+                    react_1.default.createElement("path", { d: "M-147 -3H147", stroke: "#82efef", strokeWidth: "3" }),
+                    react_1.default.createElement("g", { transform: "translate(0 -7)" },
+                        react_1.default.createElement(Weight, { x: -76 }),
+                        react_1.default.createElement(Weight, { x: 116, scale: .67, blue: true })))) :
+                react_1.default.createElement("g", { transform: "translate(0 212)" },
+                    react_1.default.createElement("ellipse", { rx: "145", ry: "8", cx: "170", fill: "#18846b", opacity: ".14" }),
+                    [2, 4, 1, 6, 2].map((n, i) => react_1.default.createElement("g", { className: 'bounce s' + i, key: i, style: { animationDelay: i * .065 + 's' } },
+                        react_1.default.createElement(Stack, { i: i, x: 50 + i * 60, h: 25, n: n }))),
+                    react_1.default.createElement("path", { d: "M19 -75H321", stroke: "#7326d2", strokeWidth: "3.5", strokeDasharray: "9 9", strokeLinecap: "round" })));
 }
+
+};
+modules["./gauss"]=function(exports,require){
+"use strict";
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.gauss = void 0;
+exports.seriesInfo = seriesInfo;
+const react_1 = __importStar(require("react"));
+const shared_1 = require("./shared");
+function seriesInfo(first, step, count) {
+    const last = first + (count - 1) * step;
+    const pair = first + last;
+    const pairs = Math.floor(count / 2);
+    const middle = count % 2 ? pair / 2 : 0;
+    return { last, pair, pairs, middle, sum: count * pair / 2 };
+}
+const presets = [[1, 1, 100], [1, 1, 10], [2, 3, 7]];
+const number = (n) => n.toLocaleString('en-US');
+function Explore() {
+    const [[first, step, count], update] = (0, react_1.useState)(presets[0]);
+    const [selected, select] = (0, react_1.useState)(0);
+    const [help, show] = (0, react_1.useState)(false);
+    const { last, pair, pairs, middle, sum } = seriesInfo(first, step, count);
+    const other = count - 1 - selected;
+    const value = (i) => first + step * i;
+    const change = (v) => { update(v); select(0); };
+    const cols = count <= 5 ? count : count <= 20 ? Math.ceil(count / 2) : Math.ceil(Math.sqrt(count));
+    const classic = first === 1 && step === 1 && count === 100;
+    return react_1.default.createElement("div", { className: "panel split gaussLab" },
+        react_1.default.createElement("div", { className: "controls" },
+            react_1.default.createElement("div", { className: "between" },
+                react_1.default.createElement("h2", null, "\u05D1\u05D5\u05E0\u05D9\u05DD \u05E1\u05D3\u05E8\u05D4"),
+                react_1.default.createElement(shared_1.Reset, { run: () => change(presets[0]) })),
+            react_1.default.createElement("div", { className: "presets" }, ['גאוס עד 100', 'עד 10', '7 בקפיצות'].map((label, i) => react_1.default.createElement("button", { key: label, "aria-pressed": presets[i].join() === [first, step, count].join(), onClick: () => change(presets[i]) }, label))),
+            react_1.default.createElement(shared_1.Slider, { name: "\u05D4\u05DE\u05E1\u05E4\u05E8 \u05D4\u05E8\u05D0\u05E9\u05D5\u05DF", v: first, set: v => change([v, step, count]) }),
+            react_1.default.createElement(shared_1.Slider, { name: "\u05D2\u05D5\u05D3\u05DC \u05D4\u05E7\u05E4\u05D9\u05E6\u05D4", v: step, color: "green", max: 9, set: v => change([first, v, count]) }),
+            react_1.default.createElement(shared_1.Slider, { name: "\u05DB\u05DE\u05D4 \u05DE\u05E1\u05E4\u05E8\u05D9\u05DD \u05D9\u05E9?", min: 2, max: 100, v: count, color: "gold", set: v => change([first, step, v]) }),
+            react_1.default.createElement("div", { className: "gResult", "aria-live": "polite" },
+                react_1.default.createElement("div", null,
+                    "\u05E1\u05DB\u05D5\u05DD \u05D4\u05E1\u05D3\u05E8\u05D4 ",
+                    react_1.default.createElement("b", { dir: "ltr" }, number(sum))),
+                react_1.default.createElement("div", { dir: "ltr" },
+                    "(",
+                    first,
+                    " + ",
+                    last,
+                    ") \u00D7 ",
+                    count,
+                    " \u00F7 2 = ",
+                    number(sum))),
+            react_1.default.createElement("button", { className: "primary", onClick: () => show(true) },
+                "\u05D0\u05D9\u05DA \u05D4\u05D2\u05E2\u05E0\u05D5 \u05DC\u05BE",
+                number(sum),
+                "?")),
+        react_1.default.createElement("div", { className: "board pairsBoard" },
+            react_1.default.createElement("div", { className: "pairLine", dir: "ltr", "aria-live": "polite" }, selected === other ?
+                react_1.default.createElement("span", { className: "single" }, value(selected)) :
+                react_1.default.createElement(react_1.default.Fragment, null,
+                    react_1.default.createElement("span", null, value(selected)),
+                    " + ",
+                    react_1.default.createElement("span", null, value(other)),
+                    " = ",
+                    react_1.default.createElement("strong", null, pair))),
+            react_1.default.createElement("p", null, selected === other ? 'זה האיבר האמצעי. מוסיפים אותו פעם אחת.' : 'בחרו מספר וגלו עם מי הוא מתחבר מהקצה השני.'),
+            react_1.default.createElement("div", { className: 'numGrid ' + (count <= 20 ? 'few' : ''), dir: "ltr", style: { gridTemplateColumns: 'repeat(' + cols + ', minmax(0, 1fr))' } }, Array.from({ length: count }, (_, i) => react_1.default.createElement("button", { key: i, className: i === selected && i === other ? 'single' : i === selected ? 'chosen' : i === other ? 'partner' : '', "aria-label": String(value(i)), "aria-pressed": selected === i, onClick: () => select(i) }, value(i)))),
+            react_1.default.createElement("div", { className: "pairFoot" },
+                react_1.default.createElement("b", null,
+                    pairs === 1 ? 'זוג אחד' : pairs + ' זוגות',
+                    middle ? ' ועוד ' + middle + ' באמצע' : ''),
+                react_1.default.createElement("button", { className: "soft small", onClick: () => select((Math.min(other, selected) + 1) % Math.ceil(count / 2)), disabled: count === 2 }, Math.min(selected, other) === Math.ceil(count / 2) - 1 ? 'חזרה לקצוות' : middle && Math.min(selected, other) === pairs - 1 ? 'מה נשאר?' : 'הזוג הבא'))),
+        help && react_1.default.createElement(shared_1.Modal, { title: "\u05D4\u05D8\u05E8\u05D9\u05E7 \u05E9\u05DC \u05D2\u05D0\u05D5\u05E1", close: () => show(false) },
+            react_1.default.createElement("p", null, classic ? 'בגרסה המפורסמת של הסיפור, המורה ביקש מגאוס הקטן לחבר את כל המספרים מ־1 עד 100. גאוס מצא קיצור דרך!' : 'נשתמש בשיטה של גאוס עם המספרים שבחרתם.'),
+            react_1.default.createElement("h3", null, "\u05DE\u05D7\u05D1\u05E8\u05D9\u05DD \u05DE\u05D4\u05E7\u05E6\u05D5\u05D5\u05EA \u05E4\u05E0\u05D9\u05DE\u05D4"),
+            react_1.default.createElement("div", { dir: "ltr", className: "math" },
+                first,
+                " + ",
+                last,
+                " = ",
+                pair,
+                pairs > 1 && react_1.default.createElement(react_1.default.Fragment, null,
+                    react_1.default.createElement("br", null),
+                    first + step,
+                    " + ",
+                    last - step,
+                    " = ",
+                    pair)),
+            react_1.default.createElement("p", null,
+                "\u05D1\u05DB\u05DC \u05E6\u05E2\u05D3 \u05D4\u05DE\u05E1\u05E4\u05E8 \u05D4\u05E8\u05D0\u05E9\u05D5\u05DF \u05D2\u05D3\u05DC \u05D1\u05BE",
+                step,
+                " \u05D5\u05D4\u05D0\u05D7\u05E8\u05D5\u05DF \u05E7\u05D8\u05DF \u05D1\u05BE",
+                step,
+                ". \u05D4\u05E1\u05DB\u05D5\u05DD \u05E0\u05E9\u05D0\u05E8 ",
+                pair,
+                "."),
+            react_1.default.createElement("h3", null, "\u05E1\u05D5\u05E4\u05E8\u05D9\u05DD \u05D0\u05EA \u05D4\u05D6\u05D5\u05D2\u05D5\u05EA"),
+            react_1.default.createElement("p", null,
+                "\u05DE\u05EA\u05D5\u05DA ",
+                count,
+                " \u05DE\u05E1\u05E4\u05E8\u05D9\u05DD \u05E7\u05D9\u05D1\u05DC\u05E0\u05D5 ",
+                pairs === 1 ? 'זוג אחד' : pairs + ' זוגות',
+                ".",
+                middle ? ' נשאר המספר ' + middle + ' באמצע. נוסיף אותו פעם אחת.' : ''),
+            react_1.default.createElement("div", { className: "math", dir: "ltr" },
+                pairs,
+                " \u00D7 ",
+                pair,
+                middle ? ' + ' + middle : '',
+                " = ",
+                number(sum)),
+            react_1.default.createElement("p", null, "\u05D1\u05DC\u05E9\u05D5\u05E0\u05D9\u05EA \u05F4\u05DC\u05DE\u05D4 \u05D6\u05D4 \u05E2\u05D5\u05D1\u05D3?\u05F4 \u05D0\u05E4\u05E9\u05E8 \u05DC\u05D2\u05DC\u05D5\u05EA \u05D0\u05D9\u05DA \u05DC\u05D7\u05E9\u05D1 \u05D2\u05DD \u05D1\u05DC\u05D9 \u05DC\u05E1\u05E4\u05D5\u05E8 \u05D6\u05D5\u05D2\u05D5\u05EA.")));
+}
+function Explain() {
+    const [phase, go] = (0, react_1.useState)(0);
+    const row = [1, 2, 3, 4, 5, 6, 7];
+    const titles = ['החידה של גאוס', 'רושמים פעמיים', 'מחברים מלמעלה למטה', 'מחלקים בשתיים'];
+    const explanation = [
+        'לפי הסיפור, המורה ביקש לחבר את המספרים מ־1 עד 100. גאוס הבחין שהראשון והאחרון נותנים 101, וכך גם השני והלפני אחרון. יש 50 זוגות כאלה!',
+        'אבל מה אם יש מספר באמצע בלי בן זוג? ניקח סדרה של שבעה מספרים ונכתוב אותה שוב בסדר הפוך. הסכום של כל שורה זהה.',
+        'בכל עמודה קיבלנו 8. אפילו המספר 4 שבאמצע קיבל בן זוג בשורה השנייה. יש 7 עמודות ולכן הסכום של שתי השורות הוא 56.',
+        'ספרנו כל מספר פעמיים, ולכן נחלק את התוצאה בשתיים. זה עובד בכל סדרה עם קפיצה קבועה, גם כשהקפיצה גדולה מ־1.'
+    ];
+    return react_1.default.createElement("div", { className: "panel split gaussLab" },
+        react_1.default.createElement("div", { className: "controls" },
+            react_1.default.createElement("h2", null, titles[phase]),
+            react_1.default.createElement("p", { "aria-live": "polite" }, explanation[phase]),
+            react_1.default.createElement("div", { className: "math" }, ['50 × 101 = 5,050', '1 + 2 + 3 + 4 + 5 + 6 + 7', '7 × 8 = 56', '56 ÷ 2 = 28'][phase]),
+            react_1.default.createElement("div", { className: "gActions" },
+                phase > 0 && react_1.default.createElement("button", { className: "soft", onClick: () => go(phase - 1) }, "\u05D4\u05E7\u05D5\u05D3\u05DD"),
+                react_1.default.createElement("button", { className: "primary", onClick: () => go((phase + 1) % 4) }, ['ומה אם יש 7 מספרים?', 'חברו את העמודות', 'מצאו סכום של שורה אחת', 'בחזרה לסיפור'][phase]))),
+        react_1.default.createElement("div", { className: "board gDemo" }, phase === 0 ? react_1.default.createElement(react_1.default.Fragment, null,
+            react_1.default.createElement("h2", null, "\u05DE\u05D4 \u05D4\u05E1\u05DB\u05D5\u05DD \u05DE\u05BE1 \u05E2\u05D3 100?"),
+            react_1.default.createElement("div", { className: "gExamples", dir: "ltr" }, [1, 2, 3, 0, 50].map((v, i) => v ? react_1.default.createElement("div", { key: i, className: "pairLine" },
+                react_1.default.createElement("span", null, v),
+                " + ",
+                react_1.default.createElement("span", null, 101 - v),
+                " = ",
+                react_1.default.createElement("strong", null, "101")) : react_1.default.createElement("b", { key: i }, "\u22EE"))),
+            react_1.default.createElement("p", null, "\u05DB\u05E9\u05D4\u05D6\u05D5\u05D2 \u05D4\u05D0\u05D7\u05E8\u05D5\u05DF \u05D4\u05D5\u05D0 50 \u05D5\u05BE51, \u05DB\u05DC \u05D4\u05DE\u05E1\u05E4\u05E8\u05D9\u05DD \u05DB\u05D1\u05E8 \u05D4\u05E9\u05EA\u05EA\u05E4\u05D5.")) :
+            react_1.default.createElement(react_1.default.Fragment, null,
+                react_1.default.createElement("h2", null, "\u05E9\u05EA\u05D9 \u05E9\u05D5\u05E8\u05D5\u05EA, \u05D0\u05D5\u05EA\u05D5 \u05E1\u05DB\u05D5\u05DD"),
+                react_1.default.createElement("div", { className: "gRows", dir: "ltr" }, row.map(x => react_1.default.createElement("div", { key: x },
+                    react_1.default.createElement("span", null, x),
+                    react_1.default.createElement("b", null, "+"),
+                    react_1.default.createElement("span", { className: "back" }, 8 - x),
+                    phase >= 2 && react_1.default.createElement("strong", { style: { animationDelay: x * .06 + 's' } }, "8")))),
+                phase === 3 ? react_1.default.createElement("div", { className: "gRule" },
+                    react_1.default.createElement("b", null, "\u05D4\u05E0\u05D5\u05E1\u05D7\u05D4 \u05DC\u05E1\u05DB\u05D5\u05DD \u05E1\u05D3\u05E8\u05D4 \u05D7\u05E9\u05D1\u05D5\u05E0\u05D9\u05EA"),
+                    react_1.default.createElement("div", { dir: "ltr" }, "S\u2099 = n \u00D7 (a\u2081 + a\u2099) \u00F7 2"),
+                    react_1.default.createElement("p", null, "\u05DE\u05D7\u05D1\u05E8\u05D9\u05DD \u05D0\u05EA \u05D4\u05D0\u05D9\u05D1\u05E8 \u05D4\u05E8\u05D0\u05E9\u05D5\u05DF \u05D5\u05D4\u05D0\u05D7\u05E8\u05D5\u05DF, \u05DE\u05DB\u05E4\u05D9\u05DC\u05D9\u05DD \u05D1\u05DE\u05E1\u05E4\u05E8 \u05D4\u05D0\u05D9\u05D1\u05E8\u05D9\u05DD \u05D5\u05DE\u05D7\u05DC\u05E7\u05D9\u05DD \u05D1\u05E9\u05EA\u05D9\u05D9\u05DD.")) : react_1.default.createElement("p", null, phase === 1 ? 'נסו לנחש מה יהיה הסכום בכל עמודה.' : 'גם באמצע מתקבל אותו סכום!'))));
+}
+exports.gauss = {
+    id: 'gauss', title: 'סכום סדרה חשבונית', category: 'מתמטיקה', hook: 'איך גאוס חיבר את כל המספרים עד 100?',
+    intro: 'בסדרה חשבונית הקפיצה בין כל שני מספרים סמוכים קבועה. מה מגלים כשמחברים מהקצוות?',
+    Explore, Explain,
+    terms: [['סדרה חשבונית', 'רשימת מספרים שבה ההפרש בין כל איבר לאיבר שלפניו קבוע.'], ['איבר', 'מספר אחד בסדרה. האיבר הראשון מסומן ב־a₁ והאחרון ב־aₙ.'], ['הפרש', 'הקפיצה הקבועה מאיבר לאיבר. למשל, מ־2 ל־5 ומ־5 ל־8 הקפיצה היא 3.'], ['מספר האיברים', 'כמה מספרים יש בסדרה. מסמנים אותו באות n.'], ['סכום הסדרה', 'התוצאה כשמחברים את כל האיברים. הסימון הוא Sₙ.']],
+    questions: [
+        { title: 'מה גודל הקפיצה בסדרה?', picture: react_1.default.createElement("div", { className: "math" }, "3, 7, 11, 15, 19"), options: ['3', '4', '5', '7'], correct: 1, hint: 'חשבו כמה מוסיפים ל־3 כדי לקבל 7.', why: 'מוסיפים 4 בכל צעד.' },
+        { title: 'בחידה של גאוס, מי בן הזוג של 17 בסדרה מ־1 עד 100?', options: ['83', '84', '85', '93'], correct: 1, hint: 'כל זוג צריך להגיע ל־101. כמה חסר ל־17?', why: '17 ועוד 84 הם 101.' },
+        { title: 'כמה זוגות יש כשמחברים מהקצוות את המספרים מ־1 עד 100?', options: ['100', '101', '50', '49'], correct: 2, hint: 'בכל זוג שני מספרים שונים.', why: '100 מספרים מתחלקים ל־50 זוגות.' },
+        { title: 'מה הסכום של כל המספרים מ־1 עד 100?', options: ['5,000', '10,100', '100', '5,050'], correct: 3, hint: 'הכפילו את מספר הזוגות בסכום של זוג אחד.', why: '50 פעמים 101 הם 5,050.' },
+        { title: 'מה הסכום של הסדרה הזאת?', picture: react_1.default.createElement("div", { className: "math" }, "2, 5, 8, 11, 14"), options: ['32', '40', '48', '80'], correct: 1, hint: 'שני הזוגות נותנים 16 כל אחד. אל תשכחו את המספר שבאמצע.', why: '16 ועוד 16 ועוד 8 הם 40.' },
+        { title: 'המספר הראשון הוא 4, האחרון הוא 22 ויש 7 איברים בסדרה חשבונית. מה הסכום?', options: ['91', '182', '78', '26'], correct: 0, hint: 'חברו 4 ו־22, הכפילו ב־7 וחלקו בשתיים.', why: 'סכום הקצוות הוא 26. מכפילים ב־7 ומחלקים בשתיים כדי לקבל 91.' }
+    ]
+};
 
 };
 modules["./lever"]=function(exports,require){
@@ -350,8 +604,9 @@ const art_1 = require("./art");
 const pythagoras_1 = require("./pythagoras");
 const lever_1 = require("./lever");
 const stats_1 = require("./stats");
+const gauss_1 = require("./gauss");
 require("./style.css");
-const labs = [pythagoras_1.pythagoras, lever_1.lever, stats_1.stats];
+const labs = [pythagoras_1.pythagoras, lever_1.lever, stats_1.stats, gauss_1.gauss];
 const tabs = ['חוקרים', 'למה זה עובד?', 'מתרגלים'], paths = ['explore', 'explain', 'practice'];
 function App() {
     const [legs, setLegs] = react_1.default.useState([3, 4]);

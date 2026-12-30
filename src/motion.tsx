@@ -51,10 +51,10 @@ function Explore(){
   <div className="between"><h2>מה נחשב?</h2><Reset run={()=>{stop();notify(false);set(defaults);choose(0)}}/></div>
   <div className="presets">{names.map((name,i)=><button key={i} aria-pressed={mode===i} onClick={()=>switchMode(i)}>{name}</button>)}</div>
   {resetTrip&&<p className="fine" role="status">התוצאה הקודמת לא מתאימה לערכי המחוון החדש, אז חזרנו לנסיעה לדוגמה.</p>}
-  {names.map((name,i)=>i!==mode&&<Slider key={i} name={name} unit={units[i]} min={mins[i]} max={maxs[i]} step={steps[i]} color={['blue','coral','green'][i]} v={trip[i]} set={val=>{stop();notify(false);set(inputs.map((x,j)=>i===j?val:x))}}/>)}
+  {names.map((name,i)=>i!==mode&&<Slider key={i} name={name} unit={i===2&&trip[i]===1?'שעה':units[i]} min={mins[i]} max={maxs[i]} step={steps[i]} color={['blue','coral','green'][i]} v={trip[i]} set={val=>{stop();notify(false);set(inputs.map((x,j)=>i===j?val:x))}}/>)}
   <div className="gResult" aria-live="polite">
    <div>{rules[mode]}</div>
-   <div dir="ltr">{mode===0?v+' × '+t:d+' ÷ '+(mode===1?t:v)} {sign} <b>{fmt(result)}</b> <bdi dir="rtl">{units[mode]}</bdi></div>
+   <div dir="ltr">{mode===0?v+' × '+t:d+' ÷ '+(mode===1?t:v)} {sign} <b>{fmt(result)}</b> <bdi dir="rtl">{mode===2&&result===1?'שעה':units[mode]}</bdi></div>
   </div>
   <p>{['בכל שעה עוברים '+v+' ק״מ. מה יקרה לדרך אם נכפיל את זמן הנסיעה?','מחלקים את הדרך שווה בשווה בין שעות הנסיעה. מה יקרה למהירות הדרושה אם נקצר את הזמן?','כמה פעמים נכנסת הדרך שעוברים בשעה אחת בתוך הדרך כולה? נסו להכפיל את המהירות.'][mode]}</p>
  </div>

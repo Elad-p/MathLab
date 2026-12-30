@@ -12,8 +12,8 @@ export function Icon({n}:{n:string}){
  }
  return <svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" stroke="currentColor" fill="none" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d={icons[n]}/></svg>
 }
-export function Slider({name,min=1,max=10,v,set,color='blue',unit=''}:{name:string,min?:number,max?:number,v:number,set:(n:number)=>void,color?:string,unit?:string}){
- return <label className={'slider '+color}><b>{name}</b><output>{v} {unit}</output><input type="range" dir="ltr" aria-label={name} min={min} max={max} value={v} onChange={e=>set(+e.target.value)} style={{'--p':100*(v-min)/(max-min)+'%'} as React.CSSProperties}/></label>
+export function Slider({name,min=1,max=10,step=1,v,set,color='blue',unit=''}:{name:string,min?:number,max?:number,step?:number,v:number,set:(n:number)=>void,color?:string,unit?:string}){
+ return <label className={'slider '+color}><b>{name}</b><output>{v} {unit}</output><input type="range" dir="ltr" aria-label={name} min={min} max={max} step={step} value={v} onChange={e=>set(+e.target.value)} style={{'--p':100*(v-min)/(max-min)+'%'} as React.CSSProperties}/></label>
 }
 export function Reset({run}){return <button className="soft small" onClick={run}><Icon n="reset"/>איפוס</button>}
 export function Modal({title,close,children}){

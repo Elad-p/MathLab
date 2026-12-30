@@ -6,8 +6,10 @@ import {pythagoras} from './pythagoras'
 import {lever} from './lever'
 import {stats} from './stats'
 import {gauss} from './gauss'
+import {density} from './density'
+import {motion} from './motion'
 import './style.css'
-const labs:Lab[]=[pythagoras,lever,stats,gauss]
+const labs:Lab[]=[pythagoras,lever,stats,gauss,density,motion]
 const tabs=['חוקרים','למה זה עובד?','מתרגלים'], paths=['explore','explain','practice']
 function App(){
  const [legs,setLegs]=React.useState([3,4])

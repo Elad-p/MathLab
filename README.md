@@ -1,4 +1,4 @@
-# מעבדת החשבון · גרסה 1.1
+# מעבדת החשבון · גרסה 1.2
 
 ## שימוש משפחתי
 
@@ -39,3 +39,8 @@ Install Node.js 22.12+ or 24 and npm. Run the following commands from the extrac
 The publishing source is the docs folder on main. Run `node build.cjs` after changing the application. This generates identical standalone HTML files in dist and docs. Check the result and commit the source with both generated files and docs/.nojekyll. GitHub Pages publishes the committed docs folder. The separate Vite build does not refresh docs.
 
 The public site contains only the browser application. Do not place private information or credentials in the project or its published files.
+
+## מעבדות הפיזיקה בגרסה 1.2
+
+* צפיפות וציפה (#density/explore). בניסוי ההשוואה תיבה של 540 גרם בנפח 600 מ״ל שוקעת בשמן, צפה במים עם 90% מנפחה בפנים וצפה במי מלח עם 75% בפנים. בחרו מים ו־600 גרם לאותה תיבה כדי להדגים ריחוף.
+* דרך, מהירות וזמן (#motion/explore). בנסיעה לדוגמה במהירות של 60 קמ״ש במשך שעתיים עוברים 120 ק״מ. בחרו בכל אחד משלושת הגדלים ובדקו את התוצאה. ב־50% מהמסלול השעון מציג 1:00 והמרחק הוא 60 ק״מ.

@@ -144,6 +144,40 @@ nav{grid-area:2/1/3/3;justify-content:space-around}nav button{padding:10px 2px;g
  .gaussLab .slider{font-size:16px}
 }
 @media(max-width:370px){.numGrid button{font-size:11px}.numGrid .chosen,.numGrid .partner,.numGrid .single{border-width:1px}}
+
+.density{--bg:#dff7f7;--dot:#b5e5ed}
+.motion{--bg:#fff2db;--dot:#f4dcb8}
+@media(min-width:1001px){.cards:has(.card:nth-child(5)){grid-template-columns:repeat(3,minmax(0,1fr))}.wrap.catalog:has(.card:nth-child(5)){max-width:1120px}}
+.card:is(:hover,:focus-visible) .bobbing{animation:floatBox 1.7s ease-in-out infinite}
+.card:is(:hover,:focus-visible) .cruise{animation:drive 2.3s ease-in-out infinite}
+@keyframes floatBox{50%{transform:translateY(-11px)}}
+@keyframes drive{50%{transform:translateX(102px)}}
+.science .controls:has(.slider){display:flex;gap:14px}
+.science h3{font-size:18px;margin:0 0 7px}
+.science .gResult b{font-size:21px}
+.fluidInfo{margin-top:8px;padding-top:8px;border-top:1px solid #dad5ef}
+.science .fluidInfo b{font-size:17px}
+.waterMove{transition:transform .58s ease-in-out}
+.rise{transition:y .58s ease-in-out,height .58s ease-in-out}
+.board .tank{max-height:326px}
+.meterRow,.objectNames,.segments{display:flex;width:100%;gap:10px;font-size:16px}
+.meterRow>div,.objectNames strong,.segments>div{flex:1}
+.meterRow>div,.segments>div{border-radius:14px;background:#e7f1ff;color:#264574;padding:8px 4px}
+.meterRow>div+div{background:#def8f1;color:#046657}
+.meterRow b,.segments b{display:block;font-size:22px}
+.segments{width:78%;gap:4px}
+.segments.focus2 span,.segments.focus1 b,.segments.focus0{font-weight:800;color:#6929c9;background:#eee8ff;border-radius:12px}
+.segments.focus0{outline:3px solid #976cf3}
+.science .board .gActions{width:100%;max-width:420px}
+.science .board input{width:80%}
+@media(max-width:760px){.board .tank{max-height:220px}.meterRow{font-size:14px}.meterRow b{font-size:18px}.science .gActions button{padding:9px;font-size:15px}.science .controls:has(.slider){gap:10px}.science .fluidInfo b{font-size:15px}}
+@media(min-width:761px) and (max-height:820px){
+ .science .controls:has(.slider){gap:9px}
+ .science .board>svg{max-height:245px}
+ .science .board>.tank{max-height:275px}
+ .science .controls .gResult{padding:8px 12px}
+ .science .board p{line-height:1.35}
+}
 </style></head><body style="margin:0"><div id="root"></div><script>(()=>{/*This distribution includes React, React DOM and Scheduler (MIT).
 Copyright (c) Meta Platforms, Inc. and affiliates.
 Copyright (c) Facebook, Inc. and its affiliates.
@@ -187,6 +221,7 @@ exports.GridSquare = GridSquare;
 exports.Weight = Weight;
 exports.Stack = Stack;
 exports.Art = Art;
+const scenes_1 = require("./scenes");
 const react_1 = __importDefault(require("react"));
 function Logo() { return react_1.default.createElement("svg", { width: "51", viewBox: "0 0 56 54", "aria-hidden": "true" },
     react_1.default.createElement("g", { transform: "rotate(-10 27 26)", stroke: "#9b5c03", strokeWidth: "2.5", strokeLinejoin: "round" },
@@ -229,7 +264,7 @@ function Stack({ x, n, i, h = 23, w = 41 }) {
             react_1.default.createElement("circle", { cy: h / 2 + 1, r: h * .22, fill: edge, opacity: ".48" }))));
 }
 function Art({ id }) {
-    return react_1.default.createElement("svg", { viewBox: "0 0 340 238", "aria-hidden": "true", className: "art" }, id === 'gauss' ? react_1.default.createElement("g", { transform: "translate(47 55)" },
+    return react_1.default.createElement("svg", { viewBox: "0 0 340 238", "aria-hidden": "true", className: "art" }, id === 'density' ? react_1.default.createElement(scenes_1.FloatArt, null) : id === 'motion' ? react_1.default.createElement(scenes_1.RideArt, null) : id === 'gauss' ? react_1.default.createElement("g", { transform: "translate(47 55)" },
         react_1.default.createElement("ellipse", { cx: "123", cy: "156", rx: "137", ry: "9", fill: "#bed4fa", opacity: ".5" }),
         Array.from({ length: 6 }, (_, i) => react_1.default.createElement("g", { key: i, transform: 'translate(' + i * 41 + ' 0)' }, Array.from({ length: 7 }, (_, j) => {
             const top = j < 6 - i;
@@ -260,6 +295,221 @@ function Art({ id }) {
                         react_1.default.createElement(Stack, { i: i, x: 50 + i * 60, h: 25, n: n }))),
                     react_1.default.createElement("path", { d: "M19 -75H321", stroke: "#7326d2", strokeWidth: "3.5", strokeDasharray: "9 9", strokeLinecap: "round" })));
 }
+
+};
+modules["./density"]=function(exports,require){
+"use strict";
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.density = void 0;
+exports.floatInfo = floatInfo;
+const react_1 = __importStar(require("react"));
+const shared_1 = require("./shared");
+const scenes_1 = require("./scenes");
+const liquids = [
+    { name: 'שמן', rho: 0.8, light: '#fff0ad', deep: '#efac22', edge: '#ac6708' },
+    { name: 'מים', rho: 1, light: '#bceaff', deep: '#209ee6', edge: '#1260ad' },
+    { name: 'מי מלח', rho: 1.2, light: '#a6f3e7', deep: '#08b79c', edge: '#006e66' }
+];
+function floatInfo(m, v, rho) {
+    const capacity = v * rho;
+    const displaced = Math.min(m / rho, v);
+    return { density: m / v, displaced, ratio: displaced / v, state: m < capacity ? 'צפה' : m === capacity ? 'מרחפת' : 'שוקעת' };
+}
+const fmt = (x) => String(+x.toFixed(3));
+const relation = (x) => Number.isInteger(x * 1000) ? '=' : '≈';
+function Tank({ mass, volume, liquid }) {
+    const { state, ratio, displaced } = floatInfo(mass, volume, liquid.rho);
+    // Cube side is proportional to the cube root of the volume. Tank area 500 cm².
+    const side = 12 * Math.cbrt(volume), surface = 135 - 12 * displaced / 500;
+    const top = state === 'צפה' ? surface - side * (1 - ratio) : state === 'מרחפת' ? (surface + 353 - side) / 2 : 353 - side;
+    return react_1.default.createElement("svg", { viewBox: "0 0 500 384", className: "tank", role: "img", "aria-label": 'התיבה ' + state + ' ב' + liquid.name + ', ' + Math.round(100 * ratio) + ' אחוזים מהנפח שקועים' },
+        react_1.default.createElement("ellipse", { cx: "250", cy: "363", rx: "219", ry: "10", fill: "#c2cce7", opacity: ".5" }),
+        react_1.default.createElement("rect", { x: "30", y: "6", width: "440", height: "350", rx: "16", fill: "#f4fbff" }),
+        react_1.default.createElement("path", { d: "M32 135H468", stroke: "#8794b7", strokeWidth: "2", strokeDasharray: "6 5" }),
+        react_1.default.createElement("g", { className: "waterMove", style: { transform: 'translateY(' + surface + 'px)' } },
+            react_1.default.createElement("rect", { x: "32", width: "436", height: 353 - surface, fill: liquid.light }),
+            react_1.default.createElement("path", { d: "M32 0H468", stroke: liquid.edge, strokeWidth: "3" })),
+        react_1.default.createElement("g", { stroke: liquid.edge, opacity: ".62", strokeWidth: "2" }, Array.from({ length: 23 }, (_, i) => react_1.default.createElement("path", { key: i, d: 'M463 ' + (338 - i * 13) + 'h-' + (i % 5 === 0 ? 25 : 12) }))),
+        react_1.default.createElement("g", { className: "waterMove", style: { transform: 'translate(' + (250 - side / 2) + 'px,' + top + 'px)' } },
+            react_1.default.createElement(scenes_1.Block, { size: side })),
+        react_1.default.createElement("g", { className: "waterMove", style: { transform: 'translateY(' + surface + 'px)' } },
+            react_1.default.createElement("rect", { x: "32", width: "436", height: 353 - surface, fill: liquid.deep, opacity: ".28" }),
+            react_1.default.createElement("path", { d: "M33 0H467", stroke: liquid.edge, strokeWidth: "2.5" }),
+            react_1.default.createElement("path", { d: "M37 4H463", stroke: "#fff", opacity: ".65", strokeWidth: "2" }),
+            [[94, 60, 6], [75, 83, 10], [107, 123, 5], [401, 139, 7], [390, 112, 4], [374, 53, 9]].map(([x, y, r]) => react_1.default.createElement("circle", { key: x, cx: x, cy: y, r: r, stroke: "white", strokeWidth: "2", opacity: ".9", fill: "none" }))),
+        react_1.default.createElement("path", { d: "M30 6V337Q30 356 48 356H452Q470 356 470 337V6", fill: "none", stroke: "#355782", strokeWidth: "6", strokeLinecap: "round" }),
+        react_1.default.createElement("path", { d: "M45 20V330Q45 341 56 341", fill: "none", stroke: "white", opacity: ".88", strokeWidth: "6", strokeLinecap: "round" }));
+}
+function Explore() {
+    const [m, mass] = (0, react_1.useState)(300), [v, volume] = (0, react_1.useState)(600), [l, liquid] = (0, react_1.useState)(1), [info, show] = (0, react_1.useState)(false);
+    const fluid = liquids[l], { density, displaced, ratio, state } = floatInfo(m, v, fluid.rho);
+    const percent = ratio * 100, pct = +percent.toFixed(1);
+    const compare = state === 'צפה' ? '<' : state === 'שוקעת' ? '>' : '=';
+    const sample = (x, y, k) => { mass(x); volume(y); liquid(k); };
+    return react_1.default.createElement("div", { className: "panel split science" },
+        react_1.default.createElement("div", { className: "controls" },
+            react_1.default.createElement("div", { className: "between" },
+                react_1.default.createElement("h2", null, "\u05E0\u05D9\u05E1\u05D5\u05D9 \u05D1\u05DE\u05DB\u05DC"),
+                react_1.default.createElement(shared_1.Reset, { run: () => sample(300, 600, 1) })),
+            react_1.default.createElement("div", null,
+                react_1.default.createElement("h3", null, "\u05D1\u05DE\u05D4 \u05E0\u05DE\u05DC\u05D0 \u05D0\u05EA \u05D4\u05DE\u05DB\u05DC?"),
+                react_1.default.createElement("div", { className: "presets" }, liquids.map((f, i) => react_1.default.createElement("button", { key: f.name, "aria-pressed": i === l, onClick: () => liquid(i) }, f.name)))),
+            react_1.default.createElement(shared_1.Slider, { name: "\u05DE\u05E1\u05EA \u05D4\u05EA\u05D9\u05D1\u05D4", v: m, set: mass, min: 100, max: 1200, step: 10, unit: "\u05D2\u05E8\u05DD", color: "coral" }),
+            react_1.default.createElement(shared_1.Slider, { name: "\u05E0\u05E4\u05D7 \u05D4\u05EA\u05D9\u05D1\u05D4", v: v, set: volume, min: 100, max: 1000, step: 50, unit: "\u05DE\u05F4\u05DC" }),
+            react_1.default.createElement("div", { className: "gResult" },
+                react_1.default.createElement("div", null,
+                    "\u05E6\u05E4\u05D9\u05E4\u05D5\u05EA \u05D4\u05EA\u05D9\u05D1\u05D4 ",
+                    react_1.default.createElement("small", null, "\u05D2\u05E8\u05DD \u05DC\u05DE\u05F4\u05DC")),
+                react_1.default.createElement("div", { dir: "ltr" },
+                    m,
+                    " \u00F7 ",
+                    v,
+                    " ",
+                    relation(density),
+                    " ",
+                    fmt(density)),
+                react_1.default.createElement("div", { className: "between fluidInfo" },
+                    react_1.default.createElement("span", null, "\u05E6\u05E4\u05D9\u05E4\u05D5\u05EA \u05D4\u05E0\u05D5\u05D6\u05DC"),
+                    react_1.default.createElement("b", null,
+                        fluid.rho,
+                        " \u05D2\u05E8\u05DD \u05DC\u05DE\u05F4\u05DC"))),
+            react_1.default.createElement("button", { className: "primary", onClick: () => show(true) },
+                "\u05DC\u05DE\u05D4 \u05D4\u05EA\u05D9\u05D1\u05D4 ",
+                state,
+                "?"),
+            react_1.default.createElement("button", { className: "soft", onClick: () => sample(540, 600, 0) }, "\u05E0\u05D9\u05E1\u05D5\u05D9 \u05D4\u05E9\u05D5\u05D5\u05D0\u05D4 \u05D1\u05D9\u05DF \u05E0\u05D5\u05D6\u05DC\u05D9\u05DD")),
+        react_1.default.createElement("div", { className: "board" },
+            react_1.default.createElement("h2", { "aria-live": "polite" },
+                "\u05D4\u05EA\u05D9\u05D1\u05D4 ",
+                state,
+                " \u05D1",
+                fluid.name),
+            react_1.default.createElement(Tank, { mass: m, volume: v, liquid: fluid }),
+            react_1.default.createElement("div", { className: "meterRow" },
+                react_1.default.createElement("div", null,
+                    react_1.default.createElement("b", null,
+                        pct,
+                        "%"),
+                    "\u05DE\u05D4\u05E0\u05E4\u05D7 \u05D1\u05EA\u05D5\u05DA \u05D4\u05E0\u05D5\u05D6\u05DC"),
+                react_1.default.createElement("div", null,
+                    react_1.default.createElement("b", null,
+                        +displaced.toFixed(1),
+                        " \u05DE\u05F4\u05DC"),
+                    "\u05E0\u05E4\u05D7 \u05D4\u05E0\u05D5\u05D6\u05DC \u05E9\u05E0\u05D3\u05D7\u05E7")),
+            react_1.default.createElement("p", null, m === 540 && v === 600 ? 'בלי לשנות את התיבה, עברו בין שלושת הנוזלים. באיזה מהם התיבה שוקעת?' : 'מה יקרה אם תגדילו את המסה בלי לשנות את הנפח? נסו להגיע למצב של ריחוף.')),
+        info && react_1.default.createElement(shared_1.Modal, { title: "\u05DE\u05D4 \u05DE\u05D7\u05D6\u05D9\u05E7 \u05D0\u05EA \u05D4\u05EA\u05D9\u05D1\u05D4?", close: () => show(false) },
+            react_1.default.createElement("p", null, "\u05DB\u05D5\u05D7 \u05D4\u05DB\u05D5\u05D1\u05D3 \u05DE\u05D5\u05E9\u05DA \u05D0\u05EA \u05D4\u05EA\u05D9\u05D1\u05D4 \u05DC\u05DE\u05D8\u05D4. \u05D4\u05E0\u05D5\u05D6\u05DC \u05D3\u05D5\u05D7\u05E3 \u05D0\u05D5\u05EA\u05D4 \u05DC\u05DE\u05E2\u05DC\u05D4. \u05DC\u05E4\u05D9 \u05E2\u05E7\u05E8\u05D5\u05DF \u05D0\u05E8\u05DB\u05D9\u05DE\u05D3\u05E1, \u05DB\u05D5\u05D7 \u05D4\u05E6\u05D9\u05E4\u05D4 \u05E9\u05D5\u05D5\u05D4 \u05DC\u05DE\u05E9\u05E7\u05DC \u05D4\u05E0\u05D5\u05D6\u05DC \u05E9\u05D4\u05EA\u05D9\u05D1\u05D4 \u05D3\u05D5\u05D7\u05E7\u05EA."),
+            react_1.default.createElement("h3", null, "\u05E0\u05E9\u05D5\u05D5\u05D4 \u05E6\u05E4\u05D9\u05E4\u05D5\u05D9\u05D5\u05EA \u05D1\u05D2\u05E8\u05DD \u05DC\u05DE\u05F4\u05DC"),
+            react_1.default.createElement("div", { className: "math" },
+                fmt(density),
+                " ",
+                compare,
+                " ",
+                fluid.rho),
+            react_1.default.createElement("p", null, state === 'צפה' ? 'התיבה פחות צפופה מהנוזל. רק חלק ממנה צריך לשקוע כדי לדחוק נוזל שמסתו שווה למסת התיבה.' : state === 'מרחפת' ? 'הצפיפויות שוות. כשהתיבה כולה טבולה הכוחות מאזנים זה את זה. היא יכולה לרחף בכל עומק, ובציור בחרנו להציג אותה באמצע.' : 'התיבה צפופה יותר מהנוזל. גם כשהיא כולה בפנים, כוח הציפה קטן ממשקלה. היא שוקעת עד שהתחתית תומכת בה.'),
+            react_1.default.createElement("p", null,
+                "\u05DE\u05E1\u05EA \u05D4\u05E0\u05D5\u05D6\u05DC \u05E9\u05E0\u05D3\u05D7\u05E7 \u05D4\u05D9\u05D0 ",
+                fmt(Math.min(m, v * fluid.rho)),
+                " \u05D2\u05E8\u05DD, \u05D5\u05DE\u05E1\u05EA \u05D4\u05EA\u05D9\u05D1\u05D4 \u05D4\u05D9\u05D0 ",
+                m,
+                " \u05D2\u05E8\u05DD."),
+            react_1.default.createElement("p", { className: "note" }, "\u05D4\u05E0\u05D9\u05E1\u05D5\u05D9 \u05DE\u05E6\u05D9\u05D2 \u05EA\u05D9\u05D1\u05D4 \u05D0\u05D8\u05D5\u05DE\u05D4 \u05D1\u05DE\u05E6\u05D1 \u05DE\u05E0\u05D5\u05D7\u05D4. \u05E6\u05E4\u05D9\u05E4\u05D5\u05D9\u05D5\u05EA \u05D4\u05E0\u05D5\u05D6\u05DC\u05D9\u05DD \u05D4\u05DF \u05E2\u05E8\u05DB\u05D9\u05DD \u05DC\u05D3\u05D5\u05D2\u05DE\u05D4. \u05D4\u05E1\u05D9\u05DE\u05DF \u2248 \u05DE\u05E6\u05D9\u05D9\u05DF \u05EA\u05D5\u05E6\u05D0\u05D4 \u05DE\u05E2\u05D5\u05D2\u05DC\u05EA.")));
+}
+function CrownTest({ crown, inside }) {
+    const rise = inside ? (crown ? 90 : 60) : 0;
+    return react_1.default.createElement("g", null,
+        react_1.default.createElement("rect", { x: "14", y: "107", width: "194", height: "182", rx: "8", fill: "#eaf6ff" }),
+        react_1.default.createElement("rect", { x: "17", y: 234 - rise, width: "188", height: 52 + rise, fill: "#8cdbff", className: "rise" }),
+        react_1.default.createElement("g", { className: "waterMove", style: { transform: 'translate(110px,' + (inside ? 240 : 55) + 'px)' } }, crown ? react_1.default.createElement("g", { stroke: "#99540c", strokeWidth: "3", strokeLinejoin: "round" },
+            react_1.default.createElement("path", { d: "M-42 23L-53 -28L-23 -8L0 -38L23 -8L53 -28L42 23Z", fill: "#ffca38" }),
+            react_1.default.createElement("rect", { x: "-44", y: "14", width: "88", height: "14", rx: "5", fill: "#ffa321" }),
+            react_1.default.createElement("path", { d: "M-9 -2L0 -14L9 -2L0 9Z", fill: "#f64454" }),
+            [-52, 0, 52].map(x => react_1.default.createElement("circle", { key: x, cx: x, cy: x ? -28 : -38, r: "5", fill: "#ffdc46" }))) : react_1.default.createElement("path", { d: "M-43 21L-34 -25H34L43 21Z", fill: "#ffce37", stroke: "#b06e11", strokeWidth: "3" })),
+        react_1.default.createElement("path", { d: "M14 107V279Q14 290 26 290H196Q208 290 208 279V107", fill: "none", stroke: "#344d80", strokeWidth: "5", strokeLinecap: "round" }),
+        react_1.default.createElement("path", { d: "M16 234H206", stroke: "#396793", strokeDasharray: "6 4", strokeWidth: "2" }),
+        react_1.default.createElement("path", { d: 'M17 ' + (234 - rise) + 'H205', stroke: "#1e92c8", strokeWidth: "3" }),
+        react_1.default.createElement("text", { x: "111", y: "317", fontSize: "21", fill: "#25375e" }, inside ? (crown ? '+15 mL' : '+10 mL') : '193 g'));
+}
+function Explain() {
+    const [step, go] = (0, react_1.useState)(0);
+    return react_1.default.createElement("div", { className: "panel split science" },
+        react_1.default.createElement("div", { className: "controls" },
+            react_1.default.createElement("h2", null, ['תעלומת הכתר', 'אאוריקה! מצאתי!', 'אותה מסה, נפח אחר', 'ומה הקשר לציפה?'][step]),
+            react_1.default.createElement("p", null, [
+                'לפי האגדה, מלך סירקוזה ביקש מארכימדס לבדוק אם הכתר שלו עשוי מזהב טהור בלי לפגוע בו. בניסוי שלנו נשווה כתר וגוש זהב טהור, כל אחד במסה של 193 גרם.',
+                'לפי הסיפור, כשארכימדס נכנס לאמבטיה הוא הבחין שהמים עולים. הטבלנו את שני החפצים לגמרי בשני כלים זהים. מי דחק יותר מים?',
+                'גוש הזהב דחק 10 מ״ל והכתר דחק 15 מ״ל. לכתר יש יותר נפח באותה מסה, ולכן הצפיפות שלו נמוכה יותר. בדוגמה שלנו הכתר המלא אינו עשוי מזהב טהור.',
+                'שני החפצים שוקעים. הכתר דוחק יותר מים ולכן כוח הציפה עליו גדול יותר, אבל גם הוא קטן ממשקל הכתר. כדי לצוף, החפץ צריך לדחוק מספיק מים כדי לאזן את משקלו.'
+            ][step]),
+            step === 2 && react_1.default.createElement("div", { className: "gResult" },
+                react_1.default.createElement("div", null, "\u05E6\u05E4\u05D9\u05E4\u05D5\u05EA \u05D1\u05D2\u05E8\u05DD \u05DC\u05DE\u05F4\u05DC"),
+                react_1.default.createElement("p", { className: "between" },
+                    "\u05D6\u05D4\u05D1 ",
+                    react_1.default.createElement("b", { dir: "ltr" }, "193 \u00F7 10 = 19.3")),
+                react_1.default.createElement("p", { className: "between" },
+                    "\u05DB\u05EA\u05E8 ",
+                    react_1.default.createElement("b", { dir: "ltr" }, "193 \u00F7 15 \u2248 12.87"))),
+            step === 3 && react_1.default.createElement("p", { className: "note" }, "\u05D7\u05D6\u05E8\u05D5 \u05DC\u05F4\u05D7\u05D5\u05E7\u05E8\u05D9\u05DD\u05F4 \u05D5\u05D1\u05D7\u05E8\u05D5 \u05DE\u05E1\u05D4 \u05E9\u05DC 300 \u05D2\u05E8\u05DD \u05D5\u05E0\u05E4\u05D7 \u05E9\u05DC 600 \u05DE\u05F4\u05DC \u05D1\u05DE\u05D9\u05DD. \u05D4\u05D0\u05DD \u05DE\u05E1\u05E4\u05D9\u05E7 \u05E9\u05D7\u05E6\u05D9 \u05DE\u05D4\u05EA\u05D9\u05D1\u05D4 \u05D9\u05D4\u05D9\u05D4 \u05D1\u05EA\u05D5\u05DA \u05D4\u05DE\u05D9\u05DD?"),
+            react_1.default.createElement("div", { className: "gActions" },
+                step > 0 && react_1.default.createElement("button", { className: "soft", onClick: () => go(step - 1) }, "\u05D4\u05E7\u05D5\u05D3\u05DD"),
+                react_1.default.createElement("button", { className: "primary", onClick: () => go((step + 1) % 4) }, ['הטבילו את החפצים', 'פענחו את התעלומה', 'ומה עם כוח הציפה?', 'בחזרה להתחלה'][step]))),
+        react_1.default.createElement("div", { className: "board" },
+            react_1.default.createElement("div", { className: "objectNames", dir: "ltr" },
+                react_1.default.createElement("strong", null, "\u05D6\u05D4\u05D1 \u05D8\u05D4\u05D5\u05E8"),
+                react_1.default.createElement("strong", null, "\u05DB\u05EA\u05E8 \u05D4\u05DE\u05DC\u05DA")),
+            react_1.default.createElement("svg", { viewBox: "0 0 470 344", role: "img", "aria-label": "\u05D1\u05D3\u05D9\u05E7\u05EA \u05D4\u05E0\u05E4\u05D7 \u05E9\u05DC \u05D2\u05D5\u05E9 \u05D6\u05D4\u05D1 \u05D5\u05DB\u05EA\u05E8 \u05D1\u05DE\u05DB\u05DC\u05D9 \u05DE\u05D9\u05DD" },
+                react_1.default.createElement(CrownTest, { crown: false, inside: step > 0 }),
+                react_1.default.createElement("g", { transform: "translate(248 0)" },
+                    react_1.default.createElement(CrownTest, { crown: true, inside: step > 0 }))),
+            react_1.default.createElement("p", null, step ? 'הקו המקווקו מסמן את מפלס המים לפני ההטבלה.' : 'שני הכלים מתחילים עם אותה כמות מים.'),
+            react_1.default.createElement("p", { className: "fine" }, "\u05D4\u05DE\u05E1\u05E4\u05E8\u05D9\u05DD \u05DC\u05D4\u05DE\u05D7\u05E9\u05D4. \u05D4\u05D7\u05E4\u05E6\u05D9\u05DD \u05DE\u05DC\u05D0\u05D9\u05DD, \u05DC\u05DC\u05D0 \u05D7\u05DC\u05DC\u05D9 \u05D0\u05D5\u05D5\u05D9\u05E8. \u05D4\u05D0\u05D9\u05D5\u05E8 \u05D0\u05D9\u05E0\u05D5 \u05D1\u05E7\u05E0\u05D4 \u05DE\u05D9\u05D3\u05D4.")));
+}
+exports.density = {
+    id: 'density', category: 'פיזיקה', title: 'צפיפות וציפה', hook: 'איך ארכימדס היה בודק את כתר המלך?',
+    intro: 'אותה תיבה יכולה לצוף בנוזל אחד ולשקוע באחר. נסו לגלות למה.', Explore, Explain,
+    terms: [['מסה', 'כמה חומר יש בגוף. כאן מודדים בגרמים.'], ['נפח', 'כמה מקום הגוף תופס. מיליליטר אחד שווה לסנטימטר מעוקב אחד.'], ['צפיפות', 'המסה חלקי הנפח. כאן היא מתארת כמה גרמים יש בכל מ״ל.'], ['דחיקת נוזל', 'החלק הטבול של הגוף תופס את המקום שבו היה הנוזל.'], ['כוח הציפה', 'כוח כלפי מעלה שהנוזל מפעיל על גוף טבול. הוא שווה למשקל הנוזל שנדחק.']],
+    questions: [
+        { title: 'תיבה במסה של 300 גרם תופסת 600 מ״ל. מה הצפיפות שלה בגרם למ״ל?', options: ['2', '0.5', '300', '900'], correct: 1, hint: 'חלקו את המסה בנפח.', why: '300 חלקי 600 הם חצי גרם למ״ל.' },
+        { title: 'צפיפות התיבה 0.5 וצפיפות המים 1 גרם למ״ל. כמה מנפח התיבה יהיה במים כשהיא צפה?', options: ['הכול', 'רבע', 'חצי', 'שום חלק'], correct: 2, hint: 'חלקו את צפיפות התיבה בצפיפות המים.', why: 'חצי מהנפח מספיק כדי לדחוק מים שמסתם שווה למסת התיבה.' },
+        { title: 'המסה נשארת קבועה והנפח מוכפל. מה יקרה לצפיפות?', options: ['תקטן בחצי', 'תגדל פי שניים', 'לא תשתנה', 'תהיה אפס'], correct: 0, hint: 'אותה כמות חומר מתפרסת על נפח כפול.', why: 'כשמחלקים אותה מסה בנפח כפול מקבלים חצי מהצפיפות.' },
+        { title: 'צפיפות התיבה 0.9, של השמן 0.8 ושל המים 1. מה יקרה?', options: ['תשקע בשניהם', 'תצוף בשניהם', 'תצוף רק בשמן', 'תצוף רק במים'], correct: 3, hint: 'התיבה צפה כשצפיפות הנוזל גדולה משלה.', why: 'התיבה צפופה יותר מהשמן ופחות צפופה מהמים.' },
+        { title: 'גוף טבול כולו דחק 40 מ״ל מים. מה נפחו?', options: ['20 מ״ל', '40 מ״ל', '80 מ״ל', 'תלוי במסה'], correct: 1, hint: 'כל הגוף נמצא בתוך המים.', why: 'נפח המים שנדחקו שווה לנפח החלק הטבול, ובמקרה הזה לכל הגוף.' },
+        { title: 'כתר וגוש זהב בעלי אותה מסה טבולים לגמרי. הכתר דחק יותר מים. מה אפשר להסיק?', options: ['הכתר צפוף יותר', 'לשניהם אותה צפיפות', 'הכתר צפוף פחות', 'הכתר קל יותר'], correct: 2, hint: 'מי תופס יותר מקום באותה מסה?', why: 'לכתר נפח גדול יותר. אותה מסה חלקי נפח גדול יותר נותנת צפיפות נמוכה יותר.' }
+    ]
+};
 
 };
 modules["./gauss"]=function(exports,require){
@@ -605,8 +855,10 @@ const pythagoras_1 = require("./pythagoras");
 const lever_1 = require("./lever");
 const stats_1 = require("./stats");
 const gauss_1 = require("./gauss");
+const density_1 = require("./density");
+const motion_1 = require("./motion");
 require("./style.css");
-const labs = [pythagoras_1.pythagoras, lever_1.lever, stats_1.stats, gauss_1.gauss];
+const labs = [pythagoras_1.pythagoras, lever_1.lever, stats_1.stats, gauss_1.gauss, density_1.density, motion_1.motion];
 const tabs = ['חוקרים', 'למה זה עובד?', 'מתרגלים'], paths = ['explore', 'explain', 'practice'];
 function App() {
     const [legs, setLegs] = react_1.default.useState([3, 4]);
@@ -658,6 +910,176 @@ function App() {
                 d))))));
 }
 (0, client_1.createRoot)(document.getElementById('root')).render(react_1.default.createElement(App, null));
+
+};
+modules["./motion"]=function(exports,require){
+"use strict";
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.motion = void 0;
+exports.solve = solve;
+const react_1 = __importStar(require("react"));
+const shared_1 = require("./shared");
+const scenes_1 = require("./scenes");
+const names = ['דרך', 'מהירות', 'זמן'], units = ['ק״מ', 'קמ״ש', 'שעות'];
+const rules = ['דרך = מהירות × זמן', 'מהירות = דרך ÷ זמן', 'זמן = דרך ÷ מהירות'];
+const defaults = [120, 60, 2], mins = [5, 10, .5], maxs = [300, 120, 6], steps = [5, 5, .5];
+const fmt = (n) => String(+n.toFixed(2));
+function clock(hours) {
+    const min = Math.round(hours * 60);
+    return Math.floor(min / 60) + ':' + String(min % 60).padStart(2, '0');
+}
+function solve(mode, [d, v, t]) {
+    return mode === 0 ? [v * t, v, t] : mode === 1 ? [d, d / t, t] : [d, v, d / v];
+}
+function Explore() {
+    const [mode, choose] = (0, react_1.useState)(0), [inputs, set] = (0, react_1.useState)(defaults);
+    const [resetTrip, notify] = (0, react_1.useState)(false);
+    const [p, move] = (0, react_1.useState)(0), [playing, play] = (0, react_1.useState)(false);
+    const trip = solve(mode, inputs), [d, v, t] = trip;
+    const duration = Math.max(1500, Math.min(18000, t * 3000));
+    const stop = () => { play(false); move(0); };
+    function switchMode(i) {
+        if (i === mode)
+            return;
+        stop();
+        const n = trip[mode];
+        const fits = n >= mins[mode] && n <= maxs[mode] && Number.isInteger(n / steps[mode]);
+        notify(!fits);
+        set(fits ? trip : defaults);
+        choose(i);
+    }
+    (0, react_1.useEffect)(() => {
+        if (!playing)
+            return;
+        let frame, start;
+        const pause = () => play(false);
+        function tick(now) {
+            if (start === undefined)
+                start = now - p * duration;
+            const next = Math.min(1, (now - start) / duration);
+            move(next);
+            if (next < 1)
+                frame = requestAnimationFrame(tick);
+            else
+                pause();
+        }
+        frame = requestAnimationFrame(tick);
+        window.addEventListener('hashchange', pause);
+        document.addEventListener('visibilitychange', pause);
+        return () => { cancelAnimationFrame(frame); window.removeEventListener('hashchange', pause); document.removeEventListener('visibilitychange', pause); };
+    }, [playing, duration]);
+    const result = trip[mode], sign = +fmt(result) === result ? '=' : '≈';
+    return react_1.default.createElement("div", { className: "panel split science" },
+        react_1.default.createElement("div", { className: "controls" },
+            react_1.default.createElement("div", { className: "between" },
+                react_1.default.createElement("h2", null, "\u05DE\u05D4 \u05E0\u05D7\u05E9\u05D1?"),
+                react_1.default.createElement(shared_1.Reset, { run: () => { stop(); notify(false); set(defaults); choose(0); } })),
+            react_1.default.createElement("div", { className: "presets" }, names.map((name, i) => react_1.default.createElement("button", { key: i, "aria-pressed": mode === i, onClick: () => switchMode(i) }, name))),
+            resetTrip && react_1.default.createElement("p", { className: "fine", role: "status" }, "\u05D4\u05EA\u05D5\u05E6\u05D0\u05D4 \u05D4\u05E7\u05D5\u05D3\u05DE\u05EA \u05DC\u05D0 \u05DE\u05EA\u05D0\u05D9\u05DE\u05D4 \u05DC\u05E2\u05E8\u05DB\u05D9 \u05D4\u05DE\u05D7\u05D5\u05D5\u05DF \u05D4\u05D7\u05D3\u05E9, \u05D0\u05D6 \u05D7\u05D6\u05E8\u05E0\u05D5 \u05DC\u05E0\u05E1\u05D9\u05E2\u05D4 \u05DC\u05D3\u05D5\u05D2\u05DE\u05D4."),
+            names.map((name, i) => i !== mode && react_1.default.createElement(shared_1.Slider, { key: i, name: name, unit: units[i], min: mins[i], max: maxs[i], step: steps[i], color: ['blue', 'coral', 'green'][i], v: trip[i], set: val => { stop(); notify(false); set(inputs.map((x, j) => i === j ? val : x)); } })),
+            react_1.default.createElement("div", { className: "gResult", "aria-live": "polite" },
+                react_1.default.createElement("div", null, rules[mode]),
+                react_1.default.createElement("div", { dir: "ltr" },
+                    mode === 0 ? v + ' × ' + t : d + ' ÷ ' + (mode === 1 ? t : v),
+                    " ",
+                    sign,
+                    " ",
+                    react_1.default.createElement("b", null, fmt(result)),
+                    " ",
+                    react_1.default.createElement("bdi", { dir: "rtl" }, units[mode]))),
+            react_1.default.createElement("p", null, ['בכל שעה עוברים ' + v + ' ק״מ. מה יקרה לדרך אם נכפיל את זמן הנסיעה?', 'מחלקים את הדרך שווה בשווה בין שעות הנסיעה. מה יקרה למהירות הדרושה אם נקצר את הזמן?', 'כמה פעמים נכנסת הדרך שעוברים בשעה אחת בתוך הדרך כולה? נסו להכפיל את המהירות.'][mode])),
+        react_1.default.createElement("div", { className: "board" },
+            react_1.default.createElement("h2", null, p === 1 ? 'הגענו ליעד!' : 'נסיעה במהירות קבועה'),
+            react_1.default.createElement("svg", { viewBox: "-6 0 552 285", dir: "ltr", role: "img", "aria-label": 'עברנו ' + fmt(d * p) + ' מתוך ' + d + ' קילומטרים' },
+                react_1.default.createElement(scenes_1.Road, { progress: p, distance: d })),
+            react_1.default.createElement("div", { className: "meterRow" },
+                react_1.default.createElement("div", null,
+                    react_1.default.createElement("b", null,
+                        fmt(d * p),
+                        " \u05E7\u05F4\u05DE"),
+                    "\u05D3\u05E8\u05DA \u05E9\u05E2\u05D1\u05E8\u05E0\u05D5"),
+                react_1.default.createElement("div", null,
+                    react_1.default.createElement("b", { dir: "ltr" }, clock(t * p)),
+                    "\u05D6\u05DE\u05DF \u05E9\u05E2\u05D1\u05E8 (\u05E9\u05E2\u05D5\u05EA \u05D5\u05D3\u05E7\u05D5\u05EA)")),
+            react_1.default.createElement("input", { type: "range", dir: "ltr", "aria-label": "\u05D4\u05EA\u05E7\u05D3\u05DE\u05D5\u05EA \u05D4\u05E0\u05E1\u05D9\u05E2\u05D4", min: 0, max: 100, step: 1, value: Math.round(p * 100), style: { '--p': p * 100 + '%', '--tone': '#7541db' }, onChange: e => { play(false); move(+e.target.value / 100); } }),
+            react_1.default.createElement("div", { className: "gActions" },
+                react_1.default.createElement("button", { className: "primary", onClick: () => { if (p === 1)
+                        move(0); play(!playing); } }, playing ? 'עצירה' : p === 1 ? 'נסיעה חוזרת' : p ? 'המשך נסיעה' : 'צאו לדרך'),
+                react_1.default.createElement("button", { className: "soft", onClick: stop }, "\u05D7\u05D6\u05E8\u05D4 \u05DC\u05D6\u05D9\u05E0\u05D5\u05E7")),
+            react_1.default.createElement("p", { className: "fine" }, "\u05D4\u05E0\u05E1\u05D9\u05E2\u05D4 \u05DE\u05D5\u05E6\u05D2\u05EA \u05D1\u05D4\u05D9\u05DC\u05D5\u05DA \u05DE\u05D4\u05D9\u05E8. \u05D2\u05E8\u05E8\u05D5 \u05D0\u05EA \u05D4\u05DE\u05D7\u05D5\u05D5\u05DF \u05DB\u05D3\u05D9 \u05DC\u05D1\u05D3\u05D5\u05E7 \u05DB\u05DC \u05E0\u05E7\u05D5\u05D3\u05D4 \u05D1\u05D3\u05E8\u05DA. \u05D4\u05E9\u05E2\u05D5\u05DF \u05DE\u05E2\u05D5\u05D2\u05DC \u05DC\u05D3\u05E7\u05D4 \u05D4\u05E7\u05E8\u05D5\u05D1\u05D4.")));
+}
+function Explain() {
+    const [i, go] = (0, react_1.useState)(0);
+    return react_1.default.createElement("div", { className: "panel split science" },
+        react_1.default.createElement("div", { className: "controls" },
+            react_1.default.createElement("h2", null, "\u05E0\u05E1\u05D9\u05E2\u05D4 \u05D0\u05D7\u05EA, \u05E9\u05DC\u05D5\u05E9 \u05E9\u05D0\u05DC\u05D5\u05EA"),
+            react_1.default.createElement("div", { className: "presets" }, names.map((name, j) => react_1.default.createElement("button", { key: j, "aria-pressed": i === j, onClick: () => go(j) }, name))),
+            react_1.default.createElement("h3", null, ['כמה קילומטרים עברנו בשעתיים?', 'כמה קילומטרים עברנו בכל שעה?', 'כמה שעות נמשכה הנסיעה?'][i]),
+            react_1.default.createElement("p", null, ['במהירות קבועה של 60 קמ״ש עוברים 60 ק״מ בשעה הראשונה ועוד 60 בשעה השנייה. במקום לחבר פעמיים, אפשר לכפול בשתיים.', 'עברנו 120 ק״מ בשעתיים במהירות קבועה. מחלקים את הדרך לשני חלקים שווים. כל חלק מראה כמה עברנו בשעה אחת.', 'בכל שעה עוברים 60 ק״מ. כדי לעבור 120 ק״מ צריך שני קטעים של 60 ק״מ, כלומר שעתיים.'][i]),
+            react_1.default.createElement("div", { className: "gResult" },
+                react_1.default.createElement("div", null, rules[i]),
+                react_1.default.createElement("div", { dir: "ltr" },
+                    ['60 × 2 = 120', '120 ÷ 2 = 60', '120 ÷ 60 = 2'][i],
+                    " ",
+                    react_1.default.createElement("bdi", { dir: "rtl" }, units[i]))),
+            react_1.default.createElement("button", { className: "primary", onClick: () => go((i + 1) % 3) }, i === 2 ? 'בחזרה לדרך' : 'לשאלה הבאה')),
+        react_1.default.createElement("div", { className: "board" },
+            react_1.default.createElement("h2", null, "120 \u05E7\u05F4\u05DE \u05D1\u05E9\u05E2\u05EA\u05D9\u05D9\u05DD"),
+            react_1.default.createElement("svg", { viewBox: "-6 0 552 285", dir: "ltr", role: "img", "aria-label": "\u05D4\u05DE\u05DB\u05D5\u05E0\u05D9\u05EA \u05D1\u05D0\u05DE\u05E6\u05E2 \u05D4\u05D3\u05E8\u05DA \u05D0\u05D7\u05E8\u05D9 \u05E9\u05E2\u05D4" },
+                react_1.default.createElement(scenes_1.Road, { progress: .5, distance: 120 })),
+            react_1.default.createElement("div", { className: 'segments focus' + i, dir: "ltr" }, [1, 2].map(j => react_1.default.createElement("div", { key: j, dir: "rtl" },
+                react_1.default.createElement("b", null, "60 \u05E7\u05F4\u05DE"),
+                react_1.default.createElement("span", null, "\u05E9\u05E2\u05D4 \u05D0\u05D7\u05EA")))),
+            react_1.default.createElement("p", null,
+                "\u05D0\u05D7\u05E8\u05D9 \u05D7\u05E6\u05D9 \u05E9\u05E2\u05D4 \u05E2\u05D1\u05E8\u05E0\u05D5 \u05D7\u05E6\u05D9 \u05DE\u05D4\u05E7\u05D8\u05E2 \u05D4\u05E8\u05D0\u05E9\u05D5\u05DF, \u05DB\u05DC\u05D5\u05DE\u05E8 30 \u05E7\u05F4\u05DE. \u05D7\u05E6\u05D9 \u05E9\u05E2\u05D4 \u05DB\u05D5\u05EA\u05D1\u05D9\u05DD 0.5 \u05E9\u05E2\u05D5\u05EA, \u05D5\u05D1\u05E9\u05E2\u05D5\u05DF \u05E8\u05D5\u05D0\u05D9\u05DD ",
+                react_1.default.createElement("bdi", null, "0:30"),
+                ".")));
+}
+exports.motion = {
+    id: 'motion', category: 'פיזיקה', title: 'דרך, מהירות וזמן', hook: 'אם נוסעים פי שניים מהר יותר, מתי מגיעים?', intro: 'בחרו מה חסר, שנו את שני הנתונים האחרים וצאו לדרך במהירות קבועה.', Explore, Explain,
+    terms: [['דרך', 'אורך המסלול שעברנו. כאן מודדים אותה בקילומטרים (ק״מ).'], ['מהירות קבועה', 'בפרקי זמן שווים עוברים מרחקים שווים. מהירות של 60 קמ״ש פירושה 60 קילומטרים בכל שעה.'], ['זמן', 'משך הנסיעה. כדי להמיר דקות לשעות מחלקים ב־60.'], ['תוצאה מעוגלת', 'הסימן ≈ אומר שהמספר קרוב לתוצאה המדויקת. בחישוב עצמו משתמשים בערך המלא.']],
+    questions: [
+        { title: 'רכבת נוסעת במהירות קבועה של 80 קמ״ש במשך 3 שעות. איזו דרך עברה?', options: ['83 ק״מ', '160 ק״מ', '240 ק״מ', '320 ק״מ'], correct: 2, hint: 'בכל שעה מוסיפים עוד 80 ק״מ.', why: 'שלושה קטעים של 80 ק״מ הם 240 ק״מ.' },
+        { title: 'רוכבת עברה 36 ק״מ ב־3 שעות במהירות קבועה. מה הייתה מהירותה?', options: ['12 קמ״ש', '33 קמ״ש', '39 קמ״ש', '108 קמ״ש'], correct: 0, hint: 'חלקו את הדרך בין שלוש שעות.', why: '36 חלקי 3 הם 12 קילומטרים בכל שעה.' },
+        { title: 'כמה זמן ייקח לעבור 150 ק״מ במהירות של 50 קמ״ש?', options: ['שעה', 'שעתיים', 'חמש שעות', 'שלוש שעות'], correct: 3, hint: 'כמה קטעים של 50 יש ב־150?', why: '150 חלקי 50 הם 3. כל קטע נמשך שעה.' },
+        { title: 'מה הדרך שנעבור בחצי שעה במהירות של 70 קמ״ש?', options: ['70 ק״מ', '35 ק״מ', '140 ק״מ', '7 ק״מ'], correct: 1, hint: 'בחצי מהזמן נעבור חצי מהדרך שעוברים בשעה.', why: '70 כפול חצי הם 35 ק״מ.' },
+        { title: 'הנסיעה נמשכה שעה וחצי. איך נכתוב את הזמן בשעות בנוסחה?', options: ['1.3', '1.05', '1.5', '90'], correct: 2, hint: 'כמה הן 30 דקות מתוך 60?', why: '30 חלקי 60 הם 0.5. מוסיפים שעה שלמה ומקבלים 1.5 שעות.' },
+        { title: 'באותו מסלול, בלי עצירות, הכפלנו את המהירות. מה יקרה לזמן הנסיעה?', options: ['יתקצר בחצי', 'יוכפל', 'יישאר זהה', 'יתארך בשעה'], correct: 0, hint: 'נסו 120 ק״מ במהירות 60 ואז במהירות 120.', why: 'את אותה דרך נעבור בשעה אחת במקום בשעתיים.' }
+    ]
+};
 
 };
 modules["./pyQuestions"]=function(exports,require){
@@ -848,6 +1270,88 @@ exports.pythagoras = { id: 'pythagoras', category: 'מתמטיקה', title: 'מ�
     }) };
 
 };
+modules["./scenes"]=function(exports,require){
+"use strict";
+var __importDefault = (this && this.__importDefault) || function (mod) {
+    return (mod && mod.__esModule) ? mod : { "default": mod };
+};
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.Block = Block;
+exports.FloatArt = FloatArt;
+exports.Car = Car;
+exports.Road = Road;
+exports.RideArt = RideArt;
+const react_1 = __importDefault(require("react"));
+function Block({ size = 100 }) {
+    return react_1.default.createElement("g", { transform: 'scale(' + size / 100 + ')' },
+        react_1.default.createElement("rect", { width: "100", height: "100", fill: "#ffac40", stroke: "#994619", strokeWidth: "3", rx: "7" }),
+        react_1.default.createElement("rect", { x: "10", y: "10", width: "80", height: "80", rx: "4", fill: "#ffd079", stroke: "#bf6227", strokeWidth: "3" }),
+        react_1.default.createElement("path", { d: "M10 36H90M10 64H90", stroke: "#cb7632", strokeWidth: "3" }),
+        react_1.default.createElement("path", { d: "M14 14L86 86M86 14L14 86", stroke: "#b55619", strokeWidth: "14" }),
+        react_1.default.createElement("path", { d: "M14 14L86 86M86 14L14 86", stroke: "#ffb147", strokeWidth: "9" }),
+        [15, 85].map(x => [15, 85].map(y => react_1.default.createElement("circle", { key: x + '-' + y, cx: x, cy: y, r: "2.7", fill: "#8e411d" }))));
+}
+function FloatArt() {
+    return react_1.default.createElement("g", { transform: "translate(0 13)" },
+        react_1.default.createElement("ellipse", { cx: "170", cy: "193", rx: "128", ry: "10", fill: "#a2d4df", opacity: ".55" }),
+        react_1.default.createElement("path", { d: "M48 46V178Q48 193 64 193H276Q292 193 292 178V46", fill: "#f5ffff", stroke: "#276795", strokeWidth: "4" }),
+        react_1.default.createElement("path", { d: "M51 100H289V176Q289 190 275 190H65Q51 190 51 176Z", fill: "#99e6f8" }),
+        react_1.default.createElement("g", { transform: "translate(123 51)" },
+            react_1.default.createElement("g", { className: "bobbing" },
+                react_1.default.createElement(Block, { size: 94 }))),
+        react_1.default.createElement("path", { d: "M51 100q20 -10 40 0t40 0t40 0t40 0t40 0t38 0V178Q289 190 275 190H65Q51 190 51 178Z", fill: "#249fe7", opacity: ".36" }),
+        react_1.default.createElement("path", { d: "M51 100q20 -10 40 0t40 0t40 0t40 0t40 0t38 0", stroke: "#1786c3", strokeWidth: "3", fill: "none" }),
+        react_1.default.createElement("path", { d: "M62 58V169Q62 178 70 178", fill: "none", stroke: "white", strokeWidth: "5", strokeLinecap: "round" }),
+        [[90, 130, 6], [104, 157, 4], [252, 148, 8], [240, 127, 4], [224, 170, 3]].map(([x, y, r]) => react_1.default.createElement("circle", { key: x, cx: x, cy: y, r: r, fill: "#d2f9ff", stroke: "#55b1e1", strokeWidth: "1.5" })));
+}
+function Car({ turn = 0 }) {
+    return react_1.default.createElement("g", { stroke: "#343055", strokeWidth: "2.5", strokeLinejoin: "round" },
+        react_1.default.createElement("path", { d: "M-45 -14V-29Q-44 -34 -32 -35L-20 -51Q-17 -55 -9 -55H10Q16 -55 21 -49L33 -34L45 -30Q51 -28 51 -15V-10H-45Z", fill: "#ff6349" }),
+        react_1.default.createElement("path", { d: "M-24 -34L-13 -49H-4V-34ZM2 -49H11Q15 -49 25 -34H2Z", fill: "#beefff", strokeWidth: "2" }),
+        react_1.default.createElement("path", { d: "M-41 -28H-34M41 -24H49", stroke: "#ffe97a", strokeWidth: "5" }),
+        react_1.default.createElement("path", { d: "M-42 -13H50", stroke: "#b83c33", strokeWidth: "4" }),
+        react_1.default.createElement("path", { d: "M4 -28H10", strokeLinecap: "round" }),
+        [-26, 31].map(x => react_1.default.createElement("g", { key: x, transform: 'translate(' + x + ' -11) rotate(' + turn + ')' },
+            react_1.default.createElement("circle", { r: "11", fill: "#383b58" }),
+            react_1.default.createElement("circle", { r: "6.5", fill: "#edf1ff" }),
+            react_1.default.createElement("path", { d: "M0 -5V5M-5 0H5", strokeWidth: "2", stroke: "#949cbe" }))));
+}
+function Road({ progress, thumb = false, distance = 0 }) {
+    return react_1.default.createElement("g", null,
+        react_1.default.createElement("rect", { width: "540", height: "226", rx: "20", fill: "#d9f3ff" }),
+        react_1.default.createElement("circle", { cx: "113", cy: "60", r: "29", fill: "#ffcd42" }),
+        react_1.default.createElement("g", { fill: "#fff" },
+            react_1.default.createElement("path", { d: "M167 78a14 14 0 0 1 12 -21a21 21 0 0 1 41 1a13 13 0 0 1 9 20Z" }),
+            react_1.default.createElement("path", { d: "M355 51a11 11 0 0 1 11 -16a18 18 0 0 1 34 -2a12 12 0 0 1 11 18Z" })),
+        react_1.default.createElement("path", { d: "M0 130L93 81L172 117L288 44L426 128L480 87L540 121V186H0Z", fill: "#97afdc" }),
+        react_1.default.createElement("path", { d: "M247 70L288 44L334 72L306 68L293 78L276 65Z", fill: "#fff" }),
+        react_1.default.createElement("path", { d: "M0 114Q92 80 230 135Q380 63 540 122V188H0Z", fill: "#79c795" }),
+        react_1.default.createElement("path", { d: "M0 151Q90 117 259 144Q450 105 540 148V190H0Z", fill: "#b4df79" }),
+        [32, 181, 367, 397, 514].map((x, i) => react_1.default.createElement("g", { key: x, transform: 'translate(' + x + ' 163) scale(' + (i % 2 ? .77 : 1) + ')' },
+            react_1.default.createElement("rect", { x: "-4", y: "-25", width: "8", height: "26", fill: "#985733" }),
+            react_1.default.createElement("path", { d: "M0 -68L-17 -35H-10L-22 -16H22L10 -35H17Z", fill: "#228d72" }))),
+        react_1.default.createElement("rect", { y: "166", width: "540", height: "46", fill: "#525773" }),
+        react_1.default.createElement("path", { d: "M0 197H540", stroke: "white", strokeWidth: "4", strokeDasharray: "21 15" }),
+        react_1.default.createElement("path", { d: "M0 213H540", stroke: "#303550", strokeWidth: "5" }),
+        react_1.default.createElement("path", { d: "M58 164V109M482 164V90", stroke: "#23284a", strokeWidth: "4" }),
+        react_1.default.createElement("path", { d: "M58 108H93L83 119L93 130H58Z", fill: "#7040e5" }),
+        react_1.default.createElement("g", { transform: "translate(482 90)" },
+            react_1.default.createElement("rect", { width: "40", height: "24", fill: "#fff", stroke: "#23284a" }),
+            Array.from({ length: 15 }, (_, i) => i % 2 ? null : react_1.default.createElement("rect", { key: i, x: i % 5 * 8, y: Math.floor(i / 5) * 8, width: "8", height: "8", fill: "#23284a" }))),
+        react_1.default.createElement("g", { transform: 'translate(' + (58 + 424 * progress) + ' 184)' },
+            react_1.default.createElement("g", { className: thumb ? 'cruise' : '' },
+                react_1.default.createElement("g", { transform: thumb ? 'scale(1.8)' : 'scale(1)' },
+                    react_1.default.createElement(Car, { turn: progress * 2200 })))),
+        !thumb && react_1.default.createElement("g", null,
+            react_1.default.createElement("path", { d: "M58 241H482", stroke: "#d7d7ef", strokeWidth: "7", strokeLinecap: "round" }),
+            react_1.default.createElement("path", { d: 'M58 241H' + (58 + 424 * progress), stroke: "#7243dd", strokeWidth: "7", strokeLinecap: "round" }),
+            react_1.default.createElement("circle", { cx: 58 + 424 * progress, cy: "241", r: "8", stroke: "#7243dd", strokeWidth: "4", fill: "white" }),
+            [0, .5, 1].map(t => react_1.default.createElement("text", { key: t, x: 58 + 424 * t, y: "268", fontSize: "19", fill: "#28274a" }, distance * t))));
+}
+function RideArt() { return react_1.default.createElement("g", { transform: "translate(16 69) scale(.57)" },
+    react_1.default.createElement(Road, { progress: .45, thumb: true })); }
+
+};
 modules["./shared"]=function(exports,require){
 "use strict";
 var __importDefault = (this && this.__importDefault) || function (mod) {
@@ -872,14 +1376,14 @@ function Icon({ n }) {
     return react_1.default.createElement("svg", { "aria-hidden": "true", viewBox: "0 0 24 24", width: "21", height: "21", stroke: "currentColor", fill: "none", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" },
         react_1.default.createElement("path", { d: icons[n] }));
 }
-function Slider({ name, min = 1, max = 10, v, set, color = 'blue', unit = '' }) {
+function Slider({ name, min = 1, max = 10, step = 1, v, set, color = 'blue', unit = '' }) {
     return react_1.default.createElement("label", { className: 'slider ' + color },
         react_1.default.createElement("b", null, name),
         react_1.default.createElement("output", null,
             v,
             " ",
             unit),
-        react_1.default.createElement("input", { type: "range", dir: "ltr", "aria-label": name, min: min, max: max, value: v, onChange: e => set(+e.target.value), style: { '--p': 100 * (v - min) / (max - min) + '%' } }));
+        react_1.default.createElement("input", { type: "range", dir: "ltr", "aria-label": name, min: min, max: max, step: step, value: v, onChange: e => set(+e.target.value), style: { '--p': 100 * (v - min) / (max - min) + '%' } }));
 }
 function Reset({ run }) { return react_1.default.createElement("button", { className: "soft small", onClick: run },
     react_1.default.createElement(Icon, { n: "reset" }),

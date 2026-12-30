@@ -11,5 +11,7 @@ js+='require("./main");'
 new Function(js)
 fs.mkdirSync('dist',{recursive:true})
 fs.writeFileSync('dist/index.html',read('index.html').replace('</head>',()=>'<style>'+read('src/style.css')+'</style></head>').replace(/<script.*?<\/script>/,()=>'<script>(()=>{'+js.replace(/<\/script/gi,'<\\/script')+'})();</script>'))
-
-
+// Keep the portable copy and the GitHub Pages entry point identical.
+fs.mkdirSync('docs',{recursive:true})
+fs.copyFileSync('dist/index.html','docs/index.html')
+fs.writeFileSync('docs/.nojekyll','')

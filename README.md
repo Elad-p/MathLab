@@ -33,3 +33,9 @@ Install Node.js 22.12+ or 24 and npm. Run the following commands from the extrac
 מעבדת גאוס נמצאת בקובץ src/gauss.tsx. לחיצה על איבר מדגישה את האיבר באותו מרחק מהקצה השני. בסדרה בעלת מספר אי־זוגי של איברים, האיבר האמצעי נספר פעם אחת. במסך ההסבר מדגימים את נוסחת הסכום בעזרת שתי שורות הפוכות.
 
 בדיקה מהירה: בסדרה מ־1 עד 100, לחצו על 17 ובדקו ש־84 מודגש ושסכום הסדרה 5,050. בחרו בדוגמה של שבעה איברים ובדקו שהאמצעי הוא 11 והסכום 77.
+
+## GitHub Pages
+
+The publishing source is the docs folder on main. Run `node build.cjs` after changing the application. This generates identical standalone HTML files in dist and docs. Check the result and commit the source with both generated files and docs/.nojekyll. GitHub Pages publishes the committed docs folder. The separate Vite build does not refresh docs.
+
+The public site contains only the browser application. Do not place private information or credentials in the project or its published files.

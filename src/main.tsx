@@ -8,8 +8,13 @@ import {stats} from './stats'
 import {gauss} from './gauss'
 import {density} from './density'
 import {motion} from './motion'
+import {chance} from './chance'
+import {dimensions} from './dimensions'
+import {loop} from './loop'
+import {Pilot} from './pilot'
 import './style.css'
-const labs:Lab[]=[pythagoras,lever,stats,gauss,density,motion]
+const pilot:Lab={...density,id:'archimedes',title:'ארכימדס בתלת־ממד',hook:'מה יצוף ומה ישקע? גלו בשולחן ניסוי שאפשר לסובב.',terms:[]}
+const labs:Lab[]=[dimensions,chance,loop,pythagoras,lever,stats,gauss,density,motion,pilot]
 const tabs=['חוקרים','למה זה עובד?','מתרגלים'], paths=['explore','explain','practice']
 function App(){
  const [legs,setLegs]=React.useState([3,4])
@@ -18,6 +23,7 @@ function App(){
  React.useEffect(()=>{function change(){route(location.hash);open(false);window.scrollTo(0,0)}window.addEventListener('hashchange',change);return ()=>window.removeEventListener('hashchange',change)},[])
  React.useEffect(()=>{document.title=lab?lab.title+' | מעבדת החשבון':'מעבדת החשבון'},[lab])
  const home=()=>location.hash='home'
+ if(lab===pilot)return <Pilot/>
  return <>
  <header><div className="wrap bar">
  <button className="brand" onClick={home} aria-label="מעבדת החשבון, דף הבית"><Logo/>מעבדת החשבון</button>
@@ -28,7 +34,7 @@ function App(){
  {!lab?<><Heading>מה נחקור היום?</Heading>
  <div className="filters" role="group" aria-label="סינון לפי תחום">{['הכול',...new Set(labs.map(l=>l.category))].map(c=><button key={c} aria-pressed={category===c} onClick={()=>filter(c)}>{c}</button>)}</div>
  <div className="cards">{labs.filter(l=>category==='הכול'||category===l.category).map(l=><a href={'#'+l.id+'/explore'} key={l.id} className={'panel card '+l.id}>
- <div className="thumb"><span className="tag">{l.category}</span><Art id={l.id}/></div>
+ <div className="thumb"><span className="tag">{l.category}</span>{l===pilot?<span className="beta13">ניסיוני</span>:labs.indexOf(l)<3?<span className="beta13">חדש</span>:null}<Art id={l.id}/></div>
  <div className="body"><h2>{l.title}</h2><p>{l.hook}</p><div className="primary">למעבדה</div></div>
  </a>)}</div></>:<>
  <Heading>{lab.title}</Heading>
@@ -40,4 +46,3 @@ function App(){
  </>
 }
 createRoot(document.getElementById('root')!).render(<App/>)
-

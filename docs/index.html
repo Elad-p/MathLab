@@ -178,6 +178,46 @@ nav{grid-area:2/1/3/3;justify-content:space-around}nav button{padding:10px 2px;g
  .science .controls .gResult{padding:8px 12px}
  .science .board p{line-height:1.35}
 }
+
+/* Exploration modules */
+.dimensions{--bg:#e1f3ff;--dot:#bfdaf3}.chance{--bg:#fff0db;--dot:#f7d7ae}.loop{--bg:#e0f8ea;--dot:#bee4d9}.archimedes{--bg:#f8f0dc;--dot:#d8cdbd}
+.beta13{position:absolute;left:12px;top:12px;border-radius:30px;padding:3px 12px;color:white;background:#08776b;font-weight:bold;font-size:15px;z-index:2}.archimedes .beta13{background:#2d3b55}
+.card:is(:hover,:focus-visible) .lift13{animation:rise13 1.5s ease-in-out infinite}
+@keyframes rise13{50%{translate:0 -11px}}
+.newLab .board{min-width:0;gap:14px}.newLab .board .view13{width:100%;max-height:310px}.newLab .controls{gap:15px}.newLab small{color:#575c7c}.newLab button:disabled{opacity:.54}
+.pick13,.goals13,.roll13{display:flex;align-items:stretch;gap:5px;width:100%}.pick13{padding:4px;background:#efedfb;border-radius:15px}.pick13 button,.goals13 button,.roll13 button{border-radius:11px;flex:1;padding:9px 4px;font-size:16px;line-height:1.3}
+.pick13 button[aria-pressed=true]{color:#5825bd;background:white;box-shadow:0 2px 6px #36226b21}.pick13 button:hover,.goals13 button:hover{color:#5522b7;background:#f8f5ff}
+.dimSteps{padding:16px 22px;border-bottom:1px solid #e3e0f5}.dimSteps button{font-size:19px}.read13{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;padding:12px 8px;border-radius:16px;background:#eee8ff;width:100%;font-weight:bold;color:#4d3184}.read13 b{font-size:23px;color:#5326ae}.sub13{color:#6330c4}
+.goals13{flex-wrap:wrap}.goals13 button{background:#e9f3ff;min-width:29px;padding:9px 1px;color:#17558f}.goals13 button[aria-pressed=true],.hist13 button[aria-pressed=true] b{color:white;background:#6534ca}
+.dice13{display:flex;align-items:center;justify-content:space-around;gap:6px;text-align:center}.dice13 svg{width:50%;animation:roll13 .34s ease-out}.dice13 b{display:block;color:#5124b7;font-size:23px}
+@keyframes roll13{from{opacity:.45;transform:translateY(-13px) rotate(-9deg)}}
+.trail13{min-height:29px;display:flex;gap:3px;justify-content:center;flex-wrap:wrap}.trail13 span{border-radius:8px;font-size:14px;padding:4px 6px;background:#eeeefa;min-width:26px;text-align:center}.trail13 .hit{background:#b0f2db;color:#086153}
+.hist13,.keys13{display:flex;gap:6px;width:100%;justify-content:center}.keys13{gap:18px;font-size:16px;font-weight:bold}.keys13 span:before{content:'';display:inline-block;width:18px;height:11px;border-radius:3px;background:#468eee;margin-left:6px}.keys13 span+span:before{height:4px;background:#e47419;vertical-align:middle}
+.hist13 button{display:flex;flex:1;flex-direction:column;align-items:center;padding:0;gap:4px;max-width:110px;min-width:0}.hist13 span{background:#e9edfd;border-radius:8px 8px 0 0;width:100%;height:clamp(120px,24vh,217px);position:relative}.hist13 i,.hist13 em{position:absolute;left:0;bottom:0;width:100%}.hist13 i{background:#438def;border-radius:7px 7px 0 0;transition:height .25s}.hist13 em{height:4px;background:#ec7816;box-shadow:0 0 0 1px #fff;border-radius:3px}.hist13 b{width:100%;border-radius:7px}.hist13 button[aria-pressed=true] i{background:#8355da}
+.matrix13{display:grid;grid-template-columns:repeat(7,1fr);width:min(100%,340px);gap:4px;align-items:center}.matrix13 button{padding:4px 0;border-radius:7px;background:#e8eefb}.matrix13 .hot{background:#6733c5;color:white}.matrix13 .last{outline:3px solid #f29f19}
+.energy13{width:100%;font-size:16px;color:#1c5cae}.energy13 b+b{color:#6534bd}.energy13>div+div{margin-top:4px;background:#8c59db;height:15px;border-radius:10px;overflow:hidden}.energy13 i{display:block;height:100%;background:#409cf4}.check13{display:flex;align-items:center;gap:8px;font-weight:bold}.check13 input{width:21px;height:21px;accent-color:#6834d9}
+@media(max-width:760px){.newLab .board .view13{max-height:230px}.newLab .board{gap:9px}.newLab .controls{display:flex!important}.dimSteps{padding:9px}.dimSteps button{font-size:15px}.goals13{gap:3px}.goals13 button{min-width:24px}.read13 b{font-size:18px}.hist13{gap:3px}.hist13 span{height:126px}.hist13 b{font-size:15px}.energy13{font-size:14px}.newLab .meterRow b{font-size:16px}.matrix13{max-width:300px}.matrix13 button{font-size:16px}.newLab .controls:has(.dice13){gap:8px}.newLab .controls .dice13 svg{max-height:76px}.beta13{font-size:13px;left:7px;top:7px}}
+/* Hydrostatics workbench */
+.pilot13{--ink:#24324b;--tone:#147d7e;--border:#d5cbb7;color:var(--ink);font:17px/1.38 Arial,sans-serif;background:radial-gradient(ellipse at 45% 38%,#fffaf0,#f3ead8);padding:0 clamp(10px,2.4vw,46px) 16px;min-height:100svh}
+.pilot13 button{border-radius:7px;box-shadow:none;padding:8px 11px;font-size:16px;line-height:1.25}
+.ptHead,.ptTools,.ptShelf>div,.ptCalc,.ptFoot,.ptHead>div{display:flex;align-items:center;gap:12px}
+.ptHead{max-width:1520px;margin:auto;min-height:82px;border-bottom:1px solid var(--border)}.ptHead strong{font-size:30px;letter-spacing:-1px}.ptHead small,.ptFoot small,.ptShelf small{color:#58554c}.ptHead>span{border-radius:5px;padding:3px 9px;background:#e0eee4;color:#10695e;font-weight:bold;font-size:14px;border:1px solid #9dbfb3}.ptHead button,.ptPlain{border:1px solid var(--border);background:#fffbf2}.ptHead .pBack{margin-left:10px}.pReset{margin-right:auto}
+.ptLayout{display:grid;direction:ltr;grid-template-columns:minmax(0,1fr) minmax(325px,30%);gap:16px;max-width:1520px;margin:14px auto}.ptLayout>div{direction:rtl}
+.ptScene,.ptBox,.ptShelf button,.ptTools{background:#fff9eead;border:1px solid var(--border);border-radius:12px;box-shadow:0 3px 5px #68501a08}
+.ptScene{display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;background:#fffaef55;overflow:hidden;min-width:0}
+.ptStamp{position:absolute;top:12px;left:16px;color:#837663;font:12px monospace;letter-spacing:1.4px}
+.tank13{width:100%;max-height:64vh;min-height:340px;touch-action:pan-y;cursor:grab;overflow:hidden}.tank13:active{cursor:grabbing}.call13{cursor:pointer}.call13:hover rect{stroke:#0c807d;stroke-width:2}
+.ptFoot{flex-direction:column;gap:7px;margin:0 auto 12px;z-index:1}.ptTools{padding:3px;gap:4px;background:#fffcf5;box-shadow:0 3px 9px #45391d13}.ptTools button{padding:7px}.ptTools button:hover,.ptTools button[aria-pressed=true],.ptPlain:hover{background:#dcefe8;color:#046d68}
+.ptSide{display:flex;flex-direction:column;gap:10px;min-width:0}.ptBox{display:flex;flex-direction:column;gap:12px;padding:16px;flex:1}.ptBox h2{font-size:22px}.ptBox h3,.ptShelf h3{font-size:19px}.ptBox p{font-size:16px;color:#45483f}.ptBox .pick13{background:#ece4d5;border-radius:8px;gap:2px}.ptBox .pick13 button{padding:7px 2px;font-size:15px}.ptBox button[aria-pressed=true],.ptShelf button[aria-pressed=true]{background:#fffdf7;color:#075f64;box-shadow:inset 0 0 0 1.6px #148483}.ptBox output{background:#e0f2ec;color:#12595b;border-radius:5px;font:700 16px Arial;padding:3px 9px}
+.ptBox .slider{gap:2px}.ptBox input::-webkit-slider-runnable-track{height:6px}.ptBox input::-webkit-slider-thumb{height:20px;width:20px;margin-top:-7px;border-width:4px}
+.ptBox .fluid13{display:flex;justify-content:flex-start;gap:9px;border:1px solid var(--border);text-align:right}.fluid13 i{width:13px;height:13px;border-radius:50%}.fluid13 span{font-size:13px;font-weight:400}.fluid13 b{margin-right:auto}.ptRead{flex:none;gap:8px}.ptCalc{justify-content:space-between;font-size:16px}.ptCalc b{font-weight:700}.ptStatus{background:#dbeee4;color:#086156;border-radius:5px;padding:4px 12px}.ptScale{height:7px;border-radius:5px;background:#e8dfcb;overflow:hidden}.ptScale i{height:100%;display:block;transition:width .2s}
+.ptBox .ptRun{background:#263b59;color:white;min-height:40px}.ptRun:hover{background:#115b64}
+.ptShelf{max-width:1520px;margin:auto}.ptShelf h3{margin:0 3px 7px}.ptShelf>div{gap:8px}.ptShelf button{flex:1;gap:10px;min-height:68px;text-align:right;background:#fffaf0}.ptShelf small{display:block;font-size:14px;font-weight:400;margin-top:3px}.ptShelf button:hover{border-color:#25877c;background:white}.ptShelf svg{flex:none}
+@media(min-width:901px) and (max-height:830px){.ptBox{gap:7px;padding:11px 13px}.ptBox p,.ptCalc{font-size:15px}.ptHead{min-height:62px}.ptLayout{margin:9px auto}.ptShelf button{min-height:58px;padding:5px}.ptShelf h3{font-size:16px;margin-bottom:4px}.ptShelf svg{width:43px}.ptFoot{flex-direction:row}.tank13{max-height:62vh}.ptBox .pick13 button{padding:6px 1px}}
+@media(max-width:1000px){.ptHead small{display:none}.ptShelf button{padding:6px;gap:4px}.ptShelf svg{width:34px}}
+@media(max-width:900px){.ptLayout{display:flex;flex-direction:column;gap:9px;margin:9px auto}.ptHead strong{font-size:25px}.ptHead{min-height:62px}.ptSide{display:grid;grid-template-columns:1fr 1fr}.ptShelf>div{display:grid;grid-template-columns:repeat(3,1fr)}.tank13{min-height:0;max-height:420px}.ptBox{gap:8px;padding:12px}.ptFoot{margin-bottom:8px}.ptHead button{font-size:14px}}
+@media(max-width:620px){.ptSide{display:flex}.ptHead{gap:5px;justify-content:space-between}.ptHead>span{font-size:11px;padding:3px}.ptHead .pBack,.ptHead .pReset{margin:0;padding:7px;font-size:0;gap:0}.ptHead strong{font-size:21px}.ptStamp{font-size:9px;top:4px;left:9px}.ptShelf button{font-size:14px;min-height:52px}.ptShelf small{font-size:12px}.ptShelf>div{grid-template-columns:1fr 1fr}.ptFoot small{font-size:12px}.ptFoot{gap:4px}.ptBox p{font-size:15px}.ptScene{padding-top:9px}.ptScene .tank13{width:100%}.call13 text{font-size:19px}.ptScene .call13 text:last-child{font-size:18px}.ptRead{gap:6px}}
+@media(prefers-reduced-motion:reduce){.newLab *,.pilot13 *,.card .lift13{animation:none!important;transition:none!important}}
 </style></head><body style="margin:0"><div id="root"></div><script>(()=>{/*This distribution includes React, React DOM and Scheduler (MIT).
 Copyright (c) Meta Platforms, Inc. and affiliates.
 Copyright (c) Facebook, Inc. and its affiliates.
@@ -208,6 +248,7 @@ const common=fn=>{let m;return ()=>{if(!m){m={exports:{}};fn(m.exports,m)}return
 `).replace(Pi,``)}function Ii(e,t,n){if(t=Fi(t),Fi(e)!==t&&n)throw Error(a(425))}function Li(){}var Ri=null,zi=null;function Bi(e,t){return e===`textarea`||e===`noscript`||typeof t.children==`string`||typeof t.children==`number`||typeof t.dangerouslySetInnerHTML==`object`&&t.dangerouslySetInnerHTML!==null&&t.dangerouslySetInnerHTML.__html!=null}var Vi=typeof setTimeout==`function`?setTimeout:void 0,Hi=typeof clearTimeout==`function`?clearTimeout:void 0,Ui=typeof Promise==`function`?Promise:void 0,Wi=typeof queueMicrotask==`function`?queueMicrotask:Ui===void 0?Vi:function(e){return Ui.resolve(null).then(e).catch(Gi)};function Gi(e){setTimeout(function(){throw e})}function Ki(e,t){var n=t,r=0;do{var i=n.nextSibling;if(e.removeChild(n),i&&i.nodeType===8){if(n=i.data,n===`/$`){if(r===0){e.removeChild(i),kn(t);return}r--}else n!==`$`&&n!==`$?`&&n!==`$!`||r++}n=i}while(n);kn(t)}function qi(e){for(;e!=null;e=e.nextSibling){var t=e.nodeType;if(t===1||t===3)break;if(t===8){if(t=e.data,t===`$`||t===`$!`||t===`$?`)break;if(t===`/$`)return null}}return e}function Ji(e){e=e.previousSibling;for(var t=0;e;){if(e.nodeType===8){var n=e.data;if(n===`$`||n===`$!`||n===`$?`){if(t===0)return e;t--}else n===`/$`&&t++}e=e.previousSibling}return null}var Yi=Math.random().toString(36).slice(2),Xi=`__reactFiber$`+Yi,Zi=`__reactProps$`+Yi,Qi=`__reactContainer$`+Yi,$i=`__reactEvents$`+Yi,ea=`__reactListeners$`+Yi,ta=`__reactHandles$`+Yi;function na(e){var t=e[Xi];if(t)return t;for(var n=e.parentNode;n;){if(t=n[Qi]||n[Xi]){if(n=t.alternate,t.child!==null||n!==null&&n.child!==null)for(e=Ji(e);e!==null;){if(n=e[Xi])return n;e=Ji(e)}return t}e=n,n=e.parentNode}return null}function ra(e){return e=e[Xi]||e[Qi],!e||e.tag!==5&&e.tag!==6&&e.tag!==13&&e.tag!==3?null:e}function ia(e){if(e.tag===5||e.tag===6)return e.stateNode;throw Error(a(33))}function aa(e){return e[Zi]||null}var oa=[],sa=-1;function ca(e){return{current:e}}function E(e){0>sa||(e.current=oa[sa],oa[sa]=null,sa--)}function D(e,t){sa++,oa[sa]=e.current,e.current=t}var la={},O=ca(la),k=ca(!1),ua=la;function da(e,t){var n=e.type.contextTypes;if(!n)return la;var r=e.stateNode;if(r&&r.__reactInternalMemoizedUnmaskedChildContext===t)return r.__reactInternalMemoizedMaskedChildContext;var i={},a;for(a in n)i[a]=t[a];return r&&(e=e.stateNode,e.__reactInternalMemoizedUnmaskedChildContext=t,e.__reactInternalMemoizedMaskedChildContext=i),i}function A(e){return e=e.childContextTypes,e!=null}function fa(){E(k),E(O)}function pa(e,t,n){if(O.current!==la)throw Error(a(168));D(O,t),D(k,n)}function ma(e,t,n){var r=e.stateNode;if(t=t.childContextTypes,typeof r.getChildContext!=`function`)return n;for(var i in r=r.getChildContext(),r)if(!(i in t))throw Error(a(108,we(e)||`Unknown`,i));return x({},n,r)}function ha(e){return e=(e=e.stateNode)&&e.__reactInternalMemoizedMergedChildContext||la,ua=O.current,D(O,e),D(k,k.current),!0}function ga(e,t,n){var r=e.stateNode;if(!r)throw Error(a(169));n?(e=ma(e,t,ua),r.__reactInternalMemoizedMergedChildContext=e,E(k),E(O),D(O,e)):E(k),D(k,n)}var _a=null,va=!1,ya=!1;function ba(e){_a===null?_a=[e]:_a.push(e)}function xa(e){va=!0,ba(e)}function Sa(){if(!ya&&_a!==null){ya=!0;var e=0,t=C;try{var n=_a;for(C=1;e<n.length;e++){var r=n[e];do r=r(!0);while(r!==null)}_a=null,va=!1}catch(t){throw _a!==null&&(_a=_a.slice(e+1)),At(Ft,Sa),t}finally{C=t,ya=!1}}return null}var Ca=[],wa=0,Ta=null,Ea=0,Da=[],Oa=0,ka=null,Aa=1,ja=``;function Ma(e,t){Ca[wa++]=Ea,Ca[wa++]=Ta,Ta=e,Ea=t}function Na(e,t,n){Da[Oa++]=Aa,Da[Oa++]=ja,Da[Oa++]=ka,ka=e;var r=Aa;e=ja;var i=32-Ut(r)-1;r&=~(1<<i),n+=1;var a=32-Ut(t)+i;if(30<a){var o=i-i%5;a=(r&(1<<o)-1).toString(32),r>>=o,i-=o,Aa=1<<32-Ut(t)+i|n<<i|r,ja=a+e}else Aa=1<<a|n<<i|r,ja=e}function Pa(e){e.return!==null&&(Ma(e,1),Na(e,1,0))}function Fa(e){for(;e===Ta;)Ta=Ca[--wa],Ca[wa]=null,Ea=Ca[--wa],Ca[wa]=null;for(;e===ka;)ka=Da[--Oa],Da[Oa]=null,ja=Da[--Oa],Da[Oa]=null,Aa=Da[--Oa],Da[Oa]=null}var j=null,M=null,N=!1,Ia=null;function La(e,t){var n=Kl(5,null,null,0);n.elementType=`DELETED`,n.stateNode=t,n.return=e,t=e.deletions,t===null?(e.deletions=[n],e.flags|=16):t.push(n)}function Ra(e,t){switch(e.tag){case 5:var n=e.type;return t=t.nodeType!==1||n.toLowerCase()!==t.nodeName.toLowerCase()?null:t,t!==null&&(e.stateNode=t,j=e,M=qi(t.firstChild),!0);case 6:return t=e.pendingProps===``||t.nodeType!==3?null:t,t!==null&&(e.stateNode=t,j=e,M=null,!0);case 13:return t=t.nodeType===8?t:null,t!==null&&(n=ka===null?null:{id:Aa,overflow:ja},e.memoizedState={dehydrated:t,treeContext:n,retryLane:1073741824},n=Kl(18,null,null,0),n.stateNode=t,n.return=e,e.child=n,j=e,M=null,!0);default:return!1}}function za(e){return!!(e.mode&1)&&!(e.flags&128)}function Ba(e){if(N){var t=M;if(t){var n=t;if(!Ra(e,t)){if(za(e))throw Error(a(418));t=qi(n.nextSibling);var r=j;t&&Ra(e,t)?La(r,n):(e.flags=e.flags&-4097|2,N=!1,j=e)}}else{if(za(e))throw Error(a(418));e.flags=e.flags&-4097|2,N=!1,j=e}}}function Va(e){for(e=e.return;e!==null&&e.tag!==5&&e.tag!==3&&e.tag!==13;)e=e.return;j=e}function Ha(e){if(e!==j)return!1;if(!N)return Va(e),N=!0,!1;var t;if((t=e.tag!==3)&&!(t=e.tag!==5)&&(t=e.type,t=t!==`head`&&t!==`body`&&!Bi(e.type,e.memoizedProps)),t&&=M){if(za(e))throw Ua(),Error(a(418));for(;t;)La(e,t),t=qi(t.nextSibling)}if(Va(e),e.tag===13){if(e=e.memoizedState,e=e===null?null:e.dehydrated,!e)throw Error(a(317));a:{for(e=e.nextSibling,t=0;e;){if(e.nodeType===8){var n=e.data;if(n===`/$`){if(t===0){M=qi(e.nextSibling);break a}t--}else n!==`$`&&n!==`$!`&&n!==`$?`||t++}e=e.nextSibling}M=null}}else M=j?qi(e.stateNode.nextSibling):null;return!0}function Ua(){for(var e=M;e;)e=qi(e.nextSibling)}function Wa(){M=j=null,N=!1}function Ga(e){Ia===null?Ia=[e]:Ia.push(e)}var Ka=b.ReactCurrentBatchConfig;function qa(e,t,n){if(e=n.ref,e!==null&&typeof e!=`function`&&typeof e!=`object`){if(n._owner){if(n=n._owner,n){if(n.tag!==1)throw Error(a(309));var r=n.stateNode}if(!r)throw Error(a(147,e));var i=r,o=``+e;return t!==null&&t.ref!==null&&typeof t.ref==`function`&&t.ref._stringRef===o?t.ref:(t=function(e){var t=i.refs;e===null?delete t[o]:t[o]=e},t._stringRef=o,t)}if(typeof e!=`string`)throw Error(a(284));if(!n._owner)throw Error(a(290,e))}return e}function Ja(e,t){throw e=Object.prototype.toString.call(t),Error(a(31,e===`[object Object]`?`object with keys {`+Object.keys(t).join(`, `)+`}`:e))}function Ya(e){var t=e._init;return t(e._payload)}function Xa(e){function t(t,n){if(e){var r=t.deletions;r===null?(t.deletions=[n],t.flags|=16):r.push(n)}}function n(n,r){if(!e)return null;for(;r!==null;)t(n,r),r=r.sibling;return null}function r(e,t){for(e=new Map;t!==null;)t.key===null?e.set(t.index,t):e.set(t.key,t),t=t.sibling;return e}function i(e,t){return e=Yl(e,t),e.index=0,e.sibling=null,e}function o(t,n,r){return t.index=r,e?(r=t.alternate,r===null?(t.flags|=2,n):(r=r.index,r<n?(t.flags|=2,n):r)):(t.flags|=1048576,n)}function s(t){return e&&t.alternate===null&&(t.flags|=2),t}function c(e,t,n,r){return t===null||t.tag!==6?(t=$l(n,e.mode,r),t.return=e,t):(t=i(t,n),t.return=e,t)}function l(e,t,n,r){var a=n.type;return a===ae?d(e,t,n.props.children,r,n.key):t!==null&&(t.elementType===a||typeof a==`object`&&a&&a.$$typeof===me&&Ya(a)===t.type)?(r=i(t,n.props),r.ref=qa(e,t,n),r.return=e,r):(r=Xl(n.type,n.key,n.props,null,e.mode,r),r.ref=qa(e,t,n),r.return=e,r)}function u(e,t,n,r){return t===null||t.tag!==4||t.stateNode.containerInfo!==n.containerInfo||t.stateNode.implementation!==n.implementation?(t=eu(n,e.mode,r),t.return=e,t):(t=i(t,n.children||[]),t.return=e,t)}function d(e,t,n,r,a){return t===null||t.tag!==7?(t=Zl(n,e.mode,r,a),t.return=e,t):(t=i(t,n),t.return=e,t)}function f(e,t,n){if(typeof t==`string`&&t!==``||typeof t==`number`)return t=$l(``+t,e.mode,n),t.return=e,t;if(typeof t==`object`&&t){switch(t.$$typeof){case re:return n=Xl(t.type,t.key,t.props,null,e.mode,n),n.ref=qa(e,null,t),n.return=e,n;case ie:return t=eu(t,e.mode,n),t.return=e,t;case me:var r=t._init;return f(e,r(t._payload),n)}if(Le(t)||_e(t))return t=Zl(t,e.mode,n,null),t.return=e,t;Ja(e,t)}return null}function p(e,t,n,r){var i=t===null?null:t.key;if(typeof n==`string`&&n!==``||typeof n==`number`)return i===null?c(e,t,``+n,r):null;if(typeof n==`object`&&n){switch(n.$$typeof){case re:return n.key===i?l(e,t,n,r):null;case ie:return n.key===i?u(e,t,n,r):null;case me:return i=n._init,p(e,t,i(n._payload),r)}if(Le(n)||_e(n))return i===null?d(e,t,n,r,null):null;Ja(e,n)}return null}function m(e,t,n,r,i){if(typeof r==`string`&&r!==``||typeof r==`number`)return e=e.get(n)||null,c(t,e,``+r,i);if(typeof r==`object`&&r){switch(r.$$typeof){case re:return e=e.get(r.key===null?n:r.key)||null,l(t,e,r,i);case ie:return e=e.get(r.key===null?n:r.key)||null,u(t,e,r,i);case me:var a=r._init;return m(e,t,n,a(r._payload),i)}if(Le(r)||_e(r))return e=e.get(n)||null,d(t,e,r,i,null);Ja(t,r)}return null}function h(i,a,s,c){for(var l=null,u=null,d=a,h=a=0,g=null;d!==null&&h<s.length;h++){d.index>h?(g=d,d=null):g=d.sibling;var _=p(i,d,s[h],c);if(_===null){d===null&&(d=g);break}e&&d&&_.alternate===null&&t(i,d),a=o(_,a,h),u===null?l=_:u.sibling=_,u=_,d=g}if(h===s.length)return n(i,d),N&&Ma(i,h),l;if(d===null){for(;h<s.length;h++)d=f(i,s[h],c),d!==null&&(a=o(d,a,h),u===null?l=d:u.sibling=d,u=d);return N&&Ma(i,h),l}for(d=r(i,d);h<s.length;h++)g=m(d,i,h,s[h],c),g!==null&&(e&&g.alternate!==null&&d.delete(g.key===null?h:g.key),a=o(g,a,h),u===null?l=g:u.sibling=g,u=g);return e&&d.forEach(function(e){return t(i,e)}),N&&Ma(i,h),l}function g(i,s,c,l){var u=_e(c);if(typeof u!=`function`)throw Error(a(150));if(c=u.call(c),c==null)throw Error(a(151));for(var d=u=null,h=s,g=s=0,_=null,v=c.next();h!==null&&!v.done;g++,v=c.next()){h.index>g?(_=h,h=null):_=h.sibling;var y=p(i,h,v.value,l);if(y===null){h===null&&(h=_);break}e&&h&&y.alternate===null&&t(i,h),s=o(y,s,g),d===null?u=y:d.sibling=y,d=y,h=_}if(v.done)return n(i,h),N&&Ma(i,g),u;if(h===null){for(;!v.done;g++,v=c.next())v=f(i,v.value,l),v!==null&&(s=o(v,s,g),d===null?u=v:d.sibling=v,d=v);return N&&Ma(i,g),u}for(h=r(i,h);!v.done;g++,v=c.next())v=m(h,i,g,v.value,l),v!==null&&(e&&v.alternate!==null&&h.delete(v.key===null?g:v.key),s=o(v,s,g),d===null?u=v:d.sibling=v,d=v);return e&&h.forEach(function(e){return t(i,e)}),N&&Ma(i,g),u}function _(e,r,a,o){if(typeof a==`object`&&a&&a.type===ae&&a.key===null&&(a=a.props.children),typeof a==`object`&&a){switch(a.$$typeof){case re:a:{for(var c=a.key,l=r;l!==null;){if(l.key===c){if(c=a.type,c===ae){if(l.tag===7){n(e,l.sibling),r=i(l,a.props.children),r.return=e,e=r;break a}}else if(l.elementType===c||typeof c==`object`&&c&&c.$$typeof===me&&Ya(c)===l.type){n(e,l.sibling),r=i(l,a.props),r.ref=qa(e,l,a),r.return=e,e=r;break a}n(e,l);break}t(e,l),l=l.sibling}a.type===ae?(r=Zl(a.props.children,e.mode,o,a.key),r.return=e,e=r):(o=Xl(a.type,a.key,a.props,null,e.mode,o),o.ref=qa(e,r,a),o.return=e,e=o)}return s(e);case ie:a:{for(l=a.key;r!==null;){if(r.key===l){if(r.tag===4&&r.stateNode.containerInfo===a.containerInfo&&r.stateNode.implementation===a.implementation){n(e,r.sibling),r=i(r,a.children||[]),r.return=e,e=r;break a}n(e,r);break}t(e,r),r=r.sibling}r=eu(a,e.mode,o),r.return=e,e=r}return s(e);case me:return l=a._init,_(e,r,l(a._payload),o)}if(Le(a))return h(e,r,a,o);if(_e(a))return g(e,r,a,o);Ja(e,a)}return typeof a==`string`&&a!==``||typeof a==`number`?(a=``+a,r!==null&&r.tag===6?(n(e,r.sibling),r=i(r,a),r.return=e,e=r):(n(e,r),r=$l(a,e.mode,o),r.return=e,e=r),s(e)):n(e,r)}return _}var Za=Xa(!0),Qa=Xa(!1),$a=ca(null),eo=null,to=null,no=null;function ro(){no=to=eo=null}function io(e){var t=$a.current;E($a),e._currentValue=t}function ao(e,t,n){for(;e!==null;){var r=e.alternate;if((e.childLanes&t)===t?r!==null&&(r.childLanes&t)!==t&&(r.childLanes|=t):(e.childLanes|=t,r!==null&&(r.childLanes|=t)),e===n)break;e=e.return}}function oo(e,t){eo=e,no=to=null,e=e.dependencies,e!==null&&e.firstContext!==null&&((e.lanes&t)!==0&&(z=!0),e.firstContext=null)}function so(e){var t=e._currentValue;if(no!==e){if(e={context:e,memoizedValue:t,next:null},to===null){if(eo===null)throw Error(a(308));to=e,eo.dependencies={lanes:0,firstContext:e}}else to=to.next=e}return t}var co=null;function lo(e){co===null?co=[e]:co.push(e)}function uo(e,t,n,r){var i=t.interleaved;return i===null?(n.next=n,lo(t)):(n.next=i.next,i.next=n),t.interleaved=n,fo(e,r)}function fo(e,t){e.lanes|=t;var n=e.alternate;for(n!==null&&(n.lanes|=t),n=e,e=e.return;e!==null;)e.childLanes|=t,n=e.alternate,n!==null&&(n.childLanes|=t),n=e,e=e.return;return n.tag===3?n.stateNode:null}var po=!1;function mo(e){e.updateQueue={baseState:e.memoizedState,firstBaseUpdate:null,lastBaseUpdate:null,shared:{pending:null,interleaved:null,lanes:0},effects:null}}function ho(e,t){e=e.updateQueue,t.updateQueue===e&&(t.updateQueue={baseState:e.baseState,firstBaseUpdate:e.firstBaseUpdate,lastBaseUpdate:e.lastBaseUpdate,shared:e.shared,effects:e.effects})}function go(e,t){return{eventTime:e,lane:t,tag:0,payload:null,callback:null,next:null}}function _o(e,t,n){var r=e.updateQueue;if(r===null)return null;if(r=r.shared,G&2){var i=r.pending;return i===null?t.next=t:(t.next=i.next,i.next=t),r.pending=t,fo(e,n)}return i=r.interleaved,i===null?(t.next=t,lo(r)):(t.next=i.next,i.next=t),r.interleaved=t,fo(e,n)}function vo(e,t,n){if(t=t.updateQueue,t!==null&&(t=t.shared,n&4194240)){var r=t.lanes;r&=e.pendingLanes,n|=r,t.lanes=n,an(e,n)}}function yo(e,t){var n=e.updateQueue,r=e.alternate;if(r!==null&&(r=r.updateQueue,n===r)){var i=null,a=null;if(n=n.firstBaseUpdate,n!==null){do{var o={eventTime:n.eventTime,lane:n.lane,tag:n.tag,payload:n.payload,callback:n.callback,next:null};a===null?i=a=o:a=a.next=o,n=n.next}while(n!==null);a===null?i=a=t:a=a.next=t}else i=a=t;n={baseState:r.baseState,firstBaseUpdate:i,lastBaseUpdate:a,shared:r.shared,effects:r.effects},e.updateQueue=n;return}e=n.lastBaseUpdate,e===null?n.firstBaseUpdate=t:e.next=t,n.lastBaseUpdate=t}function bo(e,t,n,r){var i=e.updateQueue;po=!1;var a=i.firstBaseUpdate,o=i.lastBaseUpdate,s=i.shared.pending;if(s!==null){i.shared.pending=null;var c=s,l=c.next;c.next=null,o===null?a=l:o.next=l,o=c;var u=e.alternate;u!==null&&(u=u.updateQueue,s=u.lastBaseUpdate,s!==o&&(s===null?u.firstBaseUpdate=l:s.next=l,u.lastBaseUpdate=c))}if(a!==null){var d=i.baseState;o=0,u=l=c=null,s=a;do{var f=s.lane,p=s.eventTime;if((r&f)===f){u!==null&&(u=u.next={eventTime:p,lane:0,tag:s.tag,payload:s.payload,callback:s.callback,next:null});a:{var m=e,h=s;switch(f=t,p=n,h.tag){case 1:if(m=h.payload,typeof m==`function`){d=m.call(p,d,f);break a}d=m;break a;case 3:m.flags=m.flags&-65537|128;case 0:if(m=h.payload,f=typeof m==`function`?m.call(p,d,f):m,f==null)break a;d=x({},d,f);break a;case 2:po=!0}}s.callback!==null&&s.lane!==0&&(e.flags|=64,f=i.effects,f===null?i.effects=[s]:f.push(s))}else p={eventTime:p,lane:f,tag:s.tag,payload:s.payload,callback:s.callback,next:null},u===null?(l=u=p,c=d):u=u.next=p,o|=f;if(s=s.next,s===null){if(s=i.shared.pending,s===null)break;f=s,s=f.next,f.next=null,i.lastBaseUpdate=f,i.shared.pending=null}}while(1);if(u===null&&(c=d),i.baseState=c,i.firstBaseUpdate=l,i.lastBaseUpdate=u,t=i.shared.interleaved,t!==null){i=t;do o|=i.lane,i=i.next;while(i!==t)}else a===null&&(i.shared.lanes=0);Qc|=o,e.lanes=o,e.memoizedState=d}}function xo(e,t,n){if(e=t.effects,t.effects=null,e!==null)for(t=0;t<e.length;t++){var r=e[t],i=r.callback;if(i!==null){if(r.callback=null,r=n,typeof i!=`function`)throw Error(a(191,i));i.call(r)}}}var So={},Co=ca(So),wo=ca(So),To=ca(So);function Eo(e){if(e===So)throw Error(a(174));return e}function Do(e,t){switch(D(To,t),D(wo,e),D(Co,So),e=t.nodeType,e){case 9:case 11:t=(t=t.documentElement)?t.namespaceURI:We(null,``);break;default:e=e===8?t.parentNode:t,t=e.namespaceURI||null,e=e.tagName,t=We(t,e)}E(Co),D(Co,t)}function Oo(){E(Co),E(wo),E(To)}function ko(e){Eo(To.current);var t=Eo(Co.current),n=We(t,e.type);t!==n&&(D(wo,e),D(Co,n))}function Ao(e){wo.current===e&&(E(Co),E(wo))}var P=ca(0);function jo(e){for(var t=e;t!==null;){if(t.tag===13){var n=t.memoizedState;if(n!==null&&(n=n.dehydrated,n===null||n.data===`$?`||n.data===`$!`))return t}else if(t.tag===19&&t.memoizedProps.revealOrder!==void 0){if(t.flags&128)return t}else if(t.child!==null){t.child.return=t,t=t.child;continue}if(t===e)break;for(;t.sibling===null;){if(t.return===null||t.return===e)return null;t=t.return}t.sibling.return=t.return,t=t.sibling}return null}var Mo=[];function No(){for(var e=0;e<Mo.length;e++)Mo[e]._workInProgressVersionPrimary=null;Mo.length=0}var Po=b.ReactCurrentDispatcher,Fo=b.ReactCurrentBatchConfig,Io=0,F=null,I=null,L=null,Lo=!1,Ro=!1,zo=0,Bo=0;function R(){throw Error(a(321))}function Vo(e,t){if(t===null)return!1;for(var n=0;n<t.length&&n<e.length;n++)if(!Kr(e[n],t[n]))return!1;return!0}function Ho(e,t,n,r,i,o){if(Io=o,F=t,t.memoizedState=null,t.updateQueue=null,t.lanes=0,Po.current=e===null||e.memoizedState===null?Ts:Es,e=n(r,i),Ro){o=0;do{if(Ro=!1,zo=0,25<=o)throw Error(a(301));o+=1,L=I=null,t.updateQueue=null,Po.current=Ds,e=n(r,i)}while(Ro)}if(Po.current=ws,t=I!==null&&I.next!==null,Io=0,L=I=F=null,Lo=!1,t)throw Error(a(300));return e}function Uo(){var e=zo!==0;return zo=0,e}function Wo(){var e={memoizedState:null,baseState:null,baseQueue:null,queue:null,next:null};return L===null?F.memoizedState=L=e:L=L.next=e,L}function Go(){if(I===null){var e=F.alternate;e=e===null?null:e.memoizedState}else e=I.next;var t=L===null?F.memoizedState:L.next;if(t!==null)L=t,I=e;else{if(e===null)throw Error(a(310));I=e,e={memoizedState:I.memoizedState,baseState:I.baseState,baseQueue:I.baseQueue,queue:I.queue,next:null},L===null?F.memoizedState=L=e:L=L.next=e}return L}function Ko(e,t){return typeof t==`function`?t(e):t}function qo(e){var t=Go(),n=t.queue;if(n===null)throw Error(a(311));n.lastRenderedReducer=e;var r=I,i=r.baseQueue,o=n.pending;if(o!==null){if(i!==null){var s=i.next;i.next=o.next,o.next=s}r.baseQueue=i=o,n.pending=null}if(i!==null){o=i.next,r=r.baseState;var c=s=null,l=null,u=o;do{var d=u.lane;if((Io&d)===d)l!==null&&(l=l.next={lane:0,action:u.action,hasEagerState:u.hasEagerState,eagerState:u.eagerState,next:null}),r=u.hasEagerState?u.eagerState:e(r,u.action);else{var f={lane:d,action:u.action,hasEagerState:u.hasEagerState,eagerState:u.eagerState,next:null};l===null?(c=l=f,s=r):l=l.next=f,F.lanes|=d,Qc|=d}u=u.next}while(u!==null&&u!==o);l===null?s=r:l.next=c,Kr(r,t.memoizedState)||(z=!0),t.memoizedState=r,t.baseState=s,t.baseQueue=l,n.lastRenderedState=r}if(e=n.interleaved,e!==null){i=e;do o=i.lane,F.lanes|=o,Qc|=o,i=i.next;while(i!==e)}else i===null&&(n.lanes=0);return[t.memoizedState,n.dispatch]}function Jo(e){var t=Go(),n=t.queue;if(n===null)throw Error(a(311));n.lastRenderedReducer=e;var r=n.dispatch,i=n.pending,o=t.memoizedState;if(i!==null){n.pending=null;var s=i=i.next;do o=e(o,s.action),s=s.next;while(s!==i);Kr(o,t.memoizedState)||(z=!0),t.memoizedState=o,t.baseQueue===null&&(t.baseState=o),n.lastRenderedState=o}return[o,r]}function Yo(){}function Xo(e,t){var n=F,r=Go(),i=t(),o=!Kr(r.memoizedState,i);if(o&&(r.memoizedState=i,z=!0),r=r.queue,cs($o.bind(null,n,r,e),[e]),r.getSnapshot!==t||o||L!==null&&L.memoizedState.tag&1){if(n.flags|=2048,rs(9,Qo.bind(null,n,r,i,t),void 0,null),K===null)throw Error(a(349));Io&30||Zo(n,t,i)}return i}function Zo(e,t,n){e.flags|=16384,e={getSnapshot:t,value:n},t=F.updateQueue,t===null?(t={lastEffect:null,stores:null},F.updateQueue=t,t.stores=[e]):(n=t.stores,n===null?t.stores=[e]:n.push(e))}function Qo(e,t,n,r){t.value=n,t.getSnapshot=r,es(t)&&ts(e)}function $o(e,t,n){return n(function(){es(t)&&ts(e)})}function es(e){var t=e.getSnapshot;e=e.value;try{var n=t();return!Kr(e,n)}catch{return!0}}function ts(e){var t=fo(e,1);t!==null&&gl(t,e,1,-1)}function ns(e){var t=Wo();return typeof e==`function`&&(e=e()),t.memoizedState=t.baseState=e,e={pending:null,interleaved:null,lanes:0,dispatch:null,lastRenderedReducer:Ko,lastRenderedState:e},t.queue=e,e=e.dispatch=bs.bind(null,F,e),[t.memoizedState,e]}function rs(e,t,n,r){return e={tag:e,create:t,destroy:n,deps:r,next:null},t=F.updateQueue,t===null?(t={lastEffect:null,stores:null},F.updateQueue=t,t.lastEffect=e.next=e):(n=t.lastEffect,n===null?t.lastEffect=e.next=e:(r=n.next,n.next=e,e.next=r,t.lastEffect=e)),e}function is(){return Go().memoizedState}function as(e,t,n,r){var i=Wo();F.flags|=e,i.memoizedState=rs(1|t,n,void 0,r===void 0?null:r)}function os(e,t,n,r){var i=Go();r=r===void 0?null:r;var a=void 0;if(I!==null){var o=I.memoizedState;if(a=o.destroy,r!==null&&Vo(r,o.deps)){i.memoizedState=rs(t,n,a,r);return}}F.flags|=e,i.memoizedState=rs(1|t,n,a,r)}function ss(e,t){return as(8390656,8,e,t)}function cs(e,t){return os(2048,8,e,t)}function ls(e,t){return os(4,2,e,t)}function us(e,t){return os(4,4,e,t)}function ds(e,t){if(typeof t==`function`)return e=e(),t(e),function(){t(null)};if(t!=null)return e=e(),t.current=e,function(){t.current=null}}function fs(e,t,n){return n=n==null?null:n.concat([e]),os(4,4,ds.bind(null,t,e),n)}function ps(){}function ms(e,t){var n=Go();t=t===void 0?null:t;var r=n.memoizedState;return r!==null&&t!==null&&Vo(t,r[1])?r[0]:(n.memoizedState=[e,t],e)}function hs(e,t){var n=Go();t=t===void 0?null:t;var r=n.memoizedState;return r!==null&&t!==null&&Vo(t,r[1])?r[0]:(e=e(),n.memoizedState=[e,t],e)}function gs(e,t,n){return Io&21?(Kr(n,t)||(n=en(),F.lanes|=n,Qc|=n,e.baseState=!0),t):(e.baseState&&(e.baseState=!1,z=!0),e.memoizedState=n)}function _s(e,t){var n=C;C=n!==0&&4>n?n:4,e(!0);var r=Fo.transition;Fo.transition={};try{e(!1),t()}finally{C=n,Fo.transition=r}}function vs(){return Go().memoizedState}function ys(e,t,n){var r=hl(e);if(n={lane:r,action:n,hasEagerState:!1,eagerState:null,next:null},xs(e))Ss(t,n);else if(n=uo(e,t,n,r),n!==null){var i=Z();gl(n,e,r,i),Cs(n,t,r)}}function bs(e,t,n){var r=hl(e),i={lane:r,action:n,hasEagerState:!1,eagerState:null,next:null};if(xs(e))Ss(t,i);else{var a=e.alternate;if(e.lanes===0&&(a===null||a.lanes===0)&&(a=t.lastRenderedReducer,a!==null))try{var o=t.lastRenderedState,s=a(o,n);if(i.hasEagerState=!0,i.eagerState=s,Kr(s,o)){var c=t.interleaved;c===null?(i.next=i,lo(t)):(i.next=c.next,c.next=i),t.interleaved=i;return}}catch{}n=uo(e,t,i,r),n!==null&&(i=Z(),gl(n,e,r,i),Cs(n,t,r))}}function xs(e){var t=e.alternate;return e===F||t!==null&&t===F}function Ss(e,t){Ro=Lo=!0;var n=e.pending;n===null?t.next=t:(t.next=n.next,n.next=t),e.pending=t}function Cs(e,t,n){if(n&4194240){var r=t.lanes;r&=e.pendingLanes,n|=r,t.lanes=n,an(e,n)}}var ws={readContext:so,useCallback:R,useContext:R,useEffect:R,useImperativeHandle:R,useInsertionEffect:R,useLayoutEffect:R,useMemo:R,useReducer:R,useRef:R,useState:R,useDebugValue:R,useDeferredValue:R,useTransition:R,useMutableSource:R,useSyncExternalStore:R,useId:R,unstable_isNewReconciler:!1},Ts={readContext:so,useCallback:function(e,t){return Wo().memoizedState=[e,t===void 0?null:t],e},useContext:so,useEffect:ss,useImperativeHandle:function(e,t,n){return n=n==null?null:n.concat([e]),as(4194308,4,ds.bind(null,t,e),n)},useLayoutEffect:function(e,t){return as(4194308,4,e,t)},useInsertionEffect:function(e,t){return as(4,2,e,t)},useMemo:function(e,t){var n=Wo();return t=t===void 0?null:t,e=e(),n.memoizedState=[e,t],e},useReducer:function(e,t,n){var r=Wo();return t=n===void 0?t:n(t),r.memoizedState=r.baseState=t,e={pending:null,interleaved:null,lanes:0,dispatch:null,lastRenderedReducer:e,lastRenderedState:t},r.queue=e,e=e.dispatch=ys.bind(null,F,e),[r.memoizedState,e]},useRef:function(e){var t=Wo();return e={current:e},t.memoizedState=e},useState:ns,useDebugValue:ps,useDeferredValue:function(e){return Wo().memoizedState=e},useTransition:function(){var e=ns(!1),t=e[0];return e=_s.bind(null,e[1]),Wo().memoizedState=e,[t,e]},useMutableSource:function(){},useSyncExternalStore:function(e,t,n){var r=F,i=Wo();if(N){if(n===void 0)throw Error(a(407));n=n()}else{if(n=t(),K===null)throw Error(a(349));Io&30||Zo(r,t,n)}i.memoizedState=n;var o={value:n,getSnapshot:t};return i.queue=o,ss($o.bind(null,r,o,e),[e]),r.flags|=2048,rs(9,Qo.bind(null,r,o,n,t),void 0,null),n},useId:function(){var e=Wo(),t=K.identifierPrefix;if(N){var n=ja,r=Aa;n=(r&~(1<<32-Ut(r)-1)).toString(32)+n,t=`:`+t+`R`+n,n=zo++,0<n&&(t+=`H`+n.toString(32)),t+=`:`}else n=Bo++,t=`:`+t+`r`+n.toString(32)+`:`;return e.memoizedState=t},unstable_isNewReconciler:!1},Es={readContext:so,useCallback:ms,useContext:so,useEffect:cs,useImperativeHandle:fs,useInsertionEffect:ls,useLayoutEffect:us,useMemo:hs,useReducer:qo,useRef:is,useState:function(){return qo(Ko)},useDebugValue:ps,useDeferredValue:function(e){return gs(Go(),I.memoizedState,e)},useTransition:function(){return[qo(Ko)[0],Go().memoizedState]},useMutableSource:Yo,useSyncExternalStore:Xo,useId:vs,unstable_isNewReconciler:!1},Ds={readContext:so,useCallback:ms,useContext:so,useEffect:cs,useImperativeHandle:fs,useInsertionEffect:ls,useLayoutEffect:us,useMemo:hs,useReducer:Jo,useRef:is,useState:function(){return Jo(Ko)},useDebugValue:ps,useDeferredValue:function(e){var t=Go();return I===null?t.memoizedState=e:gs(t,I.memoizedState,e)},useTransition:function(){return[Jo(Ko)[0],Go().memoizedState]},useMutableSource:Yo,useSyncExternalStore:Xo,useId:vs,unstable_isNewReconciler:!1};function Os(e,t){if(e&&e.defaultProps){for(var n in t=x({},t),e=e.defaultProps,e)t[n]===void 0&&(t[n]=e[n]);return t}return t}function ks(e,t,n,r){t=e.memoizedState,n=n(r,t),n=n==null?t:x({},t,n),e.memoizedState=n,e.lanes===0&&(e.updateQueue.baseState=n)}var As={isMounted:function(e){return(e=e._reactInternals)?wt(e)===e:!1},enqueueSetState:function(e,t,n){e=e._reactInternals;var r=Z(),i=hl(e),a=go(r,i);a.payload=t,n!=null&&(a.callback=n),t=_o(e,a,i),t!==null&&(gl(t,e,i,r),vo(t,e,i))},enqueueReplaceState:function(e,t,n){e=e._reactInternals;var r=Z(),i=hl(e),a=go(r,i);a.tag=1,a.payload=t,n!=null&&(a.callback=n),t=_o(e,a,i),t!==null&&(gl(t,e,i,r),vo(t,e,i))},enqueueForceUpdate:function(e,t){e=e._reactInternals;var n=Z(),r=hl(e),i=go(n,r);i.tag=2,t!=null&&(i.callback=t),t=_o(e,i,r),t!==null&&(gl(t,e,r,n),vo(t,e,r))}};function js(e,t,n,r,i,a,o){return e=e.stateNode,typeof e.shouldComponentUpdate==`function`?e.shouldComponentUpdate(r,a,o):t.prototype&&t.prototype.isPureReactComponent?!qr(n,r)||!qr(i,a):!0}function Ms(e,t,n){var r=!1,i=la,a=t.contextType;return typeof a==`object`&&a?a=so(a):(i=A(t)?ua:O.current,r=t.contextTypes,a=(r=r!=null)?da(e,i):la),t=new t(n,a),e.memoizedState=t.state!==null&&t.state!==void 0?t.state:null,t.updater=As,e.stateNode=t,t._reactInternals=e,r&&(e=e.stateNode,e.__reactInternalMemoizedUnmaskedChildContext=i,e.__reactInternalMemoizedMaskedChildContext=a),t}function Ns(e,t,n,r){e=t.state,typeof t.componentWillReceiveProps==`function`&&t.componentWillReceiveProps(n,r),typeof t.UNSAFE_componentWillReceiveProps==`function`&&t.UNSAFE_componentWillReceiveProps(n,r),t.state!==e&&As.enqueueReplaceState(t,t.state,null)}function Ps(e,t,n,r){var i=e.stateNode;i.props=n,i.state=e.memoizedState,i.refs={},mo(e);var a=t.contextType;typeof a==`object`&&a?i.context=so(a):(a=A(t)?ua:O.current,i.context=da(e,a)),i.state=e.memoizedState,a=t.getDerivedStateFromProps,typeof a==`function`&&(ks(e,t,a,n),i.state=e.memoizedState),typeof t.getDerivedStateFromProps==`function`||typeof i.getSnapshotBeforeUpdate==`function`||typeof i.UNSAFE_componentWillMount!=`function`&&typeof i.componentWillMount!=`function`||(t=i.state,typeof i.componentWillMount==`function`&&i.componentWillMount(),typeof i.UNSAFE_componentWillMount==`function`&&i.UNSAFE_componentWillMount(),t!==i.state&&As.enqueueReplaceState(i,i.state,null),bo(e,n,i,r),i.state=e.memoizedState),typeof i.componentDidMount==`function`&&(e.flags|=4194308)}function Fs(e,t){try{var n=``,r=t;do n+=Se(r),r=r.return;while(r);var i=n}catch(e){i=`
 Error generating stack: `+e.message+`
 `+e.stack}return{value:e,source:t,stack:i,digest:null}}function Is(e,t,n){return{value:e,source:null,stack:n??null,digest:t??null}}function Ls(e,t){try{console.error(t.value)}catch(e){setTimeout(function(){throw e})}}var Rs=typeof WeakMap==`function`?WeakMap:Map;function zs(e,t,n){n=go(-1,n),n.tag=3,n.payload={element:null};var r=t.value;return n.callback=function(){al||(al=!0,ol=r),Ls(e,t)},n}function Bs(e,t,n){n=go(-1,n),n.tag=3;var r=e.type.getDerivedStateFromError;if(typeof r==`function`){var i=t.value;n.payload=function(){return r(i)},n.callback=function(){Ls(e,t)}}var a=e.stateNode;return a!==null&&typeof a.componentDidCatch==`function`&&(n.callback=function(){Ls(e,t),typeof r!=`function`&&(sl===null?sl=new Set([this]):sl.add(this));var n=t.stack;this.componentDidCatch(t.value,{componentStack:n===null?``:n})}),n}function Vs(e,t,n){var r=e.pingCache;if(r===null){r=e.pingCache=new Rs;var i=new Set;r.set(t,i)}else i=r.get(t),i===void 0&&(i=new Set,r.set(t,i));i.has(n)||(i.add(n),e=zl.bind(null,e,t,n),t.then(e,e))}function Hs(e){do{var t;if((t=e.tag===13)&&(t=e.memoizedState,t=t===null||t.dehydrated!==null),t)return e;e=e.return}while(e!==null);return null}function Us(e,t,n,r,i){return e.mode&1?(e.flags|=65536,e.lanes=i,e):(e===t?e.flags|=65536:(e.flags|=128,n.flags|=131072,n.flags&=-52805,n.tag===1&&(n.alternate===null?n.tag=17:(t=go(-1,1),t.tag=2,_o(n,t,1))),n.lanes|=1),e)}var Ws=b.ReactCurrentOwner,z=!1;function B(e,t,n,r){t.child=e===null?Qa(t,null,n,r):Za(t,e.child,n,r)}function Gs(e,t,n,r,i){n=n.render;var a=t.ref;return oo(t,i),r=Ho(e,t,n,r,a,i),n=Uo(),e!==null&&!z?(t.updateQueue=e.updateQueue,t.flags&=-2053,e.lanes&=~i,dc(e,t,i)):(N&&n&&Pa(t),t.flags|=1,B(e,t,r,i),t.child)}function Ks(e,t,n,r,i){if(e===null){var a=n.type;return typeof a==`function`&&!ql(a)&&a.defaultProps===void 0&&n.compare===null&&n.defaultProps===void 0?(t.tag=15,t.type=a,qs(e,t,a,r,i)):(e=Xl(n.type,null,r,t,t.mode,i),e.ref=t.ref,e.return=t,t.child=e)}if(a=e.child,(e.lanes&i)===0){var o=a.memoizedProps;if(n=n.compare,n=n===null?qr:n,n(o,r)&&e.ref===t.ref)return dc(e,t,i)}return t.flags|=1,e=Yl(a,r),e.ref=t.ref,e.return=t,t.child=e}function qs(e,t,n,r,i){if(e!==null){var a=e.memoizedProps;if(qr(a,r)&&e.ref===t.ref){if(z=!1,t.pendingProps=r=a,(e.lanes&i)!==0)e.flags&131072&&(z=!0);else return t.lanes=e.lanes,dc(e,t,i)}}return Xs(e,t,n,r,i)}function Js(e,t,n){var r=t.pendingProps,i=r.children,a=e===null?null:e.memoizedState;if(r.mode===`hidden`){if(!(t.mode&1))t.memoizedState={baseLanes:0,cachePool:null,transitions:null},D(Xc,Yc),Yc|=n;else{if(!(n&1073741824))return e=a===null?n:a.baseLanes|n,t.lanes=t.childLanes=1073741824,t.memoizedState={baseLanes:e,cachePool:null,transitions:null},t.updateQueue=null,D(Xc,Yc),Yc|=e,null;t.memoizedState={baseLanes:0,cachePool:null,transitions:null},r=a===null?n:a.baseLanes,D(Xc,Yc),Yc|=r}}else a===null?r=n:(r=a.baseLanes|n,t.memoizedState=null),D(Xc,Yc),Yc|=r;return B(e,t,i,n),t.child}function Ys(e,t){var n=t.ref;(e===null&&n!==null||e!==null&&e.ref!==n)&&(t.flags|=512,t.flags|=2097152)}function Xs(e,t,n,r,i){var a=A(n)?ua:O.current;return a=da(t,a),oo(t,i),n=Ho(e,t,n,r,a,i),r=Uo(),e!==null&&!z?(t.updateQueue=e.updateQueue,t.flags&=-2053,e.lanes&=~i,dc(e,t,i)):(N&&r&&Pa(t),t.flags|=1,B(e,t,n,i),t.child)}function Zs(e,t,n,r,i){if(A(n)){var a=!0;ha(t)}else a=!1;if(oo(t,i),t.stateNode===null)uc(e,t),Ms(t,n,r),Ps(t,n,r,i),r=!0;else if(e===null){var o=t.stateNode,s=t.memoizedProps;o.props=s;var c=o.context,l=n.contextType;typeof l==`object`&&l?l=so(l):(l=A(n)?ua:O.current,l=da(t,l));var u=n.getDerivedStateFromProps,d=typeof u==`function`||typeof o.getSnapshotBeforeUpdate==`function`;d||typeof o.UNSAFE_componentWillReceiveProps!=`function`&&typeof o.componentWillReceiveProps!=`function`||(s!==r||c!==l)&&Ns(t,o,r,l),po=!1;var f=t.memoizedState;o.state=f,bo(t,r,o,i),c=t.memoizedState,s!==r||f!==c||k.current||po?(typeof u==`function`&&(ks(t,n,u,r),c=t.memoizedState),(s=po||js(t,n,s,r,f,c,l))?(d||typeof o.UNSAFE_componentWillMount!=`function`&&typeof o.componentWillMount!=`function`||(typeof o.componentWillMount==`function`&&o.componentWillMount(),typeof o.UNSAFE_componentWillMount==`function`&&o.UNSAFE_componentWillMount()),typeof o.componentDidMount==`function`&&(t.flags|=4194308)):(typeof o.componentDidMount==`function`&&(t.flags|=4194308),t.memoizedProps=r,t.memoizedState=c),o.props=r,o.state=c,o.context=l,r=s):(typeof o.componentDidMount==`function`&&(t.flags|=4194308),r=!1)}else{o=t.stateNode,ho(e,t),s=t.memoizedProps,l=t.type===t.elementType?s:Os(t.type,s),o.props=l,d=t.pendingProps,f=o.context,c=n.contextType,typeof c==`object`&&c?c=so(c):(c=A(n)?ua:O.current,c=da(t,c));var p=n.getDerivedStateFromProps;(u=typeof p==`function`||typeof o.getSnapshotBeforeUpdate==`function`)||typeof o.UNSAFE_componentWillReceiveProps!=`function`&&typeof o.componentWillReceiveProps!=`function`||(s!==d||f!==c)&&Ns(t,o,r,c),po=!1,f=t.memoizedState,o.state=f,bo(t,r,o,i);var m=t.memoizedState;s!==d||f!==m||k.current||po?(typeof p==`function`&&(ks(t,n,p,r),m=t.memoizedState),(l=po||js(t,n,l,r,f,m,c)||!1)?(u||typeof o.UNSAFE_componentWillUpdate!=`function`&&typeof o.componentWillUpdate!=`function`||(typeof o.componentWillUpdate==`function`&&o.componentWillUpdate(r,m,c),typeof o.UNSAFE_componentWillUpdate==`function`&&o.UNSAFE_componentWillUpdate(r,m,c)),typeof o.componentDidUpdate==`function`&&(t.flags|=4),typeof o.getSnapshotBeforeUpdate==`function`&&(t.flags|=1024)):(typeof o.componentDidUpdate!=`function`||s===e.memoizedProps&&f===e.memoizedState||(t.flags|=4),typeof o.getSnapshotBeforeUpdate!=`function`||s===e.memoizedProps&&f===e.memoizedState||(t.flags|=1024),t.memoizedProps=r,t.memoizedState=m),o.props=r,o.state=m,o.context=c,r=l):(typeof o.componentDidUpdate!=`function`||s===e.memoizedProps&&f===e.memoizedState||(t.flags|=4),typeof o.getSnapshotBeforeUpdate!=`function`||s===e.memoizedProps&&f===e.memoizedState||(t.flags|=1024),r=!1)}return Qs(e,t,n,r,a,i)}function Qs(e,t,n,r,i,a){Ys(e,t);var o=!!(t.flags&128);if(!r&&!o)return i&&ga(t,n,!1),dc(e,t,a);r=t.stateNode,Ws.current=t;var s=o&&typeof n.getDerivedStateFromError!=`function`?null:r.render();return t.flags|=1,e!==null&&o?(t.child=Za(t,e.child,null,a),t.child=Za(t,null,s,a)):B(e,t,s,a),t.memoizedState=r.state,i&&ga(t,n,!0),t.child}function $s(e){var t=e.stateNode;t.pendingContext?pa(e,t.pendingContext,t.pendingContext!==t.context):t.context&&pa(e,t.context,!1),Do(e,t.containerInfo)}function ec(e,t,n,r,i){return Wa(),Ga(i),t.flags|=256,B(e,t,n,r),t.child}var tc={dehydrated:null,treeContext:null,retryLane:0};function nc(e){return{baseLanes:e,cachePool:null,transitions:null}}function rc(e,t,n){var r=t.pendingProps,i=P.current,a=!1,o=!!(t.flags&128),s;if((s=o)||(s=e!==null&&e.memoizedState===null?!1:!!(i&2)),s?(a=!0,t.flags&=-129):(e===null||e.memoizedState!==null)&&(i|=1),D(P,i&1),e===null)return Ba(t),e=t.memoizedState,e!==null&&(e=e.dehydrated,e!==null)?(t.lanes=t.mode&1?e.data===`$!`?8:1073741824:1,null):(o=r.children,e=r.fallback,a?(r=t.mode,a=t.child,o={mode:`hidden`,children:o},!(r&1)&&a!==null?(a.childLanes=0,a.pendingProps=o):a=Ql(o,r,0,null),e=Zl(e,r,n,null),a.return=t,e.return=t,a.sibling=e,t.child=a,t.child.memoizedState=nc(n),t.memoizedState=tc,e):ic(t,o));if(i=e.memoizedState,i!==null&&(s=i.dehydrated,s!==null))return oc(e,t,o,r,s,i,n);if(a){a=r.fallback,o=t.mode,i=e.child,s=i.sibling;var c={mode:`hidden`,children:r.children};return!(o&1)&&t.child!==i?(r=t.child,r.childLanes=0,r.pendingProps=c,t.deletions=null):(r=Yl(i,c),r.subtreeFlags=i.subtreeFlags&14680064),s===null?(a=Zl(a,o,n,null),a.flags|=2):a=Yl(s,a),a.return=t,r.return=t,r.sibling=a,t.child=r,r=a,a=t.child,o=e.child.memoizedState,o=o===null?nc(n):{baseLanes:o.baseLanes|n,cachePool:null,transitions:o.transitions},a.memoizedState=o,a.childLanes=e.childLanes&~n,t.memoizedState=tc,r}return a=e.child,e=a.sibling,r=Yl(a,{mode:`visible`,children:r.children}),!(t.mode&1)&&(r.lanes=n),r.return=t,r.sibling=null,e!==null&&(n=t.deletions,n===null?(t.deletions=[e],t.flags|=16):n.push(e)),t.child=r,t.memoizedState=null,r}function ic(e,t){return t=Ql({mode:`visible`,children:t},e.mode,0,null),t.return=e,e.child=t}function ac(e,t,n,r){return r!==null&&Ga(r),Za(t,e.child,null,n),e=ic(t,t.pendingProps.children),e.flags|=2,t.memoizedState=null,e}function oc(e,t,n,r,i,o,s){if(n)return t.flags&256?(t.flags&=-257,r=Is(Error(a(422))),ac(e,t,s,r)):t.memoizedState===null?(o=r.fallback,i=t.mode,r=Ql({mode:`visible`,children:r.children},i,0,null),o=Zl(o,i,s,null),o.flags|=2,r.return=t,o.return=t,r.sibling=o,t.child=r,t.mode&1&&Za(t,e.child,null,s),t.child.memoizedState=nc(s),t.memoizedState=tc,o):(t.child=e.child,t.flags|=128,null);if(!(t.mode&1))return ac(e,t,s,null);if(i.data===`$!`){if(r=i.nextSibling&&i.nextSibling.dataset,r)var c=r.dgst;return r=c,o=Error(a(419)),r=Is(o,r,void 0),ac(e,t,s,r)}if(c=(s&e.childLanes)!==0,z||c){if(r=K,r!==null){switch(s&-s){case 4:i=2;break;case 16:i=8;break;case 64:case 128:case 256:case 512:case 1024:case 2048:case 4096:case 8192:case 16384:case 32768:case 65536:case 131072:case 262144:case 524288:case 1048576:case 2097152:case 4194304:case 8388608:case 16777216:case 33554432:case 67108864:i=32;break;case 536870912:i=268435456;break;default:i=0}i=(i&(r.suspendedLanes|s))===0?i:0,i!==0&&i!==o.retryLane&&(o.retryLane=i,fo(e,i),gl(r,e,i,-1))}return kl(),r=Is(Error(a(421))),ac(e,t,s,r)}return i.data===`$?`?(t.flags|=128,t.child=e.child,t=Vl.bind(null,e),i._reactRetry=t,null):(e=o.treeContext,M=qi(i.nextSibling),j=t,N=!0,Ia=null,e!==null&&(Da[Oa++]=Aa,Da[Oa++]=ja,Da[Oa++]=ka,Aa=e.id,ja=e.overflow,ka=t),t=ic(t,r.children),t.flags|=4096,t)}function sc(e,t,n){e.lanes|=t;var r=e.alternate;r!==null&&(r.lanes|=t),ao(e.return,t,n)}function cc(e,t,n,r,i){var a=e.memoizedState;a===null?e.memoizedState={isBackwards:t,rendering:null,renderingStartTime:0,last:r,tail:n,tailMode:i}:(a.isBackwards=t,a.rendering=null,a.renderingStartTime=0,a.last=r,a.tail=n,a.tailMode=i)}function lc(e,t,n){var r=t.pendingProps,i=r.revealOrder,a=r.tail;if(B(e,t,r.children,n),r=P.current,r&2)r=r&1|2,t.flags|=128;else{if(e!==null&&e.flags&128)a:for(e=t.child;e!==null;){if(e.tag===13)e.memoizedState!==null&&sc(e,n,t);else if(e.tag===19)sc(e,n,t);else if(e.child!==null){e.child.return=e,e=e.child;continue}if(e===t)break a;for(;e.sibling===null;){if(e.return===null||e.return===t)break a;e=e.return}e.sibling.return=e.return,e=e.sibling}r&=1}if(D(P,r),!(t.mode&1))t.memoizedState=null;else switch(i){case`forwards`:for(n=t.child,i=null;n!==null;)e=n.alternate,e!==null&&jo(e)===null&&(i=n),n=n.sibling;n=i,n===null?(i=t.child,t.child=null):(i=n.sibling,n.sibling=null),cc(t,!1,i,n,a);break;case`backwards`:for(n=null,i=t.child,t.child=null;i!==null;){if(e=i.alternate,e!==null&&jo(e)===null){t.child=i;break}e=i.sibling,i.sibling=n,n=i,i=e}cc(t,!0,n,null,a);break;case`together`:cc(t,!1,null,null,void 0);break;default:t.memoizedState=null}return t.child}function uc(e,t){!(t.mode&1)&&e!==null&&(e.alternate=null,t.alternate=null,t.flags|=2)}function dc(e,t,n){if(e!==null&&(t.dependencies=e.dependencies),Qc|=t.lanes,(n&t.childLanes)===0)return null;if(e!==null&&t.child!==e.child)throw Error(a(153));if(t.child!==null){for(e=t.child,n=Yl(e,e.pendingProps),t.child=n,n.return=t;e.sibling!==null;)e=e.sibling,n=n.sibling=Yl(e,e.pendingProps),n.return=t;n.sibling=null}return t.child}function fc(e,t,n){switch(t.tag){case 3:$s(t),Wa();break;case 5:ko(t);break;case 1:A(t.type)&&ha(t);break;case 4:Do(t,t.stateNode.containerInfo);break;case 10:var r=t.type._context,i=t.memoizedProps.value;D($a,r._currentValue),r._currentValue=i;break;case 13:if(r=t.memoizedState,r!==null)return r.dehydrated===null?(n&t.child.childLanes)===0?(D(P,P.current&1),e=dc(e,t,n),e===null?null:e.sibling):rc(e,t,n):(D(P,P.current&1),t.flags|=128,null);D(P,P.current&1);break;case 19:if(r=(n&t.childLanes)!==0,e.flags&128){if(r)return lc(e,t,n);t.flags|=128}if(i=t.memoizedState,i!==null&&(i.rendering=null,i.tail=null,i.lastEffect=null),D(P,P.current),r)break;return null;case 22:case 23:return t.lanes=0,Js(e,t,n)}return dc(e,t,n)}var pc=function(e,t){for(var n=t.child;n!==null;){if(n.tag===5||n.tag===6)e.appendChild(n.stateNode);else if(n.tag!==4&&n.child!==null){n.child.return=n,n=n.child;continue}if(n===t)break;for(;n.sibling===null;){if(n.return===null||n.return===t)return;n=n.return}n.sibling.return=n.return,n=n.sibling}},mc=function(e,t,n,r){var i=e.memoizedProps;if(i!==r){e=t.stateNode,Eo(Co.current);var a=null;switch(n){case`input`:i=je(e,i),r=je(e,r),a=[];break;case`select`:i=x({},i,{value:void 0}),r=x({},r,{value:void 0}),a=[];break;case`textarea`:i=ze(e,i),r=ze(e,r),a=[];break;default:typeof i.onClick!=`function`&&typeof r.onClick==`function`&&(e.onclick=Li)}$e(n,r);var o;for(u in n=null,i)if(!r.hasOwnProperty(u)&&i.hasOwnProperty(u)&&i[u]!=null){if(u===`style`){var c=i[u];for(o in c)c.hasOwnProperty(o)&&(n||={},n[o]=``)}else u!==`dangerouslySetInnerHTML`&&u!==`children`&&u!==`suppressContentEditableWarning`&&u!==`suppressHydrationWarning`&&u!==`autoFocus`&&(s.hasOwnProperty(u)?a||=[]:(a||=[]).push(u,null))}for(u in r){var l=r[u];if(c=i?.[u],r.hasOwnProperty(u)&&l!==c&&(l!=null||c!=null)){if(u===`style`){if(c){for(o in c)!c.hasOwnProperty(o)||l&&l.hasOwnProperty(o)||(n||={},n[o]=``);for(o in l)l.hasOwnProperty(o)&&c[o]!==l[o]&&(n||={},n[o]=l[o])}else n||(a||=[],a.push(u,n)),n=l}else u===`dangerouslySetInnerHTML`?(l=l?l.__html:void 0,c=c?c.__html:void 0,l!=null&&c!==l&&(a||=[]).push(u,l)):u===`children`?typeof l!=`string`&&typeof l!=`number`||(a||=[]).push(u,``+l):u!==`suppressContentEditableWarning`&&u!==`suppressHydrationWarning`&&(s.hasOwnProperty(u)?(l!=null&&u===`onScroll`&&T(`scroll`,e),a||c===l||(a=[])):(a||=[]).push(u,l))}}n&&(a||=[]).push(`style`,n);var u=a;(t.updateQueue=u)&&(t.flags|=4)}},hc=function(e,t,n,r){n!==r&&(t.flags|=4)};function gc(e,t){if(!N)switch(e.tailMode){case`hidden`:t=e.tail;for(var n=null;t!==null;)t.alternate!==null&&(n=t),t=t.sibling;n===null?e.tail=null:n.sibling=null;break;case`collapsed`:n=e.tail;for(var r=null;n!==null;)n.alternate!==null&&(r=n),n=n.sibling;r===null?t||e.tail===null?e.tail=null:e.tail.sibling=null:r.sibling=null}}function V(e){var t=e.alternate!==null&&e.alternate.child===e.child,n=0,r=0;if(t)for(var i=e.child;i!==null;)n|=i.lanes|i.childLanes,r|=i.subtreeFlags&14680064,r|=i.flags&14680064,i.return=e,i=i.sibling;else for(i=e.child;i!==null;)n|=i.lanes|i.childLanes,r|=i.subtreeFlags,r|=i.flags,i.return=e,i=i.sibling;return e.subtreeFlags|=r,e.childLanes=n,t}function _c(e,t,n){var r=t.pendingProps;switch(Fa(t),t.tag){case 2:case 16:case 15:case 0:case 11:case 7:case 8:case 12:case 9:case 14:return V(t),null;case 1:return A(t.type)&&fa(),V(t),null;case 3:return r=t.stateNode,Oo(),E(k),E(O),No(),r.pendingContext&&(r.context=r.pendingContext,r.pendingContext=null),(e===null||e.child===null)&&(Ha(t)?t.flags|=4:e===null||e.memoizedState.isDehydrated&&!(t.flags&256)||(t.flags|=1024,Ia!==null&&(yl(Ia),Ia=null))),V(t),null;case 5:Ao(t);var i=Eo(To.current);if(n=t.type,e!==null&&t.stateNode!=null)mc(e,t,n,r,i),e.ref!==t.ref&&(t.flags|=512,t.flags|=2097152);else{if(!r){if(t.stateNode===null)throw Error(a(166));return V(t),null}if(e=Eo(Co.current),Ha(t)){r=t.stateNode,n=t.type;var o=t.memoizedProps;switch(r[Xi]=t,r[Zi]=o,e=!!(t.mode&1),n){case`dialog`:T(`cancel`,r),T(`close`,r);break;case`iframe`:case`object`:case`embed`:T(`load`,r);break;case`video`:case`audio`:for(i=0;i<bi.length;i++)T(bi[i],r);break;case`source`:T(`error`,r);break;case`img`:case`image`:case`link`:T(`error`,r),T(`load`,r);break;case`details`:T(`toggle`,r);break;case`input`:Me(r,o),T(`invalid`,r);break;case`select`:r._wrapperState={wasMultiple:!!o.multiple},T(`invalid`,r);break;case`textarea`:Be(r,o),T(`invalid`,r)}for(var c in $e(n,o),i=null,o)if(o.hasOwnProperty(c)){var l=o[c];c===`children`?typeof l==`string`?r.textContent!==l&&(!0!==o.suppressHydrationWarning&&Ii(r.textContent,l,e),i=[`children`,l]):typeof l==`number`&&r.textContent!==``+l&&(!0!==o.suppressHydrationWarning&&Ii(r.textContent,l,e),i=[`children`,``+l]):s.hasOwnProperty(c)&&l!=null&&c===`onScroll`&&T(`scroll`,r)}switch(n){case`input`:Oe(r),Fe(r,o,!0);break;case`textarea`:Oe(r),He(r);break;case`select`:case`option`:break;default:typeof o.onClick==`function`&&(r.onclick=Li)}r=i,t.updateQueue=r,r!==null&&(t.flags|=4)}else{c=i.nodeType===9?i:i.ownerDocument,e===`http://www.w3.org/1999/xhtml`&&(e=Ue(n)),e===`http://www.w3.org/1999/xhtml`?n===`script`?(e=c.createElement(`div`),e.innerHTML=`<script><\/script>`,e=e.removeChild(e.firstChild)):typeof r.is==`string`?e=c.createElement(n,{is:r.is}):(e=c.createElement(n),n===`select`&&(c=e,r.multiple?c.multiple=!0:r.size&&(c.size=r.size))):e=c.createElementNS(e,n),e[Xi]=t,e[Zi]=r,pc(e,t,!1,!1),t.stateNode=e;a:{switch(c=et(n,r),n){case`dialog`:T(`cancel`,e),T(`close`,e),i=r;break;case`iframe`:case`object`:case`embed`:T(`load`,e),i=r;break;case`video`:case`audio`:for(i=0;i<bi.length;i++)T(bi[i],e);i=r;break;case`source`:T(`error`,e),i=r;break;case`img`:case`image`:case`link`:T(`error`,e),T(`load`,e),i=r;break;case`details`:T(`toggle`,e),i=r;break;case`input`:Me(e,r),i=je(e,r),T(`invalid`,e);break;case`option`:i=r;break;case`select`:e._wrapperState={wasMultiple:!!r.multiple},i=x({},r,{value:void 0}),T(`invalid`,e);break;case`textarea`:Be(e,r),i=ze(e,r),T(`invalid`,e);break;default:i=r}for(o in $e(n,i),l=i,l)if(l.hasOwnProperty(o)){var u=l[o];o===`style`?Ze(e,u):o===`dangerouslySetInnerHTML`?(u=u?u.__html:void 0,u!=null&&Ke(e,u)):o===`children`?typeof u==`string`?(n!==`textarea`||u!==``)&&qe(e,u):typeof u==`number`&&qe(e,``+u):o!==`suppressContentEditableWarning`&&o!==`suppressHydrationWarning`&&o!==`autoFocus`&&(s.hasOwnProperty(o)?u!=null&&o===`onScroll`&&T(`scroll`,e):u!=null&&ne(e,o,u,c))}switch(n){case`input`:Oe(e),Fe(e,r,!1);break;case`textarea`:Oe(e),He(e);break;case`option`:r.value!=null&&e.setAttribute(`value`,``+Te(r.value));break;case`select`:e.multiple=!!r.multiple,o=r.value,o==null?r.defaultValue!=null&&Re(e,!!r.multiple,r.defaultValue,!0):Re(e,!!r.multiple,o,!1);break;default:typeof i.onClick==`function`&&(e.onclick=Li)}switch(n){case`button`:case`input`:case`select`:case`textarea`:r=!!r.autoFocus;break a;case`img`:r=!0;break a;default:r=!1}}r&&(t.flags|=4)}t.ref!==null&&(t.flags|=512,t.flags|=2097152)}return V(t),null;case 6:if(e&&t.stateNode!=null)hc(e,t,e.memoizedProps,r);else{if(typeof r!=`string`&&t.stateNode===null)throw Error(a(166));if(n=Eo(To.current),Eo(Co.current),Ha(t)){if(r=t.stateNode,n=t.memoizedProps,r[Xi]=t,(o=r.nodeValue!==n)&&(e=j,e!==null))switch(e.tag){case 3:Ii(r.nodeValue,n,!!(e.mode&1));break;case 5:!0!==e.memoizedProps.suppressHydrationWarning&&Ii(r.nodeValue,n,!!(e.mode&1))}o&&(t.flags|=4)}else r=(n.nodeType===9?n:n.ownerDocument).createTextNode(r),r[Xi]=t,t.stateNode=r}return V(t),null;case 13:if(E(P),r=t.memoizedState,e===null||e.memoizedState!==null&&e.memoizedState.dehydrated!==null){if(N&&M!==null&&t.mode&1&&!(t.flags&128))Ua(),Wa(),t.flags|=98560,o=!1;else if(o=Ha(t),r!==null&&r.dehydrated!==null){if(e===null){if(!o)throw Error(a(318));if(o=t.memoizedState,o=o===null?null:o.dehydrated,!o)throw Error(a(317));o[Xi]=t}else Wa(),!(t.flags&128)&&(t.memoizedState=null),t.flags|=4;V(t),o=!1}else Ia!==null&&(yl(Ia),Ia=null),o=!0;if(!o)return t.flags&65536?t:null}return t.flags&128?(t.lanes=n,t):(r=r!==null,r!==(e!==null&&e.memoizedState!==null)&&r&&(t.child.flags|=8192,t.mode&1&&(e===null||P.current&1?Y===0&&(Y=3):kl())),t.updateQueue!==null&&(t.flags|=4),V(t),null);case 4:return Oo(),e===null&&Ei(t.stateNode.containerInfo),V(t),null;case 10:return io(t.type._context),V(t),null;case 17:return A(t.type)&&fa(),V(t),null;case 19:if(E(P),o=t.memoizedState,o===null)return V(t),null;if(r=!!(t.flags&128),c=o.rendering,c===null){if(r)gc(o,!1);else{if(Y!==0||e!==null&&e.flags&128)for(e=t.child;e!==null;){if(c=jo(e),c!==null){for(t.flags|=128,gc(o,!1),r=c.updateQueue,r!==null&&(t.updateQueue=r,t.flags|=4),t.subtreeFlags=0,r=n,n=t.child;n!==null;)o=n,e=r,o.flags&=14680066,c=o.alternate,c===null?(o.childLanes=0,o.lanes=e,o.child=null,o.subtreeFlags=0,o.memoizedProps=null,o.memoizedState=null,o.updateQueue=null,o.dependencies=null,o.stateNode=null):(o.childLanes=c.childLanes,o.lanes=c.lanes,o.child=c.child,o.subtreeFlags=0,o.deletions=null,o.memoizedProps=c.memoizedProps,o.memoizedState=c.memoizedState,o.updateQueue=c.updateQueue,o.type=c.type,e=c.dependencies,o.dependencies=e===null?null:{lanes:e.lanes,firstContext:e.firstContext}),n=n.sibling;return D(P,P.current&1|2),t.child}e=e.sibling}o.tail!==null&&S()>rl&&(t.flags|=128,r=!0,gc(o,!1),t.lanes=4194304)}}else{if(!r){if(e=jo(c),e!==null){if(t.flags|=128,r=!0,n=e.updateQueue,n!==null&&(t.updateQueue=n,t.flags|=4),gc(o,!0),o.tail===null&&o.tailMode===`hidden`&&!c.alternate&&!N)return V(t),null}else 2*S()-o.renderingStartTime>rl&&n!==1073741824&&(t.flags|=128,r=!0,gc(o,!1),t.lanes=4194304)}o.isBackwards?(c.sibling=t.child,t.child=c):(n=o.last,n===null?t.child=c:n.sibling=c,o.last=c)}return o.tail===null?(V(t),null):(t=o.tail,o.rendering=t,o.tail=t.sibling,o.renderingStartTime=S(),t.sibling=null,n=P.current,D(P,r?n&1|2:n&1),t);case 22:case 23:return Tl(),r=t.memoizedState!==null,e!==null&&e.memoizedState!==null!==r&&(t.flags|=8192),r&&t.mode&1?Yc&1073741824&&(V(t),t.subtreeFlags&6&&(t.flags|=8192)):V(t),null;case 24:return null;case 25:return null}throw Error(a(156,t.tag))}function vc(e,t){switch(Fa(t),t.tag){case 1:return A(t.type)&&fa(),e=t.flags,e&65536?(t.flags=e&-65537|128,t):null;case 3:return Oo(),E(k),E(O),No(),e=t.flags,e&65536&&!(e&128)?(t.flags=e&-65537|128,t):null;case 5:return Ao(t),null;case 13:if(E(P),e=t.memoizedState,e!==null&&e.dehydrated!==null){if(t.alternate===null)throw Error(a(340));Wa()}return e=t.flags,e&65536?(t.flags=e&-65537|128,t):null;case 19:return E(P),null;case 4:return Oo(),null;case 10:return io(t.type._context),null;case 22:case 23:return Tl(),null;case 24:return null;default:return null}}var yc=!1,H=!1,bc=typeof WeakSet==`function`?WeakSet:Set,U=null;function xc(e,t){var n=e.ref;if(n!==null){if(typeof n==`function`)try{n(null)}catch(n){$(e,t,n)}else n.current=null}}function Sc(e,t,n){try{n()}catch(n){$(e,t,n)}}var Cc=!1;function wc(e,t){if(Ri=jn,e=Zr(),Qr(e)){if(`selectionStart`in e)var n={start:e.selectionStart,end:e.selectionEnd};else a:{n=(n=e.ownerDocument)&&n.defaultView||window;var r=n.getSelection&&n.getSelection();if(r&&r.rangeCount!==0){n=r.anchorNode;var i=r.anchorOffset,o=r.focusNode;r=r.focusOffset;try{n.nodeType,o.nodeType}catch{n=null;break a}var s=0,c=-1,l=-1,u=0,d=0,f=e,p=null;b:for(;;){for(var m;f!==n||i!==0&&f.nodeType!==3||(c=s+i),f!==o||r!==0&&f.nodeType!==3||(l=s+r),f.nodeType===3&&(s+=f.nodeValue.length),(m=f.firstChild)!==null;)p=f,f=m;for(;;){if(f===e)break b;if(p===n&&++u===i&&(c=s),p===o&&++d===r&&(l=s),(m=f.nextSibling)!==null)break;f=p,p=f.parentNode}f=m}n=c===-1||l===-1?null:{start:c,end:l}}else n=null}n||={start:0,end:0}}else n=null;for(zi={focusedElem:e,selectionRange:n},jn=!1,U=t;U!==null;)if(t=U,e=t.child,t.subtreeFlags&1028&&e!==null)e.return=t,U=e;else for(;U!==null;){t=U;try{var h=t.alternate;if(t.flags&1024)switch(t.tag){case 0:case 11:case 15:break;case 1:if(h!==null){var g=h.memoizedProps,_=h.memoizedState,v=t.stateNode;v.__reactInternalSnapshotBeforeUpdate=v.getSnapshotBeforeUpdate(t.elementType===t.type?g:Os(t.type,g),_)}break;case 3:var y=t.stateNode.containerInfo;y.nodeType===1?y.textContent=``:y.nodeType===9&&y.documentElement&&y.removeChild(y.documentElement);break;case 5:case 6:case 4:case 17:break;default:throw Error(a(163))}}catch(e){$(t,t.return,e)}if(e=t.sibling,e!==null){e.return=t.return,U=e;break}U=t.return}return h=Cc,Cc=!1,h}function Tc(e,t,n){var r=t.updateQueue;if(r=r===null?null:r.lastEffect,r!==null){var i=r=r.next;do{if((i.tag&e)===e){var a=i.destroy;i.destroy=void 0,a!==void 0&&Sc(t,n,a)}i=i.next}while(i!==r)}}function Ec(e,t){if(t=t.updateQueue,t=t===null?null:t.lastEffect,t!==null){var n=t=t.next;do{if((n.tag&e)===e){var r=n.create;n.destroy=r()}n=n.next}while(n!==t)}}function Dc(e){var t=e.ref;if(t!==null){var n=e.stateNode;switch(e.tag){case 5:e=n;break;default:e=n}typeof t==`function`?t(e):t.current=e}}function Oc(e){var t=e.alternate;t!==null&&(e.alternate=null,Oc(t)),e.child=null,e.deletions=null,e.sibling=null,e.tag===5&&(t=e.stateNode,t!==null&&(delete t[Xi],delete t[Zi],delete t[$i],delete t[ea],delete t[ta])),e.stateNode=null,e.return=null,e.dependencies=null,e.memoizedProps=null,e.memoizedState=null,e.pendingProps=null,e.stateNode=null,e.updateQueue=null}function kc(e){return e.tag===5||e.tag===3||e.tag===4}function Ac(e){a:for(;;){for(;e.sibling===null;){if(e.return===null||kc(e.return))return null;e=e.return}for(e.sibling.return=e.return,e=e.sibling;e.tag!==5&&e.tag!==6&&e.tag!==18;){if(e.flags&2||e.child===null||e.tag===4)continue a;e.child.return=e,e=e.child}if(!(e.flags&2))return e.stateNode}}function jc(e,t,n){var r=e.tag;if(r===5||r===6)e=e.stateNode,t?n.nodeType===8?n.parentNode.insertBefore(e,t):n.insertBefore(e,t):(n.nodeType===8?(t=n.parentNode,t.insertBefore(e,n)):(t=n,t.appendChild(e)),n=n._reactRootContainer,n!=null||t.onclick!==null||(t.onclick=Li));else if(r!==4&&(e=e.child,e!==null))for(jc(e,t,n),e=e.sibling;e!==null;)jc(e,t,n),e=e.sibling}function Mc(e,t,n){var r=e.tag;if(r===5||r===6)e=e.stateNode,t?n.insertBefore(e,t):n.appendChild(e);else if(r!==4&&(e=e.child,e!==null))for(Mc(e,t,n),e=e.sibling;e!==null;)Mc(e,t,n),e=e.sibling}var W=null,Nc=!1;function Pc(e,t,n){for(n=n.child;n!==null;)Fc(e,t,n),n=n.sibling}function Fc(e,t,n){if(Vt&&typeof Vt.onCommitFiberUnmount==`function`)try{Vt.onCommitFiberUnmount(Bt,n)}catch{}switch(n.tag){case 5:H||xc(n,t);case 6:var r=W,i=Nc;W=null,Pc(e,t,n),W=r,Nc=i,W!==null&&(Nc?(e=W,n=n.stateNode,e.nodeType===8?e.parentNode.removeChild(n):e.removeChild(n)):W.removeChild(n.stateNode));break;case 18:W!==null&&(Nc?(e=W,n=n.stateNode,e.nodeType===8?Ki(e.parentNode,n):e.nodeType===1&&Ki(e,n),kn(e)):Ki(W,n.stateNode));break;case 4:r=W,i=Nc,W=n.stateNode.containerInfo,Nc=!0,Pc(e,t,n),W=r,Nc=i;break;case 0:case 11:case 14:case 15:if(!H&&(r=n.updateQueue,r!==null&&(r=r.lastEffect,r!==null))){i=r=r.next;do{var a=i,o=a.destroy;a=a.tag,o!==void 0&&(a&2||a&4)&&Sc(n,t,o),i=i.next}while(i!==r)}Pc(e,t,n);break;case 1:if(!H&&(xc(n,t),r=n.stateNode,typeof r.componentWillUnmount==`function`))try{r.props=n.memoizedProps,r.state=n.memoizedState,r.componentWillUnmount()}catch(e){$(n,t,e)}Pc(e,t,n);break;case 21:Pc(e,t,n);break;case 22:n.mode&1?(H=(r=H)||n.memoizedState!==null,Pc(e,t,n),H=r):Pc(e,t,n);break;default:Pc(e,t,n)}}function Ic(e){var t=e.updateQueue;if(t!==null){e.updateQueue=null;var n=e.stateNode;n===null&&(n=e.stateNode=new bc),t.forEach(function(t){var r=Hl.bind(null,e,t);n.has(t)||(n.add(t),t.then(r,r))})}}function Lc(e,t){var n=t.deletions;if(n!==null)for(var r=0;r<n.length;r++){var i=n[r];try{var o=e,s=t,c=s;a:for(;c!==null;){switch(c.tag){case 5:W=c.stateNode,Nc=!1;break a;case 3:W=c.stateNode.containerInfo,Nc=!0;break a;case 4:W=c.stateNode.containerInfo,Nc=!0;break a}c=c.return}if(W===null)throw Error(a(160));Fc(o,s,i),W=null,Nc=!1;var l=i.alternate;l!==null&&(l.return=null),i.return=null}catch(e){$(i,t,e)}}if(t.subtreeFlags&12854)for(t=t.child;t!==null;)Rc(t,e),t=t.sibling}function Rc(e,t){var n=e.alternate,r=e.flags;switch(e.tag){case 0:case 11:case 14:case 15:if(Lc(t,e),zc(e),r&4){try{Tc(3,e,e.return),Ec(3,e)}catch(t){$(e,e.return,t)}try{Tc(5,e,e.return)}catch(t){$(e,e.return,t)}}break;case 1:Lc(t,e),zc(e),r&512&&n!==null&&xc(n,n.return);break;case 5:if(Lc(t,e),zc(e),r&512&&n!==null&&xc(n,n.return),e.flags&32){var i=e.stateNode;try{qe(i,``)}catch(t){$(e,e.return,t)}}if(r&4&&(i=e.stateNode,i!=null)){var o=e.memoizedProps,s=n===null?o:n.memoizedProps,c=e.type,l=e.updateQueue;if(e.updateQueue=null,l!==null)try{c===`input`&&o.type===`radio`&&o.name!=null&&Ne(i,o),et(c,s);var u=et(c,o);for(s=0;s<l.length;s+=2){var d=l[s],f=l[s+1];d===`style`?Ze(i,f):d===`dangerouslySetInnerHTML`?Ke(i,f):d===`children`?qe(i,f):ne(i,d,f,u)}switch(c){case`input`:Pe(i,o);break;case`textarea`:Ve(i,o);break;case`select`:var p=i._wrapperState.wasMultiple;i._wrapperState.wasMultiple=!!o.multiple;var m=o.value;m==null?p!==!!o.multiple&&(o.defaultValue==null?Re(i,!!o.multiple,o.multiple?[]:``,!1):Re(i,!!o.multiple,o.defaultValue,!0)):Re(i,!!o.multiple,m,!1)}i[Zi]=o}catch(t){$(e,e.return,t)}}break;case 6:if(Lc(t,e),zc(e),r&4){if(e.stateNode===null)throw Error(a(162));i=e.stateNode,o=e.memoizedProps;try{i.nodeValue=o}catch(t){$(e,e.return,t)}}break;case 3:if(Lc(t,e),zc(e),r&4&&n!==null&&n.memoizedState.isDehydrated)try{kn(t.containerInfo)}catch(t){$(e,e.return,t)}break;case 4:Lc(t,e),zc(e);break;case 13:Lc(t,e),zc(e),i=e.child,i.flags&8192&&(o=i.memoizedState!==null,i.stateNode.isHidden=o,!o||i.alternate!==null&&i.alternate.memoizedState!==null||(nl=S())),r&4&&Ic(e);break;case 22:if(d=n!==null&&n.memoizedState!==null,e.mode&1?(H=(u=H)||d,Lc(t,e),H=u):Lc(t,e),zc(e),r&8192){if(u=e.memoizedState!==null,(e.stateNode.isHidden=u)&&!d&&e.mode&1)for(U=e,d=e.child;d!==null;){for(f=U=d;U!==null;){switch(p=U,m=p.child,p.tag){case 0:case 11:case 14:case 15:Tc(4,p,p.return);break;case 1:xc(p,p.return);var h=p.stateNode;if(typeof h.componentWillUnmount==`function`){r=p,n=p.return;try{t=r,h.props=t.memoizedProps,h.state=t.memoizedState,h.componentWillUnmount()}catch(e){$(r,n,e)}}break;case 5:xc(p,p.return);break;case 22:if(p.memoizedState!==null){Uc(f);continue}}m===null?Uc(f):(m.return=p,U=m)}d=d.sibling}a:for(d=null,f=e;;){if(f.tag===5){if(d===null){d=f;try{i=f.stateNode,u?(o=i.style,typeof o.setProperty==`function`?o.setProperty(`display`,`none`,`important`):o.display=`none`):(c=f.stateNode,l=f.memoizedProps.style,s=l!=null&&l.hasOwnProperty(`display`)?l.display:null,c.style.display=Xe(`display`,s))}catch(t){$(e,e.return,t)}}}else if(f.tag===6){if(d===null)try{f.stateNode.nodeValue=u?``:f.memoizedProps}catch(t){$(e,e.return,t)}}else if((f.tag!==22&&f.tag!==23||f.memoizedState===null||f===e)&&f.child!==null){f.child.return=f,f=f.child;continue}if(f===e)break a;for(;f.sibling===null;){if(f.return===null||f.return===e)break a;d===f&&(d=null),f=f.return}d===f&&(d=null),f.sibling.return=f.return,f=f.sibling}}break;case 19:Lc(t,e),zc(e),r&4&&Ic(e);break;case 21:break;default:Lc(t,e),zc(e)}}function zc(e){var t=e.flags;if(t&2){try{a:{for(var n=e.return;n!==null;){if(kc(n)){var r=n;break a}n=n.return}throw Error(a(160))}switch(r.tag){case 5:var i=r.stateNode;r.flags&32&&(qe(i,``),r.flags&=-33),Mc(e,Ac(e),i);break;case 3:case 4:var o=r.stateNode.containerInfo;jc(e,Ac(e),o);break;default:throw Error(a(161))}}catch(t){$(e,e.return,t)}e.flags&=-3}t&4096&&(e.flags&=-4097)}function Bc(e,t,n){U=e,Vc(e,t,n)}function Vc(e,t,n){for(var r=!!(e.mode&1);U!==null;){var i=U,a=i.child;if(i.tag===22&&r){var o=i.memoizedState!==null||yc;if(!o){var s=i.alternate,c=s!==null&&s.memoizedState!==null||H;s=yc;var l=H;if(yc=o,(H=c)&&!l)for(U=i;U!==null;)o=U,c=o.child,o.tag===22&&o.memoizedState!==null||c===null?Wc(i):(c.return=o,U=c);for(;a!==null;)U=a,Vc(a,t,n),a=a.sibling;U=i,yc=s,H=l}Hc(e,t,n)}else i.subtreeFlags&8772&&a!==null?(a.return=i,U=a):Hc(e,t,n)}}function Hc(e){for(;U!==null;){var t=U;if(t.flags&8772){var n=t.alternate;try{if(t.flags&8772)switch(t.tag){case 0:case 11:case 15:H||Ec(5,t);break;case 1:var r=t.stateNode;if(t.flags&4&&!H){if(n===null)r.componentDidMount();else{var i=t.elementType===t.type?n.memoizedProps:Os(t.type,n.memoizedProps);r.componentDidUpdate(i,n.memoizedState,r.__reactInternalSnapshotBeforeUpdate)}}var o=t.updateQueue;o!==null&&xo(t,o,r);break;case 3:var s=t.updateQueue;if(s!==null){if(n=null,t.child!==null)switch(t.child.tag){case 5:n=t.child.stateNode;break;case 1:n=t.child.stateNode}xo(t,s,n)}break;case 5:var c=t.stateNode;if(n===null&&t.flags&4){n=c;var l=t.memoizedProps;switch(t.type){case`button`:case`input`:case`select`:case`textarea`:l.autoFocus&&n.focus();break;case`img`:l.src&&(n.src=l.src)}}break;case 6:break;case 4:break;case 12:break;case 13:if(t.memoizedState===null){var u=t.alternate;if(u!==null){var d=u.memoizedState;if(d!==null){var f=d.dehydrated;f!==null&&kn(f)}}}break;case 19:case 17:case 21:case 22:case 23:case 25:break;default:throw Error(a(163))}H||t.flags&512&&Dc(t)}catch(e){$(t,t.return,e)}}if(t===e){U=null;break}if(n=t.sibling,n!==null){n.return=t.return,U=n;break}U=t.return}}function Uc(e){for(;U!==null;){var t=U;if(t===e){U=null;break}var n=t.sibling;if(n!==null){n.return=t.return,U=n;break}U=t.return}}function Wc(e){for(;U!==null;){var t=U;try{switch(t.tag){case 0:case 11:case 15:var n=t.return;try{Ec(4,t)}catch(e){$(t,n,e)}break;case 1:var r=t.stateNode;if(typeof r.componentDidMount==`function`){var i=t.return;try{r.componentDidMount()}catch(e){$(t,i,e)}}var a=t.return;try{Dc(t)}catch(e){$(t,a,e)}break;case 5:var o=t.return;try{Dc(t)}catch(e){$(t,o,e)}}}catch(e){$(t,t.return,e)}if(t===e){U=null;break}var s=t.sibling;if(s!==null){s.return=t.return,U=s;break}U=t.return}}var Gc=Math.ceil,Kc=b.ReactCurrentDispatcher,qc=b.ReactCurrentOwner,Jc=b.ReactCurrentBatchConfig,G=0,K=null,q=null,J=0,Yc=0,Xc=ca(0),Y=0,Zc=null,Qc=0,$c=0,el=0,tl=null,X=null,nl=0,rl=1/0,il=null,al=!1,ol=null,sl=null,cl=!1,ll=null,ul=0,dl=0,fl=null,pl=-1,ml=0;function Z(){return G&6?S():pl===-1?pl=S():pl}function hl(e){return e.mode&1?G&2&&J!==0?J&-J:Ka.transition===null?(e=C,e===0?(e=window.event,e=e===void 0?16:Ln(e.type),e):e):(ml===0&&(ml=en()),ml):1}function gl(e,t,n,r){if(50<dl)throw dl=0,fl=null,Error(a(185));nn(e,n,r),(!(G&2)||e!==K)&&(e===K&&(!(G&2)&&($c|=n),Y===4&&xl(e,J)),Q(e,r),n===1&&G===0&&!(t.mode&1)&&(rl=S()+500,va&&Sa()))}function Q(e,t){var n=e.callbackNode;Qt(e,t);var r=Xt(e,e===K?J:0);if(r===0)n!==null&&jt(n),e.callbackNode=null,e.callbackPriority=0;else if(t=r&-r,e.callbackPriority!==t){if(n!=null&&jt(n),t===1)e.tag===0?xa(Sl.bind(null,e)):ba(Sl.bind(null,e)),Wi(function(){!(G&6)&&Sa()}),n=null;else{switch(on(r)){case 1:n=Ft;break;case 4:n=It;break;case 16:n=Lt;break;case 536870912:n=zt;break;default:n=Lt}n=Wl(n,_l.bind(null,e))}e.callbackPriority=t,e.callbackNode=n}}function _l(e,t){if(pl=-1,ml=0,G&6)throw Error(a(327));var n=e.callbackNode;if(Ll()&&e.callbackNode!==n)return null;var r=Xt(e,e===K?J:0);if(r===0)return null;if(r&30||(r&e.expiredLanes)!==0||t)t=Al(e,r);else{t=r;var i=G;G|=2;var o=Ol();(K!==e||J!==t)&&(il=null,rl=S()+500,El(e,t));do try{Ml();break}catch(t){Dl(e,t)}while(1);ro(),Kc.current=o,G=i,q===null?(K=null,J=0,t=Y):t=0}if(t!==0){if(t===2&&(i=$t(e),i!==0&&(r=i,t=vl(e,i))),t===1)throw n=Zc,El(e,0),xl(e,r),Q(e,S()),n;if(t===6)xl(e,r);else{if(i=e.current.alternate,!(r&30)&&!bl(i)&&(t=Al(e,r),t===2&&(o=$t(e),o!==0&&(r=o,t=vl(e,o))),t===1))throw n=Zc,El(e,0),xl(e,r),Q(e,S()),n;switch(e.finishedWork=i,e.finishedLanes=r,t){case 0:case 1:throw Error(a(345));case 2:Fl(e,X,il);break;case 3:if(xl(e,r),(r&130023424)===r&&(t=nl+500-S(),10<t)){if(Xt(e,0)!==0)break;if(i=e.suspendedLanes,(i&r)!==r){Z(),e.pingedLanes|=e.suspendedLanes&i;break}e.timeoutHandle=Vi(Fl.bind(null,e,X,il),t);break}Fl(e,X,il);break;case 4:if(xl(e,r),(r&4194240)===r)break;for(t=e.eventTimes,i=-1;0<r;){var s=31-Ut(r);o=1<<s,s=t[s],s>i&&(i=s),r&=~o}if(r=i,r=S()-r,r=(120>r?120:480>r?480:1080>r?1080:1920>r?1920:3e3>r?3e3:4320>r?4320:1960*Gc(r/1960))-r,10<r){e.timeoutHandle=Vi(Fl.bind(null,e,X,il),r);break}Fl(e,X,il);break;case 5:Fl(e,X,il);break;default:throw Error(a(329))}}}return Q(e,S()),e.callbackNode===n?_l.bind(null,e):null}function vl(e,t){var n=tl;return e.current.memoizedState.isDehydrated&&(El(e,t).flags|=256),e=Al(e,t),e!==2&&(t=X,X=n,t!==null&&yl(t)),e}function yl(e){X===null?X=e:X.push.apply(X,e)}function bl(e){for(var t=e;;){if(t.flags&16384){var n=t.updateQueue;if(n!==null&&(n=n.stores,n!==null))for(var r=0;r<n.length;r++){var i=n[r],a=i.getSnapshot;i=i.value;try{if(!Kr(a(),i))return!1}catch{return!1}}}if(n=t.child,t.subtreeFlags&16384&&n!==null)n.return=t,t=n;else{if(t===e)break;for(;t.sibling===null;){if(t.return===null||t.return===e)return!0;t=t.return}t.sibling.return=t.return,t=t.sibling}}return!0}function xl(e,t){for(t&=~el,t&=~$c,e.suspendedLanes|=t,e.pingedLanes&=~t,e=e.expirationTimes;0<t;){var n=31-Ut(t),r=1<<n;e[n]=-1,t&=~r}}function Sl(e){if(G&6)throw Error(a(327));Ll();var t=Xt(e,0);if(!(t&1))return Q(e,S()),null;var n=Al(e,t);if(e.tag!==0&&n===2){var r=$t(e);r!==0&&(t=r,n=vl(e,r))}if(n===1)throw n=Zc,El(e,0),xl(e,t),Q(e,S()),n;if(n===6)throw Error(a(345));return e.finishedWork=e.current.alternate,e.finishedLanes=t,Fl(e,X,il),Q(e,S()),null}function Cl(e,t){var n=G;G|=1;try{return e(t)}finally{G=n,G===0&&(rl=S()+500,va&&Sa())}}function wl(e){ll!==null&&ll.tag===0&&!(G&6)&&Ll();var t=G;G|=1;var n=Jc.transition,r=C;try{if(Jc.transition=null,C=1,e)return e()}finally{C=r,Jc.transition=n,G=t,!(G&6)&&Sa()}}function Tl(){Yc=Xc.current,E(Xc)}function El(e,t){e.finishedWork=null,e.finishedLanes=0;var n=e.timeoutHandle;if(n!==-1&&(e.timeoutHandle=-1,Hi(n)),q!==null)for(n=q.return;n!==null;){var r=n;switch(Fa(r),r.tag){case 1:r=r.type.childContextTypes,r!=null&&fa();break;case 3:Oo(),E(k),E(O),No();break;case 5:Ao(r);break;case 4:Oo();break;case 13:E(P);break;case 19:E(P);break;case 10:io(r.type._context);break;case 22:case 23:Tl()}n=n.return}if(K=e,q=e=Yl(e.current,null),J=Yc=t,Y=0,Zc=null,el=$c=Qc=0,X=tl=null,co!==null){for(t=0;t<co.length;t++)if(n=co[t],r=n.interleaved,r!==null){n.interleaved=null;var i=r.next,a=n.pending;if(a!==null){var o=a.next;a.next=i,r.next=o}n.pending=r}co=null}return e}function Dl(e,t){do{var n=q;try{if(ro(),Po.current=ws,Lo){for(var r=F.memoizedState;r!==null;){var i=r.queue;i!==null&&(i.pending=null),r=r.next}Lo=!1}if(Io=0,L=I=F=null,Ro=!1,zo=0,qc.current=null,n===null||n.return===null){Y=1,Zc=t,q=null;break}a:{var o=e,s=n.return,c=n,l=t;if(t=J,c.flags|=32768,typeof l==`object`&&l&&typeof l.then==`function`){var u=l,d=c,f=d.tag;if(!(d.mode&1)&&(f===0||f===11||f===15)){var p=d.alternate;p?(d.updateQueue=p.updateQueue,d.memoizedState=p.memoizedState,d.lanes=p.lanes):(d.updateQueue=null,d.memoizedState=null)}var m=Hs(s);if(m!==null){m.flags&=-257,Us(m,s,c,o,t),m.mode&1&&Vs(o,u,t),t=m,l=u;var h=t.updateQueue;if(h===null){var g=new Set;g.add(l),t.updateQueue=g}else h.add(l);break a}if(!(t&1)){Vs(o,u,t),kl();break a}l=Error(a(426))}else if(N&&c.mode&1){var _=Hs(s);if(_!==null){!(_.flags&65536)&&(_.flags|=256),Us(_,s,c,o,t),Ga(Fs(l,c));break a}}o=l=Fs(l,c),Y!==4&&(Y=2),tl===null?tl=[o]:tl.push(o),o=s;do{switch(o.tag){case 3:o.flags|=65536,t&=-t,o.lanes|=t;var v=zs(o,l,t);yo(o,v);break a;case 1:c=l;var y=o.type,ee=o.stateNode;if(!(o.flags&128)&&(typeof y.getDerivedStateFromError==`function`||ee!==null&&typeof ee.componentDidCatch==`function`&&(sl===null||!sl.has(ee)))){o.flags|=65536,t&=-t,o.lanes|=t;var te=Bs(o,c,t);yo(o,te);break a}}o=o.return}while(o!==null)}Pl(n)}catch(e){t=e,q===n&&n!==null&&(q=n=n.return);continue}break}while(1)}function Ol(){var e=Kc.current;return Kc.current=ws,e===null?ws:e}function kl(){(Y===0||Y===3||Y===2)&&(Y=4),K===null||!(Qc&268435455)&&!($c&268435455)||xl(K,J)}function Al(e,t){var n=G;G|=2;var r=Ol();(K!==e||J!==t)&&(il=null,El(e,t));do try{jl();break}catch(t){Dl(e,t)}while(1);if(ro(),G=n,Kc.current=r,q!==null)throw Error(a(261));return K=null,J=0,Y}function jl(){for(;q!==null;)Nl(q)}function Ml(){for(;q!==null&&!Mt();)Nl(q)}function Nl(e){var t=Ul(e.alternate,e,Yc);e.memoizedProps=e.pendingProps,t===null?Pl(e):q=t,qc.current=null}function Pl(e){var t=e;do{var n=t.alternate;if(e=t.return,t.flags&32768){if(n=vc(n,t),n!==null){n.flags&=32767,q=n;return}if(e!==null)e.flags|=32768,e.subtreeFlags=0,e.deletions=null;else{Y=6,q=null;return}}else if(n=_c(n,t,Yc),n!==null){q=n;return}if(t=t.sibling,t!==null){q=t;return}q=t=e}while(t!==null);Y===0&&(Y=5)}function Fl(e,t,n){var r=C,i=Jc.transition;try{Jc.transition=null,C=1,Il(e,t,n,r)}finally{Jc.transition=i,C=r}return null}function Il(e,t,n,r){do Ll();while(ll!==null);if(G&6)throw Error(a(327));n=e.finishedWork;var i=e.finishedLanes;if(n===null)return null;if(e.finishedWork=null,e.finishedLanes=0,n===e.current)throw Error(a(177));e.callbackNode=null,e.callbackPriority=0;var o=n.lanes|n.childLanes;if(rn(e,o),e===K&&(q=K=null,J=0),!(n.subtreeFlags&2064)&&!(n.flags&2064)||cl||(cl=!0,Wl(Lt,function(){return Ll(),null})),o=!!(n.flags&15990),n.subtreeFlags&15990||o){o=Jc.transition,Jc.transition=null;var s=C;C=1;var c=G;G|=4,qc.current=null,wc(e,n),Rc(n,e),$r(zi),jn=!!Ri,zi=Ri=null,e.current=n,Bc(n,e,i),Nt(),G=c,C=s,Jc.transition=o}else e.current=n;if(cl&&(cl=!1,ll=e,ul=i),o=e.pendingLanes,o===0&&(sl=null),Ht(n.stateNode,r),Q(e,S()),t!==null)for(r=e.onRecoverableError,n=0;n<t.length;n++)i=t[n],r(i.value,{componentStack:i.stack,digest:i.digest});if(al)throw al=!1,e=ol,ol=null,e;return ul&1&&e.tag!==0&&Ll(),o=e.pendingLanes,o&1?e===fl?dl++:(dl=0,fl=e):dl=0,Sa(),null}function Ll(){if(ll!==null){var e=on(ul),t=Jc.transition,n=C;try{if(Jc.transition=null,C=16>e?16:e,ll===null)var r=!1;else{if(e=ll,ll=null,ul=0,G&6)throw Error(a(331));var i=G;for(G|=4,U=e.current;U!==null;){var o=U,s=o.child;if(U.flags&16){var c=o.deletions;if(c!==null){for(var l=0;l<c.length;l++){var u=c[l];for(U=u;U!==null;){var d=U;switch(d.tag){case 0:case 11:case 15:Tc(8,d,o)}var f=d.child;if(f!==null)f.return=d,U=f;else for(;U!==null;){d=U;var p=d.sibling,m=d.return;if(Oc(d),d===u){U=null;break}if(p!==null){p.return=m,U=p;break}U=m}}}var h=o.alternate;if(h!==null){var g=h.child;if(g!==null){h.child=null;do{var _=g.sibling;g.sibling=null,g=_}while(g!==null)}}U=o}}if(o.subtreeFlags&2064&&s!==null)s.return=o,U=s;else b:for(;U!==null;){if(o=U,o.flags&2048)switch(o.tag){case 0:case 11:case 15:Tc(9,o,o.return)}var v=o.sibling;if(v!==null){v.return=o.return,U=v;break b}U=o.return}}var y=e.current;for(U=y;U!==null;){s=U;var ee=s.child;if(s.subtreeFlags&2064&&ee!==null)ee.return=s,U=ee;else b:for(s=y;U!==null;){if(c=U,c.flags&2048)try{switch(c.tag){case 0:case 11:case 15:Ec(9,c)}}catch(e){$(c,c.return,e)}if(c===s){U=null;break b}var te=c.sibling;if(te!==null){te.return=c.return,U=te;break b}U=c.return}}if(G=i,Sa(),Vt&&typeof Vt.onPostCommitFiberRoot==`function`)try{Vt.onPostCommitFiberRoot(Bt,e)}catch{}r=!0}return r}finally{C=n,Jc.transition=t}}return!1}function Rl(e,t,n){t=Fs(n,t),t=zs(e,t,1),e=_o(e,t,1),t=Z(),e!==null&&(nn(e,1,t),Q(e,t))}function $(e,t,n){if(e.tag===3)Rl(e,e,n);else for(;t!==null;){if(t.tag===3){Rl(t,e,n);break}if(t.tag===1){var r=t.stateNode;if(typeof t.type.getDerivedStateFromError==`function`||typeof r.componentDidCatch==`function`&&(sl===null||!sl.has(r))){e=Fs(n,e),e=Bs(t,e,1),t=_o(t,e,1),e=Z(),t!==null&&(nn(t,1,e),Q(t,e));break}}t=t.return}}function zl(e,t,n){var r=e.pingCache;r!==null&&r.delete(t),t=Z(),e.pingedLanes|=e.suspendedLanes&n,K===e&&(J&n)===n&&(Y===4||Y===3&&(J&130023424)===J&&500>S()-nl?El(e,0):el|=n),Q(e,t)}function Bl(e,t){t===0&&(e.mode&1?(t=Jt,Jt<<=1,!(Jt&130023424)&&(Jt=4194304)):t=1);var n=Z();e=fo(e,t),e!==null&&(nn(e,t,n),Q(e,n))}function Vl(e){var t=e.memoizedState,n=0;t!==null&&(n=t.retryLane),Bl(e,n)}function Hl(e,t){var n=0;switch(e.tag){case 13:var r=e.stateNode,i=e.memoizedState;i!==null&&(n=i.retryLane);break;case 19:r=e.stateNode;break;default:throw Error(a(314))}r!==null&&r.delete(t),Bl(e,n)}var Ul=function(e,t,n){if(e!==null){if(e.memoizedProps!==t.pendingProps||k.current)z=!0;else{if((e.lanes&n)===0&&!(t.flags&128))return z=!1,fc(e,t,n);z=!!(e.flags&131072)}}else z=!1,N&&t.flags&1048576&&Na(t,Ea,t.index);switch(t.lanes=0,t.tag){case 2:var r=t.type;uc(e,t),e=t.pendingProps;var i=da(t,O.current);oo(t,n),i=Ho(null,t,r,e,i,n);var o=Uo();return t.flags|=1,typeof i==`object`&&i&&typeof i.render==`function`&&i.$$typeof===void 0?(t.tag=1,t.memoizedState=null,t.updateQueue=null,A(r)?(o=!0,ha(t)):o=!1,t.memoizedState=i.state!==null&&i.state!==void 0?i.state:null,mo(t),i.updater=As,t.stateNode=i,i._reactInternals=t,Ps(t,r,e,n),t=Qs(null,t,r,!0,o,n)):(t.tag=0,N&&o&&Pa(t),B(null,t,i,n),t=t.child),t;case 16:r=t.elementType;a:{switch(uc(e,t),e=t.pendingProps,i=r._init,r=i(r._payload),t.type=r,i=t.tag=Jl(r),e=Os(r,e),i){case 0:t=Xs(null,t,r,e,n);break a;case 1:t=Zs(null,t,r,e,n);break a;case 11:t=Gs(null,t,r,e,n);break a;case 14:t=Ks(null,t,r,Os(r.type,e),n);break a}throw Error(a(306,r,``))}return t;case 0:return r=t.type,i=t.pendingProps,i=t.elementType===r?i:Os(r,i),Xs(e,t,r,i,n);case 1:return r=t.type,i=t.pendingProps,i=t.elementType===r?i:Os(r,i),Zs(e,t,r,i,n);case 3:a:{if($s(t),e===null)throw Error(a(387));r=t.pendingProps,o=t.memoizedState,i=o.element,ho(e,t),bo(t,r,null,n);var s=t.memoizedState;if(r=s.element,o.isDehydrated){if(o={element:r,isDehydrated:!1,cache:s.cache,pendingSuspenseBoundaries:s.pendingSuspenseBoundaries,transitions:s.transitions},t.updateQueue.baseState=o,t.memoizedState=o,t.flags&256){i=Fs(Error(a(423)),t),t=ec(e,t,r,n,i);break a}if(r!==i){i=Fs(Error(a(424)),t),t=ec(e,t,r,n,i);break a}for(M=qi(t.stateNode.containerInfo.firstChild),j=t,N=!0,Ia=null,n=Qa(t,null,r,n),t.child=n;n;)n.flags=n.flags&-3|4096,n=n.sibling}else{if(Wa(),r===i){t=dc(e,t,n);break a}B(e,t,r,n)}t=t.child}return t;case 5:return ko(t),e===null&&Ba(t),r=t.type,i=t.pendingProps,o=e===null?null:e.memoizedProps,s=i.children,Bi(r,i)?s=null:o!==null&&Bi(r,o)&&(t.flags|=32),Ys(e,t),B(e,t,s,n),t.child;case 6:return e===null&&Ba(t),null;case 13:return rc(e,t,n);case 4:return Do(t,t.stateNode.containerInfo),r=t.pendingProps,e===null?t.child=Za(t,null,r,n):B(e,t,r,n),t.child;case 11:return r=t.type,i=t.pendingProps,i=t.elementType===r?i:Os(r,i),Gs(e,t,r,i,n);case 7:return B(e,t,t.pendingProps,n),t.child;case 8:return B(e,t,t.pendingProps.children,n),t.child;case 12:return B(e,t,t.pendingProps.children,n),t.child;case 10:a:{if(r=t.type._context,i=t.pendingProps,o=t.memoizedProps,s=i.value,D($a,r._currentValue),r._currentValue=s,o!==null){if(Kr(o.value,s)){if(o.children===i.children&&!k.current){t=dc(e,t,n);break a}}else for(o=t.child,o!==null&&(o.return=t);o!==null;){var c=o.dependencies;if(c!==null){s=o.child;for(var l=c.firstContext;l!==null;){if(l.context===r){if(o.tag===1){l=go(-1,n&-n),l.tag=2;var u=o.updateQueue;if(u!==null){u=u.shared;var d=u.pending;d===null?l.next=l:(l.next=d.next,d.next=l),u.pending=l}}o.lanes|=n,l=o.alternate,l!==null&&(l.lanes|=n),ao(o.return,n,t),c.lanes|=n;break}l=l.next}}else if(o.tag===10)s=o.type===t.type?null:o.child;else if(o.tag===18){if(s=o.return,s===null)throw Error(a(341));s.lanes|=n,c=s.alternate,c!==null&&(c.lanes|=n),ao(s,n,t),s=o.sibling}else s=o.child;if(s!==null)s.return=o;else for(s=o;s!==null;){if(s===t){s=null;break}if(o=s.sibling,o!==null){o.return=s.return,s=o;break}s=s.return}o=s}}B(e,t,i.children,n),t=t.child}return t;case 9:return i=t.type,r=t.pendingProps.children,oo(t,n),i=so(i),r=r(i),t.flags|=1,B(e,t,r,n),t.child;case 14:return r=t.type,i=Os(r,t.pendingProps),i=Os(r.type,i),Ks(e,t,r,i,n);case 15:return qs(e,t,t.type,t.pendingProps,n);case 17:return r=t.type,i=t.pendingProps,i=t.elementType===r?i:Os(r,i),uc(e,t),t.tag=1,A(r)?(e=!0,ha(t)):e=!1,oo(t,n),Ms(t,r,i),Ps(t,r,i,n),Qs(null,t,r,!0,e,n);case 19:return lc(e,t,n);case 22:return Js(e,t,n)}throw Error(a(156,t.tag))};function Wl(e,t){return At(e,t)}function Gl(e,t,n,r){this.tag=e,this.key=n,this.sibling=this.child=this.return=this.stateNode=this.type=this.elementType=null,this.index=0,this.ref=null,this.pendingProps=t,this.dependencies=this.memoizedState=this.updateQueue=this.memoizedProps=null,this.mode=r,this.subtreeFlags=this.flags=0,this.deletions=null,this.childLanes=this.lanes=0,this.alternate=null}function Kl(e,t,n,r){return new Gl(e,t,n,r)}function ql(e){return e=e.prototype,!(!e||!e.isReactComponent)}function Jl(e){if(typeof e==`function`)return+!!ql(e);if(e!=null){if(e=e.$$typeof,e===ue)return 11;if(e===pe)return 14}return 2}function Yl(e,t){var n=e.alternate;return n===null?(n=Kl(e.tag,t,e.key,e.mode),n.elementType=e.elementType,n.type=e.type,n.stateNode=e.stateNode,n.alternate=e,e.alternate=n):(n.pendingProps=t,n.type=e.type,n.flags=0,n.subtreeFlags=0,n.deletions=null),n.flags=e.flags&14680064,n.childLanes=e.childLanes,n.lanes=e.lanes,n.child=e.child,n.memoizedProps=e.memoizedProps,n.memoizedState=e.memoizedState,n.updateQueue=e.updateQueue,t=e.dependencies,n.dependencies=t===null?null:{lanes:t.lanes,firstContext:t.firstContext},n.sibling=e.sibling,n.index=e.index,n.ref=e.ref,n}function Xl(e,t,n,r,i,o){var s=2;if(r=e,typeof e==`function`)ql(e)&&(s=1);else if(typeof e==`string`)s=5;else a:switch(e){case ae:return Zl(n.children,i,o,t);case oe:s=8,i|=8;break;case se:return e=Kl(12,n,t,i|2),e.elementType=se,e.lanes=o,e;case de:return e=Kl(13,n,t,i),e.elementType=de,e.lanes=o,e;case fe:return e=Kl(19,n,t,i),e.elementType=fe,e.lanes=o,e;case he:return Ql(n,i,o,t);default:if(typeof e==`object`&&e)switch(e.$$typeof){case ce:s=10;break a;case le:s=9;break a;case ue:s=11;break a;case pe:s=14;break a;case me:s=16,r=null;break a}throw Error(a(130,e==null?e:typeof e,``))}return t=Kl(s,n,t,i),t.elementType=e,t.type=r,t.lanes=o,t}function Zl(e,t,n,r){return e=Kl(7,e,r,t),e.lanes=n,e}function Ql(e,t,n,r){return e=Kl(22,e,r,t),e.elementType=he,e.lanes=n,e.stateNode={isHidden:!1},e}function $l(e,t,n){return e=Kl(6,e,null,t),e.lanes=n,e}function eu(e,t,n){return t=Kl(4,e.children===null?[]:e.children,e.key,t),t.lanes=n,t.stateNode={containerInfo:e.containerInfo,pendingChildren:null,implementation:e.implementation},t}function tu(e,t,n,r,i){this.tag=t,this.containerInfo=e,this.finishedWork=this.pingCache=this.current=this.pendingChildren=null,this.timeoutHandle=-1,this.callbackNode=this.pendingContext=this.context=null,this.callbackPriority=0,this.eventTimes=tn(0),this.expirationTimes=tn(-1),this.entangledLanes=this.finishedLanes=this.mutableReadLanes=this.expiredLanes=this.pingedLanes=this.suspendedLanes=this.pendingLanes=0,this.entanglements=tn(0),this.identifierPrefix=r,this.onRecoverableError=i,this.mutableSourceEagerHydrationData=null}function nu(e,t,n,r,i,a,o,s,c){return e=new tu(e,t,n,s,c),t===1?(t=1,!0===a&&(t|=8)):t=0,a=Kl(3,null,null,t),e.current=a,a.stateNode=e,a.memoizedState={element:r,isDehydrated:n,cache:null,transitions:null,pendingSuspenseBoundaries:null},mo(a),e}function ru(e,t,n){var r=3<arguments.length&&arguments[3]!==void 0?arguments[3]:null;return{$$typeof:ie,key:r==null?null:``+r,children:e,containerInfo:t,implementation:n}}function iu(e){if(!e)return la;e=e._reactInternals;a:{if(wt(e)!==e||e.tag!==1)throw Error(a(170));var t=e;do{switch(t.tag){case 3:t=t.stateNode.context;break a;case 1:if(A(t.type)){t=t.stateNode.__reactInternalMemoizedMergedChildContext;break a}}t=t.return}while(t!==null);throw Error(a(171))}if(e.tag===1){var n=e.type;if(A(n))return ma(e,n,t)}return t}function au(e,t,n,r,i,a,o,s,c){return e=nu(n,r,!0,e,i,a,o,s,c),e.context=iu(null),n=e.current,r=Z(),i=hl(n),a=go(r,i),a.callback=t??null,_o(n,a,i),e.current.lanes=i,nn(e,i,r),Q(e,r),e}function ou(e,t,n,r){var i=t.current,a=Z(),o=hl(i);return n=iu(n),t.context===null?t.context=n:t.pendingContext=n,t=go(a,o),t.payload={element:e},r=r===void 0?null:r,r!==null&&(t.callback=r),e=_o(i,t,o),e!==null&&(gl(e,i,o,a),vo(e,i,o)),o}function su(e){if(e=e.current,!e.child)return null;switch(e.child.tag){case 5:return e.child.stateNode;default:return e.child.stateNode}}function cu(e,t){if(e=e.memoizedState,e!==null&&e.dehydrated!==null){var n=e.retryLane;e.retryLane=n!==0&&n<t?n:t}}function lu(e,t){cu(e,t),(e=e.alternate)&&cu(e,t)}function uu(){return null}var du=typeof reportError==`function`?reportError:function(e){console.error(e)};function fu(e){this._internalRoot=e}pu.prototype.render=fu.prototype.render=function(e){var t=this._internalRoot;if(t===null)throw Error(a(409));ou(e,t,null,null)},pu.prototype.unmount=fu.prototype.unmount=function(){var e=this._internalRoot;if(e!==null){this._internalRoot=null;var t=e.containerInfo;wl(function(){ou(null,e,null,null)}),t[Qi]=null}};function pu(e){this._internalRoot=e}pu.prototype.unstable_scheduleHydration=function(e){if(e){var t=un();e={blockedOn:null,target:e,priority:t};for(var n=0;n<yn.length&&t!==0&&t<yn[n].priority;n++);yn.splice(n,0,e),n===0&&wn(e)}};function mu(e){return!(!e||e.nodeType!==1&&e.nodeType!==9&&e.nodeType!==11)}function hu(e){return!(!e||e.nodeType!==1&&e.nodeType!==9&&e.nodeType!==11&&(e.nodeType!==8||e.nodeValue!==` react-mount-point-unstable `))}function gu(){}function _u(e,t,n,r,i){if(i){if(typeof r==`function`){var a=r;r=function(){var e=su(o);a.call(e)}}var o=au(t,r,e,0,null,!1,!1,``,gu);return e._reactRootContainer=o,e[Qi]=o.current,Ei(e.nodeType===8?e.parentNode:e),wl(),o}for(;i=e.lastChild;)e.removeChild(i);if(typeof r==`function`){var s=r;r=function(){var e=su(c);s.call(e)}}var c=nu(e,0,!1,null,null,!1,!1,``,gu);return e._reactRootContainer=c,e[Qi]=c.current,Ei(e.nodeType===8?e.parentNode:e),wl(function(){ou(t,c,n,r)}),c}function vu(e,t,n,r,i){var a=n._reactRootContainer;if(a){var o=a;if(typeof i==`function`){var s=i;i=function(){var e=su(o);s.call(e)}}ou(t,o,e,i)}else o=_u(n,t,e,i,r);return su(o)}sn=function(e){switch(e.tag){case 3:var t=e.stateNode;if(t.current.memoizedState.isDehydrated){var n=Yt(t.pendingLanes);n!==0&&(an(t,n|1),Q(t,S()),!(G&6)&&(rl=S()+500,Sa()))}break;case 13:wl(function(){var t=fo(e,1);t!==null&&gl(t,e,1,Z())}),lu(e,1)}},cn=function(e){if(e.tag===13){var t=fo(e,134217728);t!==null&&gl(t,e,134217728,Z()),lu(e,134217728)}},ln=function(e){if(e.tag===13){var t=hl(e),n=fo(e,t);n!==null&&gl(n,e,t,Z()),lu(e,t)}},un=function(){return C},dn=function(e,t){var n=C;try{return C=e,t()}finally{C=n}},rt=function(e,t,n){switch(t){case`input`:if(Pe(e,n),t=n.name,n.type===`radio`&&t!=null){for(n=e;n.parentNode;)n=n.parentNode;for(n=n.querySelectorAll(`input[name=`+JSON.stringify(``+t)+`][type="radio"]`),t=0;t<n.length;t++){var r=n[t];if(r!==e&&r.form===e.form){var i=aa(r);if(!i)throw Error(a(90));ke(r),Pe(r,i)}}}break;case`textarea`:Ve(e,n);break;case`select`:t=n.value,t!=null&&Re(e,!!n.multiple,t,!1)}},lt=Cl,ut=wl;var yu={usingClientEntryPoint:!1,Events:[ra,ia,aa,st,ct,Cl]},bu={findFiberByHostInstance:na,bundleType:0,version:`18.3.1`,rendererPackageName:`react-dom`},xu={bundleType:bu.bundleType,version:bu.version,rendererPackageName:bu.rendererPackageName,rendererConfig:bu.rendererConfig,overrideHookState:null,overrideHookStateDeletePath:null,overrideHookStateRenamePath:null,overrideProps:null,overridePropsDeletePath:null,overridePropsRenamePath:null,setErrorHandler:null,setSuspenseHandler:null,scheduleUpdate:null,currentDispatcherRef:b.ReactCurrentDispatcher,findHostInstanceByFiber:function(e){return e=Ot(e),e===null?null:e.stateNode},findFiberByHostInstance:bu.findFiberByHostInstance||uu,findHostInstancesForRefresh:null,scheduleRefresh:null,scheduleRoot:null,setRefreshHandler:null,getCurrentFiber:null,reconcilerVersion:`18.3.1-next-f1338f8080-20240426`};if(typeof __REACT_DEVTOOLS_GLOBAL_HOOK__<`u`){var Su=__REACT_DEVTOOLS_GLOBAL_HOOK__;if(!Su.isDisabled&&Su.supportsFiber)try{Bt=Su.inject(xu),Vt=Su}catch{}}e.__SECRET_INTERNALS_DO_NOT_USE_OR_YOU_WILL_BE_FIRED=yu,e.createPortal=function(e,t){var n=2<arguments.length&&arguments[2]!==void 0?arguments[2]:null;if(!mu(t))throw Error(a(200));return ru(e,t,null,n)},e.createRoot=function(e,t){if(!mu(e))throw Error(a(299));var n=!1,r=``,i=du;return t!=null&&(!0===t.unstable_strictMode&&(n=!0),t.identifierPrefix!==void 0&&(r=t.identifierPrefix),t.onRecoverableError!==void 0&&(i=t.onRecoverableError)),t=nu(e,1,!1,null,null,n,!1,r,i),e[Qi]=t.current,Ei(e.nodeType===8?e.parentNode:e),new fu(t)},e.findDOMNode=function(e){if(e==null)return null;if(e.nodeType===1)return e;var t=e._reactInternals;if(t===void 0)throw typeof e.render==`function`?Error(a(188)):(e=Object.keys(e).join(`,`),Error(a(268,e)));return e=Ot(t),e=e===null?null:e.stateNode,e},e.flushSync=function(e){return wl(e)},e.hydrate=function(e,t,n){if(!hu(t))throw Error(a(200));return vu(null,e,t,!0,n)},e.hydrateRoot=function(e,t,n){if(!mu(e))throw Error(a(405));var r=n!=null&&n.hydratedSources||null,i=!1,o=``,s=du;if(n!=null&&(!0===n.unstable_strictMode&&(i=!0),n.identifierPrefix!==void 0&&(o=n.identifierPrefix),n.onRecoverableError!==void 0&&(s=n.onRecoverableError)),t=au(t,null,e,1,n??null,i,!1,o,s),e[Qi]=t.current,Ei(e),r)for(e=0;e<r.length;e++)n=r[e],i=n._getVersion,i=i(n._source),t.mutableSourceEagerHydrationData==null?t.mutableSourceEagerHydrationData=[n,i]:t.mutableSourceEagerHydrationData.push(n,i);return new pu(t)},e.render=function(e,t,n){if(!hu(t))throw Error(a(200));return vu(null,e,t,!1,n)},e.unmountComponentAtNode=function(e){if(!hu(e))throw Error(a(40));return e._reactRootContainer?(wl(function(){vu(null,null,e,!1,function(){e._reactRootContainer=null,e[Qi]=null})}),!0):!1},e.unstable_batchedUpdates=Cl,e.unstable_renderSubtreeIntoContainer=function(e,t,n,r){if(!hu(n))throw Error(a(200));if(e==null||e._reactInternals===void 0)throw Error(a(38));return vu(e,t,n,!1,r)},e.version=`18.3.1-next-f1338f8080-20240426`})),a=e(((e,t)=>{function n(){if(!(typeof __REACT_DEVTOOLS_GLOBAL_HOOK__>`u`||typeof __REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE!=`function`))try{__REACT_DEVTOOLS_GLOBAL_HOOK__.checkDCE(n)}catch(e){console.error(e)}}n(),t.exports=i()}));return a()})(common,()=>React);
+
 const cache={"react":React,"react-dom/client":ReactDOM,"./style.css":{}};const modules={};function require(key){if(!cache[key]){cache[key]={};modules[key](cache[key],require)}return cache[key]}
 modules["./art"]=function(exports,require){
 "use strict";
@@ -221,6 +262,7 @@ exports.GridSquare = GridSquare;
 exports.Weight = Weight;
 exports.Stack = Stack;
 exports.Art = Art;
+const workshop_1 = require("./workshop");
 const scenes_1 = require("./scenes");
 const react_1 = __importDefault(require("react"));
 function Logo() { return react_1.default.createElement("svg", { width: "51", viewBox: "0 0 56 54", "aria-hidden": "true" },
@@ -264,7 +306,7 @@ function Stack({ x, n, i, h = 23, w = 41 }) {
             react_1.default.createElement("circle", { cy: h / 2 + 1, r: h * .22, fill: edge, opacity: ".48" }))));
 }
 function Art({ id }) {
-    return react_1.default.createElement("svg", { viewBox: "0 0 340 238", "aria-hidden": "true", className: "art" }, id === 'density' ? react_1.default.createElement(scenes_1.FloatArt, null) : id === 'motion' ? react_1.default.createElement(scenes_1.RideArt, null) : id === 'gauss' ? react_1.default.createElement("g", { transform: "translate(47 55)" },
+    return react_1.default.createElement("svg", { viewBox: "0 0 340 238", "aria-hidden": "true", className: "art" }, ['dimensions', 'chance', 'loop', 'archimedes'].includes(id) ? react_1.default.createElement(workshop_1.NewArt, { id: id }) : id === 'density' ? react_1.default.createElement(scenes_1.FloatArt, null) : id === 'motion' ? react_1.default.createElement(scenes_1.RideArt, null) : id === 'gauss' ? react_1.default.createElement("g", { transform: "translate(47 55)" },
         react_1.default.createElement("ellipse", { cx: "123", cy: "156", rx: "137", ry: "9", fill: "#bed4fa", opacity: ".5" }),
         Array.from({ length: 6 }, (_, i) => react_1.default.createElement("g", { key: i, transform: 'translate(' + i * 41 + ' 0)' }, Array.from({ length: 7 }, (_, j) => {
             const top = j < 6 - i;
@@ -295,6 +337,158 @@ function Art({ id }) {
                         react_1.default.createElement(Stack, { i: i, x: 50 + i * 60, h: 25, n: n }))),
                     react_1.default.createElement("path", { d: "M19 -75H321", stroke: "#7326d2", strokeWidth: "3.5", strokeDasharray: "9 9", strokeLinecap: "round" })));
 }
+
+};
+modules["./chance"]=function(exports,require){
+"use strict";
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.chance = exports.ways = void 0;
+exports.toss = toss;
+const react_1 = __importStar(require("react"));
+const shared_1 = require("./shared");
+const workshop_1 = require("./workshop");
+const empty = () => ({ counts: Array(13).fill(0), a: 0, b: 0, history: [] });
+const faces = ['עץ', 'פלי'];
+const ways = (mode, t) => mode === 2 ? 6 - Math.abs(7 - t) : 1;
+exports.ways = ways;
+function toss(mode, k, old, rng = Math.random) {
+    let { a, b } = old;
+    const counts = [...old.counts], history = [...old.history];
+    for (let i = 0; i < k; i++) {
+        a = 1 + Math.floor(rng() * (mode ? 6 : 2));
+        b = mode === 2 ? 1 + Math.floor(rng() * 6) : 0;
+        counts[a + b]++;
+        if (i >= k - 10)
+            history.push(a + b);
+    }
+    return { a, b, counts, history: history.slice(-10) };
+}
+function Matrix({ target, on, last = [0, 0] }) {
+    return react_1.default.createElement("div", { className: "matrix13", dir: "ltr" }, (0, workshop_1.seq)(7).flatMap(i => (0, workshop_1.seq)(7).map(j => i * j === 0 ? react_1.default.createElement("b", { key: i + '-' + j, style: { color: i ? '#c7364a' : '#1a65b2' } }, i || j || '+') : react_1.default.createElement("button", { key: i + '-' + j, "aria-label": i + ' + ' + j + ' = ' + (i + j), className: (target === i + j ? 'hot ' : '') + (last[0] === i && last[1] === j ? 'last' : ''), onClick: () => on(i + j) }, i + j))));
+}
+const count = [2, 6, 36], modes = ['מטבע', 'קובייה', 'שתי קוביות'];
+function Explore() {
+    const [mode, M] = (0, react_1.useState)(2), [target, T] = (0, react_1.useState)(7), [data, set] = (0, react_1.useState)(empty), [view, V] = (0, react_1.useState)(0);
+    const { a, b, counts, history } = data, total = counts.reduce((a, b) => a + b, 0), wins = counts[target];
+    const values = mode === 0 ? [1, 2] : mode === 1 ? (0, workshop_1.seq)(6).map(i => i + 1) : (0, workshop_1.seq)(11).map(i => i + 2);
+    const val = i => mode ? i : faces[i - 1], p = i => (0, exports.ways)(mode, i) / count[mode], rate = i => total ? counts[i] / total : 0;
+    const ceiling = Math.max(...values.map(i => Math.max(rate(i), p(i)))) * 1.18;
+    const change = i => { M(i); T([1, 6, 7][i]); set(empty()); V(0); };
+    return react_1.default.createElement("div", { className: "panel split science newLab" },
+        react_1.default.createElement("div", { className: "controls" },
+            react_1.default.createElement(workshop_1.Choices, { label: "\u05E1\u05D5\u05D2 \u05E0\u05D9\u05E1\u05D5\u05D9", items: modes, value: mode, on: change }),
+            react_1.default.createElement("div", null,
+                react_1.default.createElement("h3", null, mode === 2 ? 'איזה סכום ננסה לקבל?' : 'לאיזו תוצאה נקווה?'),
+                react_1.default.createElement("div", { dir: "ltr", className: "goals13" }, values.map(i => react_1.default.createElement("button", { key: i, "aria-pressed": target === i, onClick: () => T(i) }, val(i))))),
+            react_1.default.createElement("div", { className: "dice13", key: total },
+                react_1.default.createElement("svg", { viewBox: "0 0 210 100", "aria-hidden": "true" }, mode ? react_1.default.createElement(react_1.default.Fragment, null,
+                    react_1.default.createElement(workshop_1.Die, { n: a || 5, x: mode === 2 ? 14 : 68, y: 9 }),
+                    mode === 2 && react_1.default.createElement(workshop_1.Die, { n: b || 2, x: 119, y: 9, blue: true })) : react_1.default.createElement("g", { transform: "translate(105 49)" },
+                    react_1.default.createElement("circle", { cy: "4", r: "42", stroke: "#ac6718", fill: "#e9a215", strokeWidth: "3" }),
+                    react_1.default.createElement("circle", { r: "42", stroke: "#995511", fill: "#ffda59", strokeWidth: "3" }),
+                    react_1.default.createElement("circle", { r: "34", fill: "none", stroke: "#cc8817", strokeWidth: "2", strokeDasharray: "4 3" }),
+                    react_1.default.createElement("text", { fontSize: "26", fill: "#8e4a0d" }, val(a || 1)))),
+                react_1.default.createElement("strong", { role: "status" },
+                    total ? 'בהטלה האחרונה' : 'מוכנים להטלה?',
+                    react_1.default.createElement("b", { dir: "ltr" }, total ? (b ? a + ' + ' + b + ' = ' + (a + b) : val(a)) : '?'))),
+            react_1.default.createElement("div", { className: "roll13" }, [1, 10, 100, 1000].map(k => react_1.default.createElement("button", { key: k, className: k === 1 ? 'primary' : 'soft', onClick: () => set(toss(mode, k, data)) }, k === 1 ? 'הטלה' : k.toLocaleString('en-US') + '×'))),
+            react_1.default.createElement("div", { className: "between" },
+                react_1.default.createElement("strong", null,
+                    "\u05D4\u05D8\u05DC\u05D5\u05EA \u05E2\u05D3 \u05E2\u05DB\u05E9\u05D9\u05D5 \u00B7 ",
+                    total.toLocaleString('en-US')),
+                react_1.default.createElement(shared_1.Reset, { run: () => set(empty()) })),
+            react_1.default.createElement("div", { className: "trail13", dir: "ltr" }, history.map((n, i) => react_1.default.createElement("span", { key: i, className: n === target ? 'hit' : '' }, val(n))))),
+        react_1.default.createElement("div", { className: "board" },
+            mode === 2 && react_1.default.createElement(workshop_1.Choices, { label: "\u05EA\u05E6\u05D5\u05D2\u05D4", items: ['תוצאות הניסוי', '36 הצירופים'], value: view, on: V }),
+            view ? react_1.default.createElement(Matrix, { target: target, on: T, last: [a, b] }) : react_1.default.createElement(react_1.default.Fragment, null,
+                react_1.default.createElement("div", { className: "keys13" },
+                    react_1.default.createElement("span", null, "\u05DE\u05D4 \u05D9\u05E6\u05D0 \u05D1\u05E4\u05D5\u05E2\u05DC"),
+                    react_1.default.createElement("span", null, "\u05D4\u05E1\u05D9\u05DB\u05D5\u05D9 \u05D4\u05DE\u05D7\u05D5\u05E9\u05D1")),
+                react_1.default.createElement("div", { className: "hist13", dir: "ltr" }, values.map(i => react_1.default.createElement("button", { "aria-pressed": i === target, onClick: () => T(i), key: i, "aria-label": val(i) + ' · ' + counts[i] + ' פעמים' },
+                    react_1.default.createElement("span", null,
+                        react_1.default.createElement("i", { style: { height: 100 * rate(i) / ceiling + '%' } }),
+                        react_1.default.createElement("em", { style: { bottom: 100 * p(i) / ceiling + '%' } })),
+                    react_1.default.createElement("b", null, val(i)))))),
+            react_1.default.createElement("div", { className: "meterRow" },
+                react_1.default.createElement("div", null,
+                    "\u05E1\u05D9\u05DB\u05D5\u05D9 \u05DC",
+                    mode ? '־' : '',
+                    val(target),
+                    react_1.default.createElement("b", { dir: "ltr" },
+                        (0, exports.ways)(mode, target),
+                        " / ",
+                        count[mode],
+                        " \u2248 ",
+                        (0, workshop_1.num)(100 * p(target)),
+                        "%")),
+                react_1.default.createElement("div", null,
+                    "\u05D9\u05E6\u05D0 ",
+                    wins.toLocaleString('en-US'),
+                    " \u05E4\u05E2\u05DE\u05D9\u05DD",
+                    react_1.default.createElement("b", { dir: "ltr" }, total ? (0, workshop_1.num)(100 * wins / total) + '%' : '—'))),
+            react_1.default.createElement("p", null, view ? 'הקובייה האדומה קובעת את השורה והכחולה את העמודה. לחצו על סכום וגלו כמה דרכים יש לקבל אותו.' : !total ? 'האם אחרי עשר הטלות העמודות יגיעו בדיוק לקווים הכתומים? נסו ובדקו.' : 'בחרו עמודה כדי לבדוק את התוצאה. ככל שמטילים יותר פעמים, האחוזים בדרך כלל מתקרבים לסיכוי המחושב.')));
+}
+function Explain() {
+    const [target, T] = (0, react_1.useState)(7);
+    return react_1.default.createElement(workshop_1.ExplainSteps, { steps: [
+            ['לכל צד אותו סיכוי', 'בקובייה הוגנת יש שש תוצאות אפשריות. רק פאה אחת מראה 6.', 'גם אם קיבלנו 6 שלוש פעמים ברצף, הסיכוי לקבל 6 בהטלה הבאה נשאר שישית.'],
+            ['שתי קוביות, כמה אפשרויות?', 'לכל אחת משש התוצאות של האדומה יש שש אפשרויות בכחולה. יחד יש 36 זוגות שווי סיכוי.', 'שימו לב ש־2 באדומה ו־5 בכחולה הוא זוג שונה מ־5 באדומה ו־2 בכחולה.'],
+            ['למה דווקא 7?', 'לחצו בטבלה על 12 ואז על 7. ספרו את התאים הצבועים בכל בחירה.', 'רק זוג אחד נותן 12. שישה זוגות נותנים 7, ולכן הסיכוי לקבל 7 גדול פי שישה.'],
+            ['מה יקרה ב־36 הטלות?', 'בממוצע נצפה לקבל את הסכום 7 שש פעמים, אבל בכל ניסוי התוצאה יכולה להשתנות.', 'חזרו לחוקרים. הטילו 10 פעמים ואז עוד 1,000. האם הפער באחוזים הצטמצם?']
+        ], draw: s => s === 0 ? react_1.default.createElement(react_1.default.Fragment, null,
+            react_1.default.createElement("svg", { className: "view13", viewBox: "0 0 340 220" }, (0, workshop_1.seq)(6).map(i => react_1.default.createElement(workshop_1.Die, { key: i, x: 26 + 100 * (i % 3), y: 10 + 100 * Math.floor(i / 3), n: i + 1, blue: i === 5 }))),
+            react_1.default.createElement("div", { className: "math", dir: "ltr" }, "1 / 6 \u2248 16.67%")) : react_1.default.createElement(react_1.default.Fragment, null,
+            react_1.default.createElement(Matrix, { target: target, on: T }),
+            react_1.default.createElement("div", { className: "read13" },
+                "\u05E1\u05DB\u05D5\u05DD ",
+                target,
+                react_1.default.createElement("b", null,
+                    (0, exports.ways)(2, target),
+                    " \u05DE\u05EA\u05D5\u05DA 36"))) });
+}
+exports.chance = { id: 'chance', title: 'מעבדת ההסתברות', category: 'סטטיסטיקה', hook: 'בשתי קוביות, למה קל יותר לקבל 7 מאשר 12?', intro: 'בחרו תוצאה והטילו מטבע או קוביות. האם הסיכוי שחישבנו מתאים למה שיצא?', Explore, Explain,
+    terms: [['הסתברות', 'הסיכוי שמאורע יקרה, בין 0% ל־100%.'], ['שכיחות יחסית', 'מספר הפעמים שקיבלנו תוצאה חלקי מספר הניסיונות.'], ['הטלות בלתי תלויות', 'התוצאה בהטלה אחת אינה משנה את הסיכוי בהטלה הבאה.']],
+    questions: [
+        (0, workshop_1.Q)('מטילים מטבע הוגן. מה הסיכוי לקבל עץ?', ['0%', '25%', '50%', '100%'], 2, 'יש שתי תוצאות שוות סיכוי.', 'אחת מתוך שתיים היא חצי.'),
+        (0, workshop_1.Q)('מה הסיכוי לקבל 7 בקובייה רגילה אחת?', ['0%', 'שישית', 'חצי', '100%'], 0, 'מה המספר הגדול ביותר על הקובייה?', 'על הקובייה יש רק מספרים מ־1 עד 6.'),
+        (0, workshop_1.Q)('כמה זוגות שונים נותנים 5 בשתי קוביות צבעוניות?', ['2', '4', '5', '6'], 1, 'נסו להתחיל מ־1 באדומה, ואז מ־2, וכך הלאה.', 'הזוגות הם 1 ו־4, 2 ו־3, 3 ו־2, 4 ו־1.'),
+        (0, workshop_1.Q)('מה הסיכוי לקבל 12 בשתי קוביות הוגנות?', ['1 מתוך 6', '2 מתוך 12', '6 מתוך 36', '1 מתוך 36'], 3, 'כמה זוגות נותנים 12?', 'רק 6 ו־6 מתוך 36 זוגות.'),
+        (0, workshop_1.Q)('יצא פלי ארבע פעמים ברצף. מה הסיכוי לעץ עכשיו במטבע הוגן?', ['100%', '80%', '50%', '0%'], 2, 'האם המטבע זוכר את מה שקרה קודם?', 'כל הטלה עצמאית.'),
+        (0, workshop_1.Q)('קיבלנו 7 בדיוק 15 פעמים מתוך 100. מה השכיחות היחסית בניסוי?', ['15%', '7%', '50%', '85%'], 0, 'כמה מתוך מאה הצליחו?', '15 מתוך 100 הם 15 אחוזים.')
+    ] };
 
 };
 modules["./density"]=function(exports,require){
@@ -510,6 +704,156 @@ exports.density = {
         { title: 'כתר וגוש זהב בעלי אותה מסה טבולים לגמרי. הכתר דחק יותר מים. מה אפשר להסיק?', options: ['הכתר צפוף יותר', 'לשניהם אותה צפיפות', 'הכתר צפוף פחות', 'הכתר קל יותר'], correct: 2, hint: 'מי תופס יותר מקום באותה מסה?', why: 'לכתר נפח גדול יותר. אותה מסה חלקי נפח גדול יותר נותנת צפיפות נמוכה יותר.' }
     ]
 };
+
+};
+modules["./dimensions"]=function(exports,require){
+"use strict";
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.dimensions = void 0;
+exports.measure = measure;
+const react_1 = __importStar(require("react"));
+const shared_1 = require("./shared");
+const workshop_1 = require("./workshop");
+const names = ['נקודה', 'קטע', 'ריבוע', 'קובייה', 'קובייה ארבע־ממדית'];
+const round = ['נקודה', 'קוטר', 'עיגול', 'כדור', 'כדור ארבע־ממדי'];
+const units = ['', 'ס״מ', 'סמ״ר', 'סמ״ק', 'ס״מ בחזקת 4'];
+const measures = ['מיקום', 'אורך', 'שטח', 'נפח', 'נפח ארבע־ממדי'];
+function measure(d, n, b) {
+    return b ? [0, 2 * n, Math.PI * n * n, 4 * Math.PI * n ** 3 / 3, Math.PI ** 2 * n ** 4 / 2][d] : n ** d;
+}
+function Hyper({ angle }) {
+    const t = angle * Math.PI / 180;
+    const points = (0, workshop_1.seq)(16).map(i => {
+        const [x, y, z, w] = (0, workshop_1.seq)(4).map(j => (i >> j & 1) * 2 - 1);
+        const X = x * Math.cos(t) - w * Math.sin(t), W = w * Math.cos(t) + x * Math.sin(t);
+        const scale = 184 / (3.6 - W);
+        return [260 + scale * (X + .49 * z), 150 + scale * (y - .27 * z + .1 * X)];
+    });
+    return react_1.default.createElement("g", null,
+        points.map(([x, y], i) => (0, workshop_1.seq)(4).map(j => {
+            const k = i ^ (1 << j);
+            return k < i ? null : react_1.default.createElement("line", { key: j, x1: x, y1: y, x2: points[k][0], y2: points[k][1], stroke: j === 3 ? '#ef9950' : i < 8 ? '#117f82' : '#643cc9', strokeWidth: j === 3 ? 2.7 : 3.3, strokeDasharray: j === 3 ? '7 4' : undefined });
+        })),
+        points.map(([x, y], i) => react_1.default.createElement("circle", { key: i, cx: x, cy: y, r: "5.5", fill: "#282966", stroke: "white", strokeWidth: "1.5" })));
+}
+function Shape({ d, n, b = false, a = 0, depth = n, uid = 'dim' }) {
+    const size = n * 29;
+    const r = n * 18 * (d === 4 ? Math.sqrt(Math.max(0, 1 - (a / 100) ** 2)) : 1);
+    return react_1.default.createElement("svg", { viewBox: "0 0 520 305", className: "view13", "aria-label": (b ? round : names)[d], role: "img" },
+        react_1.default.createElement("defs", null,
+            react_1.default.createElement("radialGradient", { id: uid, cx: ".3", cy: ".24", r: ".78" },
+                react_1.default.createElement("stop", { stopColor: "#cafff6" }),
+                react_1.default.createElement("stop", { offset: ".5", stopColor: "#41cbca" }),
+                react_1.default.createElement("stop", { offset: "1", stopColor: "#1363a8" }))),
+        d <= 1 ? react_1.default.createElement("g", null,
+            react_1.default.createElement("path", { d: "M40 160H480", stroke: "#b2b6d5", strokeWidth: "3" }),
+            (0, workshop_1.seq)(13).map(i => react_1.default.createElement("g", { key: i, transform: 'translate(' + (50 + 35 * i) + ' 160)' },
+                react_1.default.createElement("path", { d: "M0 -9V10", stroke: "#7380a2", strokeWidth: "2" }),
+                react_1.default.createElement("text", { y: "32", fill: "#4a5376", fontSize: "17" }, b ? i - 6 : i))),
+            d === 1 && react_1.default.createElement("path", { d: 'M' + (b ? 260 - 35 * n : 50) + ' 160H' + (b ? 260 + 35 * n : 50 + 35 * n), stroke: "#7643dc", strokeWidth: "9", strokeLinecap: "round" }),
+            d === 1 && react_1.default.createElement("circle", { cx: b ? 260 - n * 35 : 50, cy: "160", r: "9", fill: "#ef725a" }),
+            react_1.default.createElement("circle", { cx: (b ? 260 : 50) + n * 35, cy: "160", r: "10", fill: "#f25c55", stroke: "#ac2a41", strokeWidth: "2" }),
+            react_1.default.createElement("text", { x: d === 0 ? (b ? 260 : 50) + n * 35 : b ? 260 : 50 + 17.5 * n, y: "112", fontSize: "26", fill: "#49299d" }, d === 0 ? 'x = ' + n : (b ? 2 * n : n) + ' cm'))
+            : b ? react_1.default.createElement("g", { transform: "translate(260 150)" },
+                d === 4 && react_1.default.createElement("circle", { r: n * 18, fill: "none", stroke: "#537d95", strokeDasharray: "6 5", strokeWidth: "2" }),
+                react_1.default.createElement("circle", { r: Math.max(r, 4), fill: d === 2 ? '#96e8d9' : 'url(#' + uid + ')', stroke: "#155692", strokeWidth: "2.7" }),
+                d > 2 && react_1.default.createElement("ellipse", { rx: r, ry: r * .29, fill: "none", stroke: "#135e87", strokeDasharray: "6 5", strokeWidth: "2" }),
+                d < 4 && react_1.default.createElement(react_1.default.Fragment, null,
+                    react_1.default.createElement("path", { d: 'M0 0H' + r, stroke: "#20357c", strokeWidth: "3" }),
+                    react_1.default.createElement("circle", { r: "4", fill: "#20357c" }),
+                    react_1.default.createElement("text", { x: r / 2, y: "-20", fontSize: "20", fill: "#192d65" },
+                        "r = ",
+                        n)))
+                : d === 4 ? react_1.default.createElement(Hyper, { angle: a }) : react_1.default.createElement("g", { transform: 'translate(' + (260 - size * (d === 2 ? .5 : .5 + .28 * depth / n)) + ' ' + (155 + size * (d === 2 ? .5 : .5 + .16 * depth / n)) + ')' },
+                    d === 2 ? (0, workshop_1.seq)(n * n).map(i => react_1.default.createElement("rect", { key: i, width: "29", height: "29", x: (i % n) * 29, y: -29 * (1 + Math.floor(i / n)), fill: i < n ? '#a5efdb' : '#a5d8ff', stroke: "#2765ad", strokeWidth: "1.7" })) : react_1.default.createElement(workshop_1.Cube, { n: n, size: size, depth: depth }),
+                    react_1.default.createElement("text", { x: size / 2, y: "19", fontSize: "19", fill: "#175da5" },
+                        n,
+                        " cm"),
+                    react_1.default.createElement("text", { y: -size / 2, x: "-34", fontSize: "19", fill: "#175da5" },
+                        n,
+                        " cm")));
+}
+function Explore() {
+    const [layers, cut] = (0, react_1.useState)(6);
+    const [d, D] = (0, react_1.useState)(0), [n, N] = (0, react_1.useState)(3), [type, T] = (0, react_1.useState)(0), [a, A] = (0, react_1.useState)(0);
+    const b = !!type, choose = i => { D(i); A(0); cut(6); };
+    const isCube = d === 3 && !b, depth = Math.min(n, layers), sliced = isCube && depth < n;
+    const formula = b ? ['', '2 × ' + n, 'π × ' + n + '²', '4/3 × π × ' + n + '³', 'π² × ' + n + '⁴ / 2'][d] : Array(d).fill(n).join(' × ');
+    const comments = ['לנקודה אין גודל. המספר מסמן איפה היא נמצאת על הסרגל.', b ? 'הקטע עובר דרך המרכז. אורכו שווה לשני רדיוסים.' : 'אם נזיז את הקטע בכיוון חדש, נוכל לצייר ריבוע.', b ? 'כל הנקודות שמרחקן מהמרכז קטן מהרדיוס או שווה לו ממלאות את העיגול.' : 'ספרו כמה משבצות יש בשורה אחת, ואז כמה שורות.', b ? 'דמיינו שחותכים תפוז לפרוסות דקות. במרכז מתקבל העיגול הכי גדול.' : 'בכל שכבה יש ' + n * n + ' קוביות קטנות. כמה יש ב־' + n + ' שכבות?', b ? 'אנחנו רואים חתך תלת־ממדי. הזיזו את החתך מהמרכז לקצה. הנפח הארבע־ממדי של הגוף כולו נשאר קבוע.' : 'זהו היטל של טסרקט. הקווים הכתומים מחברים שתי קוביות בכיוון רביעי. סובבו אותו וחפשו את כל 16 הקודקודים.'];
+    return react_1.default.createElement("div", { className: "panel newLab" },
+        react_1.default.createElement("div", { className: "dimSteps" },
+            react_1.default.createElement(workshop_1.Choices, { label: "\u05DE\u05DE\u05D3", items: ['0 · נקודה', '1 · אורך', '2 · שטח', '3 · נפח', '4 · בונוס'], value: d, on: choose })),
+        react_1.default.createElement("div", { className: "split science" },
+            react_1.default.createElement("div", { className: "controls" },
+                react_1.default.createElement(workshop_1.Choices, { label: "\u05DE\u05E9\u05E4\u05D7\u05EA \u05E6\u05D5\u05E8\u05D5\u05EA", items: ['מריבוע לקובייה', 'מעיגול לכדור'], value: type, on: v => { T(v); A(0); cut(6); } }),
+                react_1.default.createElement(shared_1.Slider, { name: !d ? 'מיקום הנקודה' : b ? 'רדיוס' : isCube ? 'צלע הבסיס' : d === 1 ? 'אורך הקטע' : 'אורך הצלע', v: n, set: x => { N(x); cut(6); }, max: 6, unit: "\u05E1\u05F4\u05DE" }),
+                isCube && n > 1 && react_1.default.createElement(shared_1.Slider, { name: "\u05DE\u05E1\u05E4\u05E8 \u05E9\u05DB\u05D1\u05D5\u05EA", min: 1, max: n, v: depth, set: cut, color: "coral" }),
+                d === 4 && react_1.default.createElement(shared_1.Slider, { name: b ? 'מיקום החתך' : 'סיבוב בהיטל', min: b ? -100 : 0, max: b ? 100 : 180, v: a, unit: b ? '%' : '°', set: A, color: "coral" }),
+                react_1.default.createElement("p", null, isCube && n > 1 ? 'בכל שכבה יש ' + n * n + ' קוביות קטנות. הורידו שכבות והחזירו אותן. איך הנפח משתנה?' : comments[d]),
+                react_1.default.createElement("div", { className: "gActions" },
+                    react_1.default.createElement(shared_1.Reset, { run: () => { T(0); N(3); choose(0); } }),
+                    react_1.default.createElement("button", { className: "primary", onClick: () => choose((d + 1) % 5) }, d === 4 ? 'חזרה לנקודה' : 'לממד הבא'))),
+            react_1.default.createElement("div", { className: "board" },
+                react_1.default.createElement("h2", null, sliced ? 'תיבה' : (b ? round : names)[d]),
+                react_1.default.createElement(Shape, { d: d, n: n, b: b, a: a, depth: depth }),
+                react_1.default.createElement("div", { className: "read13" },
+                    react_1.default.createElement("span", null, measures[d]),
+                    react_1.default.createElement("b", { dir: "ltr" }, sliced ? [n, n, depth].join(' × ') + ' = ' + (n * n * depth) : d ? formula + (b && d > 1 ? ' ≈ ' : ' = ') + (0, workshop_1.num)(measure(d, n, b)) : 'x = ' + n),
+                    react_1.default.createElement("span", null, d ? units[d] : 'ס״מ מימין לאפס')))));
+}
+function Explain() {
+    return react_1.default.createElement(workshop_1.ExplainSteps, { steps: [
+            ['כמה כיוונים יש?', 'נקודה מסמנת מקום. גם אם מציירים אותה גדולה כדי לראות אותה, אין לה אורך. אם גוררים אותה בקו ישר היא משאירה קטע.', 'הקטע כאן באורך 3 ס״מ. אפשר לנוע עליו רק לאורך כיוון אחד, קדימה או אחורה.'],
+            ['מה נוסף לריבוע?', 'מזיזים את הקטע 3 ס״מ בכיוון ניצב לו. עכשיו אפשר לנוע גם למעלה ולמטה.', 'בכל שורה 3 משבצות ובסך הכול 3 שורות. השטח הוא 9 סמ״ר.'],
+            ['מוסיפים עומק', 'נסדר שלוש שכבות זו מאחורי זו. חלק מהקוביות מסתתרות, אבל הן עדיין תופסות מקום.', '3 שכבות של 9 קוביות נותנות נפח של 27 סמ״ק.'],
+            ['איך נראית קובייה בממד הרביעי?', 'משכפלים קובייה ומחברים קודקודים מתאימים בכיוון חדש. קשה לדמיין את הכיוון הזה, אז מציירים היטל, כמו צל של גוף על דף.', 'כאן מדובר בכיוון מרחבי נוסף. לטסרקט עם צלע 3 יש נפח ארבע־ממדי של 81 יחידות בחזקת 4.']
+        ], draw: s => react_1.default.createElement(react_1.default.Fragment, null,
+            react_1.default.createElement(Shape, { d: s + 1, n: 3, uid: "dexp" }),
+            react_1.default.createElement("div", { className: "math", dir: "ltr" }, ['3', '3 × 3 = 9', '3 × 3 × 3 = 27', '3 × 3 × 3 × 3 = 81'][s])) });
+}
+exports.dimensions = { id: 'dimensions', title: 'מסע בין ממדים', category: 'מתמטיקה', hook: 'איך מנקודה אחת מגיעים לקובייה, ומה יש מעבר לה?', intro: 'בחרו צורה, שנו את הגודל וגלו מה אפשר למדוד כשמוסיפים עוד כיוון.', Explore, Explain,
+    terms: [['ממד', 'כיוון עצמאי שבו אפשר לנוע בתוך צורה.'], ['שטח', 'כמה ריבועי יחידה מכסים משטח.'], ['נפח', 'כמה מקום תופס גוף במרחב.'], ['רדיוס', 'המרחק ממרכז העיגול או הכדור לשפה שלו.'], ['π (פאי)', 'היחס בין היקף המעגל לקוטר שלו, בערך 3.14.'], ['היטל', 'תמונה של גוף במרחב עם פחות ממדים.'], ['חתך', 'הצורה שמתקבלת כשפורסים גוף במקום מסוים.']],
+    questions: [
+        (0, workshop_1.Q)('נקודה עברה מסימון 2 לסימון 5. מה השתנה?', ['השטח שלה', 'המיקום שלה', 'הנפח שלה', 'האורך שלה'], 1, 'אילו מידות יש לנקודה עצמה?', 'נקודה מציינת מקום, ואין לה גודל.'),
+        (0, workshop_1.Q)('מה אורך הקטע בין 2 ל־7 על סרגל בס״מ?', ['2 ס״מ', '7 ס״מ', '9 ס״מ', '5 ס״מ'], 3, 'ספרו את הרווחים בין הסימונים.', 'מחסרים 2 מ־7 ומקבלים 5.'),
+        (0, workshop_1.Q)('כמה משבצות יחידה יש בריבוע שצלעו 4 יחידות?', ['16', '8', '12', '4'], 0, 'בכל שורה 4 משבצות. כמה שורות יש?', 'ארבע שורות של ארבע משבצות הן 16 משבצות.'),
+        (0, workshop_1.Q)('לקובייה צלע באורך 3 ס״מ. מה נפחה?', ['9 סמ״ק', '18 סמ״ק', '27 סמ״ק', '12 סמ״ק'], 2, 'בכל שכבה 9 קוביות.', 'יש 3 שכבות, ולכן הנפח 27 סמ״ק.'),
+        (0, workshop_1.Q)('מה הקוטר של עיגול שהרדיוס שלו 5 ס״מ?', ['5 ס״מ', '10 ס״מ', '15 ס״מ', '25 ס״מ'], 1, 'עברו מהשפה למרכז ומשם לצד השני.', 'הקוטר מורכב משני רדיוסים.'),
+        (0, workshop_1.Q)('מכפילים את אורך הצלע של קובייה. פי כמה גדל הנפח?', ['פי 2', 'פי 4', 'פי 6', 'פי 8'], 3, 'כל אחד משלושת הממדים מוכפל.', 'מכפילים 2 בשלושה כיוונים ומקבלים 8.')
+    ] };
 
 };
 modules["./gauss"]=function(exports,require){
@@ -841,6 +1185,199 @@ exports.lever = { id: 'lever', title: 'חוק המנוף', category: 'פיזיק
     ] };
 
 };
+modules["./loop"]=function(exports,require){
+"use strict";
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.loop = void 0;
+exports.ride = ride;
+const react_1 = __importStar(require("react"));
+const shared_1 = require("./shared");
+const workshop_1 = require("./workshop");
+const g = 9.81;
+// Height is measured from the bottom. The normal force per kg on the inside
+// of the loop is v²/R + g cos(theta). End the simulation at first loss of contact.
+function ride(h, r) {
+    const ok = h >= 2.5 * r, stall = h <= r;
+    const end = ok ? 2 * Math.PI : Math.acos(stall ? 1 - h / r : (2 - 2 * h / r) / 3);
+    const loop = (t) => ({ x: 24 + r * Math.sin(t), y: r * (1 - Math.cos(t)) });
+    const points = [];
+    function append({ x, y }, angle, normal = -1) {
+        const v = Math.sqrt(Math.max(0, 2 * g * (h - y))), last = points.at(-1);
+        const t = last ? last.t + 2 * Math.hypot(x - last.x, y - last.y) / (v + last.v) : 0;
+        points.push({ x, y, v, t, angle, normal });
+    }
+    // A horizontal tangent at rest would take infinite time. Use a sloping
+    // launch ramp with horizontal tangent at its foot.
+    const ramp = (u) => ({ x: 3 + 21 * u, y: h * (1 - u) ** 2 });
+    for (let i = 0; i <= 160; i++) {
+        const u = i / 160;
+        append(ramp(u), Math.atan(2 * h * (1 - u) / 21));
+    }
+    for (let i = 1; i <= 360; i++) {
+        const theta = end * i / 360, p = loop(theta);
+        append(p, -theta, Math.max(0, 2 * (h - p.y) / r + Math.cos(theta)));
+    }
+    if (ok)
+        for (let i = 1; i <= 70; i++)
+            append({ x: 24 + 12 * i / 70, y: 0 }, 0);
+    return { points, ok, stall, duration: points.at(-1).t, ramp, loop };
+}
+function Track({ h, r, p, tag = true }) {
+    const scale = 14.4, X = x => 22 + x * scale, Y = y => 294 - y * scale, L = 24, R = r * scale;
+    const path = 'M' + X(3) + ' ' + Y(h) + ' Q' + X(13.5) + ' 294 ' + X(L) + ' 294 H' + X(37);
+    return react_1.default.createElement("svg", { viewBox: "0 0 592 342", className: "view13", role: "img", "aria-label": "\u05DE\u05E1\u05DC\u05D5\u05DC \u05D1\u05D9\u05E8\u05D9\u05D3\u05D4, \u05DC\u05D5\u05DC\u05D0\u05D4 \u05D5\u05DE\u05E1\u05DC\u05D5\u05DC \u05D9\u05E6\u05D9\u05D0\u05D4" },
+        react_1.default.createElement("rect", { width: "592", height: "342", rx: "22", fill: "#def3ff" }),
+        react_1.default.createElement("g", { fill: "white" },
+            react_1.default.createElement("path", { d: "M213 54a19 19 0 0 1 35 -10a25 25 0 0 1 47 10Z" }),
+            react_1.default.createElement("path", { d: "M465 100a19 19 0 0 1 37 -6a16 16 0 0 1 29 6Z" })),
+        react_1.default.createElement("circle", { cx: "527", cy: "48", r: "25", fill: "#ffce44" }),
+        react_1.default.createElement("path", { d: "M0 245Q96 146 220 251T440 243Q520 168 592 213V324H0", fill: "#b0e6cd" }),
+        react_1.default.createElement("path", { d: "M0 259Q155 213 303 277T592 234V317H0", fill: "#76c9ae" }),
+        react_1.default.createElement("path", { d: "M0 310H592V320Q592 342 570 342H22Q0 342 0 320Z", fill: "#529e87" }),
+        react_1.default.createElement("g", { stroke: "#70839e", strokeWidth: "5" },
+            (0, workshop_1.seq)(7).map(i => react_1.default.createElement("path", { key: i, d: 'M' + X(3 + i * 2.6) + ' 310V' + Y(h * (1 - i * 2.6 / 21) ** 2) })),
+            react_1.default.createElement("path", { d: 'M' + (X(L) - R) + ' 310L' + X(L) + ' ' + Y(2 * r) + ' ' + (X(L) + R) + ' 310', fill: "none" })),
+        react_1.default.createElement("g", { stroke: "#294368", strokeWidth: "2", strokeDasharray: "6 5" },
+            react_1.default.createElement("path", { d: 'M' + X(3) + ' ' + Y(h) + 'H' + X(19) }),
+            react_1.default.createElement("path", { d: 'M' + X(L) + ' ' + Y(2 * r) + 'H' + X(34) })),
+        [12, 5].map(w => react_1.default.createElement("g", { key: w, fill: "none", stroke: w === 12 ? '#31385f' : '#ffad34', strokeLinecap: "round", strokeWidth: w },
+            react_1.default.createElement("circle", { cx: X(L), cy: Y(r), r: R }),
+            react_1.default.createElement("path", { d: path }))),
+        react_1.default.createElement("g", { fill: "#253962", fontSize: "18" },
+            react_1.default.createElement("text", { x: X(9), y: Y(h) - 17 },
+                h,
+                " m"),
+            react_1.default.createElement("text", { x: X(31), y: Y(2 * r) - 15 },
+                2 * r,
+                " m")),
+        react_1.default.createElement("path", { d: "M548 289V224", stroke: "#384572", strokeWidth: "4" }),
+        react_1.default.createElement("path", { d: "M550 224h33l-9 11 9 11h-33Z", fill: "#eb5765" }),
+        tag && react_1.default.createElement("g", { transform: 'translate(' + X(p.x) + ' ' + Y(p.y) + ') rotate(' + (p.angle * 180 / Math.PI) + ') scale(.85)' },
+            react_1.default.createElement(workshop_1.Cart, null)));
+}
+function Explore() {
+    const [h, H] = (0, react_1.useState)(8), [r, R] = (0, react_1.useState)(4), [t, T] = (0, react_1.useState)(0), [run, play] = (0, react_1.useState)(false), [slow, S] = (0, react_1.useState)(false);
+    const trip = (0, react_1.useMemo)(() => ride(h, r), [h, r]), { points, ok, stall, duration } = trip;
+    const done = t >= duration;
+    (0, react_1.useEffect)(() => {
+        if (!run)
+            return;
+        let frame = 0, prev = performance.now(), time = t;
+        function step(now) {
+            if (location.hash !== '#loop/explore') {
+                play(false);
+                return;
+            }
+            time += Math.max(0, Math.min(.08, (now - prev) / 1000)) * (slow ? .25 : 1);
+            prev = now;
+            T(Math.min(duration, time));
+            if (time < duration)
+                frame = requestAnimationFrame(step);
+            else
+                play(false);
+        }
+        frame = requestAnimationFrame(step);
+        return () => cancelAnimationFrame(frame);
+    }, [run, slow, duration]);
+    function stop() { T(0); play(false); }
+    const i = Math.max(1, points.findIndex(k => k.t >= t)), a = points[i - 1], b = points[i], u = (t - a.t) / (b.t - a.t);
+    const p = { x: a.x + u * (b.x - a.x), y: a.y + u * (b.y - a.y), angle: a.angle + u * (b.angle - a.angle), v: a.v + u * (b.v - a.v) };
+    const speed = Math.sqrt(2 * g * Math.max(0, h - p.y)), pct = Math.round(100 * p.y / h);
+    return react_1.default.createElement("div", { className: "panel split science newLab" },
+        react_1.default.createElement("div", { className: "controls" },
+            react_1.default.createElement(shared_1.Slider, { name: "\u05D2\u05D5\u05D1\u05D4 \u05D4\u05E9\u05D7\u05E8\u05D5\u05E8", unit: "\u05DE\u05F3", v: h, set: v => { stop(); H(v); }, min: 2, max: 17, step: .5 }),
+            react_1.default.createElement(shared_1.Slider, { name: "\u05E8\u05D3\u05D9\u05D5\u05E1 \u05D4\u05DC\u05D5\u05DC\u05D0\u05D4", unit: "\u05DE\u05F3", v: r, set: v => { stop(); R(v); }, min: 2, max: 6 }),
+            react_1.default.createElement("div", { className: "gActions" },
+                react_1.default.createElement("button", { className: "primary", onClick: () => { if (done)
+                        T(0); play(!run); } }, run ? 'השהיה' : done ? 'שוב' : t ? 'המשך' : 'שחרור הקרונית'),
+                react_1.default.createElement(shared_1.Reset, { run: () => { stop(); H(8); R(4); S(false); } })),
+            react_1.default.createElement("label", { className: "check13" },
+                react_1.default.createElement("input", { type: "checkbox", checked: slow, onChange: () => S(!slow) }),
+                "\u05D4\u05D9\u05DC\u05D5\u05DA \u05D0\u05D9\u05D8\u05D9 \u00D7\u00BC"),
+            react_1.default.createElement("div", { className: "note", role: "status" }, done ? ok ? 'הצלחתם! הקרונית עברה את הפסגה ונשארה על המסילה. נסו למצוא את הגובה הקטן ביותר שמספיק.' : stall ? 'המהירות ירדה לאפס בדרך למעלה. עצרנו לפני שהקרונית תחזור לאחור.' : 'אין מספיק מהירות כדי להישאר על המסילה. עצרנו ברגע שבו הקרונית מתחילה להתנתק. נסו לשחרר מגבוה יותר.' : t ? 'הסתכלו על המהירות בדרך למעלה. מה קורה לאנרגיית התנועה?' : 'האתגר שלכם הוא להשלים לולאה מגובה נמוך ככל האפשר. האם גובה הלולאה יספיק?'),
+            react_1.default.createElement("small", null, "\u05D1\u05DE\u05D5\u05D3\u05DC \u05E9\u05DC\u05E0\u05D5 \u05D0\u05D9\u05DF \u05D7\u05D9\u05DB\u05D5\u05DA, \u05D4\u05EA\u05E0\u05D2\u05D3\u05D5\u05EA \u05D0\u05D5\u05D5\u05D9\u05E8 \u05D0\u05D5 \u05D2\u05DC\u05D2\u05DC\u05D9 \u05D0\u05D7\u05D9\u05D6\u05D4 \u05DE\u05EA\u05D7\u05EA \u05DC\u05DE\u05E1\u05D9\u05DC\u05D4. \u05D4\u05E7\u05E8\u05D5\u05E0\u05D9\u05EA \u05DE\u05EA\u05D7\u05D9\u05DC\u05D4 \u05DE\u05DE\u05E0\u05D5\u05D7\u05D4.")),
+        react_1.default.createElement("div", { className: "board" },
+            react_1.default.createElement(Track, { h: h, r: r, p: p }),
+            react_1.default.createElement("input", { dir: "ltr", type: "range", min: 0, max: duration, step: "any", style: { '--p': (100 * t / duration) + '%' }, value: t, "aria-label": "\u05DE\u05D9\u05E7\u05D5\u05DD \u05D1\u05E0\u05E1\u05D9\u05E2\u05D4", onChange: e => { play(false); T(+e.target.value); } }),
+            react_1.default.createElement("div", { className: "meterRow" },
+                react_1.default.createElement("div", null,
+                    "\u05D2\u05D5\u05D1\u05D4",
+                    react_1.default.createElement("b", null,
+                        (0, workshop_1.num)(p.y),
+                        " \u05DE\u05F3")),
+                react_1.default.createElement("div", null,
+                    "\u05DE\u05D4\u05D9\u05E8\u05D5\u05EA",
+                    react_1.default.createElement("b", null,
+                        (0, workshop_1.num)(speed),
+                        " \u05DE\u05F3 \u05DC\u05E9\u05E0\u05D9\u05D9\u05D4"))),
+            react_1.default.createElement("div", { className: "energy13" },
+                react_1.default.createElement("div", { className: "between" },
+                    react_1.default.createElement("b", null,
+                        "\u05D0\u05E0\u05E8\u05D2\u05D9\u05D9\u05EA \u05D2\u05D5\u05D1\u05D4 ",
+                        pct,
+                        "%"),
+                    react_1.default.createElement("b", null,
+                        "\u05D0\u05E0\u05E8\u05D2\u05D9\u05D9\u05EA \u05EA\u05E0\u05D5\u05E2\u05D4 ",
+                        100 - pct,
+                        "%")),
+                react_1.default.createElement("div", null,
+                    react_1.default.createElement("i", { style: { width: pct + '%' } })))));
+}
+function Explain() {
+    return react_1.default.createElement(workshop_1.ExplainSteps, { steps: [
+            ['מה נותן את הדחיפה?', 'מעלים את הקרונית לגובה ומשחררים אותה. כוח הכבידה מושך כלפי מטה. בירידה הוא גורם לקרונית להאיץ.', 'כשהקרונית יורדת, אנרגיית גובה הופכת לאנרגיית תנועה.'],
+            ['בתחתית הכי מהר', 'כאן כמעט כל מה שאגרנו בגובה הפך לתנועה. כשנטפס שוב, הקרונית תאט.', 'ללא חיכוך סכום האנרגיות קבוע. אם נתחיל בגובה הפסגה בדיוק, לא תישאר לנו שם מהירות.'],
+            ['למה צריך מהירות בפסגה?', 'בפסגה הקרונית צריכה להתעקל מטה עם המסילה. אם היא איטית מדי, הכבידה מושכת אותה מטה מהר יותר ממה שנדרש לסיבוב והיא נפרדת מהמסילה.', 'במהירות הגבולית הכבידה לבדה מספיקה לסיבוב. נדרש עוד חצי רדיוס של גובה מעבר לראש הלולאה.'],
+            ['מגלים את כלל האצבע', 'גובה הלולאה הוא שני רדיוסים. מוסיפים חצי רדיוס ומקבלים גובה שחרור מזערי של פי 2.5 מהרדיוס.', 'בלולאה ברדיוס 4 מטרים נסו 9.5 ואז 10 מטרים. האם זה עובד גם ברדיוס אחר?']
+        ], draw: i => react_1.default.createElement(react_1.default.Fragment, null,
+            react_1.default.createElement(Track, { h: 10, r: 4, p: [{ x: 3, y: 10, angle: .76 }, { x: 24, y: 0, angle: 0 }, { x: 24, y: 8, angle: -Math.PI }, { x: 36, y: 0, angle: 0 }][i] }),
+            react_1.default.createElement("div", { dir: "ltr", className: "math" }, ['h = 10 m', 'v ≈ 14 m/s', 'v ≈ 6.26 m/s', '2.5 × 4 = 10 m'][i])) });
+}
+exports.loop = { id: 'loop', category: 'פיזיקה', title: 'רכבת הרים', hook: 'מאיזה גובה נצליח לעבור לולאה שלמה בלי מנוע?', intro: 'שחררו את הקרונית ונסו להשלים סיבוב. גררו את המחוון שמתחת למסילה כדי לחקור כל רגע בנסיעה.', Explore, Explain,
+    terms: [['רדיוס', 'המרחק ממרכז הלולאה למסילה.'], ['תאוצה', 'שינוי במהירות או בכיוון התנועה לאורך זמן.'], ['אנרגיית גובה', 'האנרגיה שיש לגוף בגלל הגובה שלו ביחס לנקודת ייחוס.'], ['אנרגיית תנועה', 'אנרגיה שיש לגוף בזכות תנועתו.']],
+    questions: [
+        (0, workshop_1.Q)('איפה הקרונית נעה הכי מהר?', ['בתחתית', 'בפסגה', 'בתחילת הירידה', 'בכל מקום באותה מהירות'], 0, 'איפה יש לה הכי מעט אנרגיית גובה?', 'בתחתית כל אנרגיית הגובה ההתחלתית הפכה לתנועה.'),
+        (0, workshop_1.Q)('מה קורה בעלייה?', ['המהירות גדלה', 'המהירות קטנה', 'הגובה קטן', 'הכבידה נעלמת'], 1, 'מה קורה לכדור שנזרק למעלה?', 'חלק מאנרגיית התנועה הופך לאנרגיית גובה.'),
+        (0, workshop_1.Q)('רדיוס הלולאה 3 מטרים. מה גובהה?', ['3 מטרים', '9 מטרים', '6 מטרים', '12 מטרים'], 2, 'כמה רדיוסים יש בין התחתית לפסגה?', 'גובה הלולאה הוא הקוטר, פעמיים הרדיוס.'),
+        (0, workshop_1.Q)('האם שחרור מגובה הפסגה מספיק במודל שלנו?', ['כן, תמיד', 'כן, בלולאה קטנה', 'כן, בקרונית כבדה', 'לא, דרושה גם מהירות בפסגה'], 3, 'כמה אנרגיית תנועה תישאר בגובה ההתחלתי?', 'כדי להישאר על המסילה צריך לעבור את הפסגה בתנועה.'),
+        (0, workshop_1.Q)('מה גובה השחרור המזערי לרדיוס 2 מטרים במודל?', ['5 מטרים', '4 מטרים', '3 מטרים', '2 מטרים'], 0, 'הוסיפו חצי רדיוס לגובה הלולאה.', 'גובה הלולאה 4 מטרים ומוסיפים עוד מטר.'),
+        (0, workshop_1.Q)('מה יקרה אם נוסיף חיכוך שמבזבז אנרגיה בדרך?', ['נצטרך פחות גובה', 'נצטרך יותר גובה', 'לא יהיה שינוי', 'הכבידה תיעלם'], 1, 'חלק מהאנרגיה הופך לחום.', 'צריך להתחיל גבוה יותר כדי לפצות על האנרגיה שאבדה לחיכוך.')
+    ] };
+
+};
 modules["./main"]=function(exports,require){
 "use strict";
 var __importDefault = (this && this.__importDefault) || function (mod) {
@@ -857,8 +1394,13 @@ const stats_1 = require("./stats");
 const gauss_1 = require("./gauss");
 const density_1 = require("./density");
 const motion_1 = require("./motion");
+const chance_1 = require("./chance");
+const dimensions_1 = require("./dimensions");
+const loop_1 = require("./loop");
+const pilot_1 = require("./pilot");
 require("./style.css");
-const labs = [pythagoras_1.pythagoras, lever_1.lever, stats_1.stats, gauss_1.gauss, density_1.density, motion_1.motion];
+const pilot = { ...density_1.density, id: 'archimedes', title: 'ארכימדס בתלת־ממד', hook: 'מה יצוף ומה ישקע? גלו בשולחן ניסוי שאפשר לסובב.', terms: [] };
+const labs = [dimensions_1.dimensions, chance_1.chance, loop_1.loop, pythagoras_1.pythagoras, lever_1.lever, stats_1.stats, gauss_1.gauss, density_1.density, motion_1.motion, pilot];
 const tabs = ['חוקרים', 'למה זה עובד?', 'מתרגלים'], paths = ['explore', 'explain', 'practice'];
 function App() {
     const [legs, setLegs] = react_1.default.useState([3, 4]);
@@ -867,6 +1409,8 @@ function App() {
     react_1.default.useEffect(() => { function change() { route(location.hash); open(false); window.scrollTo(0, 0); } window.addEventListener('hashchange', change); return () => window.removeEventListener('hashchange', change); }, []);
     react_1.default.useEffect(() => { document.title = lab ? lab.title + ' | מעבדת החשבון' : 'מעבדת החשבון'; }, [lab]);
     const home = () => location.hash = 'home';
+    if (lab === pilot)
+        return react_1.default.createElement(pilot_1.Pilot, null);
     return react_1.default.createElement(react_1.default.Fragment, null,
         react_1.default.createElement("header", null,
             react_1.default.createElement("div", { className: "wrap bar" },
@@ -888,6 +1432,7 @@ function App() {
             react_1.default.createElement("div", { className: "cards" }, labs.filter(l => category === 'הכול' || category === l.category).map(l => react_1.default.createElement("a", { href: '#' + l.id + '/explore', key: l.id, className: 'panel card ' + l.id },
                 react_1.default.createElement("div", { className: "thumb" },
                     react_1.default.createElement("span", { className: "tag" }, l.category),
+                    l === pilot ? react_1.default.createElement("span", { className: "beta13" }, "\u05E0\u05D9\u05E1\u05D9\u05D5\u05E0\u05D9") : labs.indexOf(l) < 3 ? react_1.default.createElement("span", { className: "beta13" }, "\u05D7\u05D3\u05E9") : null,
                     react_1.default.createElement(art_1.Art, { id: l.id })),
                 react_1.default.createElement("div", { className: "body" },
                     react_1.default.createElement("h2", null, l.title),
@@ -1080,6 +1625,187 @@ exports.motion = {
         { title: 'באותו מסלול, בלי עצירות, הכפלנו את המהירות. מה יקרה לזמן הנסיעה?', options: ['יתקצר בחצי', 'יוכפל', 'יישאר זהה', 'יתארך בשעה'], correct: 0, hint: 'נסו 120 ק״מ במהירות 60 ואז במהירות 120.', why: 'את אותה דרך נעבור בשעה אחת במקום בשעתיים.' }
     ]
 };
+
+};
+modules["./pilot"]=function(exports,require){
+"use strict";
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.Pilot = Pilot;
+const react_1 = __importStar(require("react"));
+const tank3d_1 = require("./tank3d");
+const density_1 = require("./density");
+const workshop_1 = require("./workshop");
+const shared_1 = require("./shared");
+const challenges = [
+    ['חצי בפנים', 'השאירו את הנפח על 600 מ״ל ובחרו במים. שנו את המסה עד שבדיוק חצי מהתיבה ישקע.', 'חצי מ־600 מ״ל מים שוקלים 300 גרם.'],
+    ['אותה תיבה, ים אחר', 'בחרו גומי בנפח 500 מ״ל. במים הוא שוקע. החליפו נוזל כדי שיצוף.', 'חפשו נוזל שצפיפותו גדולה מ־1.1 גרם למ״ל.'],
+    ['לרחף בשמן', 'תיבה בנפח 600 מ״ל נמצאת בשמן. מצאו את המסה שבה היא תרחף כולה מתחת לפני הנוזל.', 'כמה גרמים שוקלים 600 מ״ל שמן אם כל מ״ל שוקל 0.8 גרם?']
+];
+function Tool({ name, d, go, active = false }) { return react_1.default.createElement("button", { "aria-label": name, title: name, "aria-pressed": active, onClick: go },
+    react_1.default.createElement("svg", { width: "21", viewBox: "0 0 24 24" },
+        react_1.default.createElement("path", { d: d, fill: "none", stroke: "currentColor", strokeWidth: "2", strokeLinecap: "round", strokeLinejoin: "round" }))); }
+function Pilot() {
+    const [s, S] = (0, react_1.useState)(0), [m, M] = (0, react_1.useState)(270), [v, V] = (0, react_1.useState)(600), [f, F] = (0, react_1.useState)(1), [mode, P] = (0, react_1.useState)(0);
+    const [angle, A] = (0, react_1.useState)(31), [zoom, Z] = (0, react_1.useState)(1), [side, B] = (0, react_1.useState)(false), [labels, L] = (0, react_1.useState)(true), [drop, D] = (0, react_1.useState)(0), [task, K] = (0, react_1.useState)(0), [hint, H] = (0, react_1.useState)(false);
+    const fluid = tank3d_1.fluids[f], info = (0, density_1.floatInfo)(m, v, fluid.rho), floating = info.state === 'צפה', sunk = info.state === 'שוקעת';
+    const wins = [f === 1 && v === 600 && m === 300, s === 3 && f === 2, f === 0 && v === 600 && m === 480];
+    function sample(i) { S(i); M(tank3d_1.samples[i].m); V(tank3d_1.samples[i].v); D(k => k + 1); }
+    function challenge(i) { K(i); H(false); sample(i === 1 ? 3 : 5); F(i === 2 ? 0 : 1); }
+    function reset() { sample(0); F(1); A(31); Z(1); B(false); L(true); P(0); H(false); K(0); }
+    function choose(i) { if (mode !== 3)
+        P(i); }
+    const masses = react_1.default.createElement(react_1.default.Fragment, null,
+        react_1.default.createElement(shared_1.Slider, { name: "\u05DE\u05E1\u05D4", v: m, set: x => { M(x); S(5); }, min: 50, max: 1200, step: 10, unit: "\u05D2\u05E8\u05DD" }),
+        react_1.default.createElement(shared_1.Slider, { name: "\u05E0\u05E4\u05D7", v: v, set: x => { V(x); S(5); }, min: 100, max: 1000, step: 50, unit: "\u05DE\u05F4\u05DC" }));
+    const liquids = react_1.default.createElement(workshop_1.Choices, { label: "\u05D1\u05D7\u05D9\u05E8\u05EA \u05E0\u05D5\u05D6\u05DC", items: tank3d_1.fluids.map(x => x.name), value: f, on: i => { F(i); D(k => k + 1); } });
+    return react_1.default.createElement("div", { className: "pilot13" },
+        react_1.default.createElement("div", { className: "ptHead" },
+            react_1.default.createElement("button", { "aria-label": "\u05DB\u05DC \u05D4\u05DE\u05E2\u05D1\u05D3\u05D5\u05EA", className: "pBack", onClick: () => location.hash = 'home' },
+                react_1.default.createElement(shared_1.Icon, { n: "home" }),
+                " \u05DB\u05DC \u05D4\u05DE\u05E2\u05D1\u05D3\u05D5\u05EA"),
+            react_1.default.createElement("div", null,
+                react_1.default.createElement("strong", null, "\u05DE\u05E2\u05D1\u05D3\u05EA \u05D0\u05E8\u05DB\u05D9\u05DE\u05D3\u05E1"),
+                react_1.default.createElement("small", null, "\u05E6\u05E4\u05D9\u05E4\u05D5\u05EA \u05D5\u05E6\u05D9\u05E4\u05D4 \u00B7 \u05E0\u05D9\u05E1\u05D5\u05D9 \u05EA\u05DC\u05EA\u05BE\u05DE\u05DE\u05D3\u05D9")),
+            react_1.default.createElement("span", null, "\u05E0\u05D9\u05E1\u05D9\u05D5\u05E0\u05D9"),
+            react_1.default.createElement("button", { "aria-label": "\u05D0\u05D9\u05E4\u05D5\u05E1", className: "pReset", onClick: reset },
+                react_1.default.createElement(shared_1.Icon, { n: "reset" }),
+                " \u05D0\u05D9\u05E4\u05D5\u05E1")),
+        react_1.default.createElement("div", { className: "ptLayout" },
+            react_1.default.createElement("div", { className: "ptScene" },
+                react_1.default.createElement("div", { className: "ptStamp", dir: "ltr" }, "01 / HYDROSTATICS"),
+                react_1.default.createElement(tank3d_1.Bench, { m, v, f, s, angle, rotate: A, zoom, select: choose, labels, forces: mode === 2, drop, side }),
+                react_1.default.createElement("div", { className: "ptFoot" },
+                    react_1.default.createElement("small", null, side ? 'מבט מהצד · גובה השקיעה' : mode === 3 ? 'גררו לסיבוב · עקבו אחרי ההנחיות באתגר' : 'גררו לסיבוב · לחצו על התיבה או על תווית'),
+                    react_1.default.createElement("div", { className: "ptTools", dir: "ltr" },
+                        react_1.default.createElement(Tool, { name: "\u05E1\u05D9\u05D1\u05D5\u05D1 \u05E9\u05DE\u05D0\u05DC\u05D4", d: "M3 10a9 9 0 1 1 2 8M3 4v6h6", go: () => { B(false); A(angle - 20); } }),
+                        react_1.default.createElement(Tool, { name: "\u05E1\u05D9\u05D1\u05D5\u05D1 \u05D9\u05DE\u05D9\u05E0\u05D4", d: "M21 10a9 9 0 1 0-2 8M21 4v6h-6", go: () => { B(false); A(angle + 20); } }),
+                        react_1.default.createElement(Tool, { name: "\u05D4\u05EA\u05E8\u05D7\u05E7\u05D5\u05EA", d: "M5 12h14", go: () => Z(Math.max(.7, zoom - .1)) }),
+                        react_1.default.createElement(Tool, { name: "\u05D4\u05EA\u05E7\u05E8\u05D1\u05D5\u05EA", d: "M5 12h14M12 5v14", go: () => Z(Math.min(1.15, zoom + .1)) }),
+                        react_1.default.createElement(Tool, { name: "\u05DE\u05D1\u05D8 \u05DE\u05D4\u05E6\u05D3", d: "M3 4h18v16H3ZM3 12h18", active: side, go: () => B(!side) }),
+                        react_1.default.createElement(Tool, { name: "\u05EA\u05D5\u05D5\u05D9\u05D5\u05EA", d: "M3 3h9l10 10-9 9L3 12ZM7 7h1", active: labels && mode !== 2, go: () => { if (mode === 2) {
+                                P(0);
+                                L(true);
+                            }
+                            else
+                                L(!labels); } })))),
+            react_1.default.createElement("div", { className: "ptSide" },
+                react_1.default.createElement("div", { className: "ptBox" },
+                    react_1.default.createElement(workshop_1.Choices, { label: "\u05DB\u05DC\u05D9\u05DD", items: ['תיבה', 'נוזל', 'כוחות', 'אתגרים'], value: mode, on: i => { if (i === 3 && mode !== 3)
+                            challenge(task); P(i); } }),
+                    mode === 0 ? react_1.default.createElement(react_1.default.Fragment, null,
+                        react_1.default.createElement("h2", null, tank3d_1.samples[s].name),
+                        react_1.default.createElement("p", null, "\u05E0\u05E1\u05D5 \u05DC\u05E9\u05E0\u05D5\u05EA \u05E8\u05E7 \u05D0\u05EA \u05D4\u05DE\u05E1\u05D4. \u05DE\u05EA\u05D9 \u05D4\u05EA\u05D9\u05D1\u05D4 \u05DE\u05EA\u05D7\u05D9\u05DC\u05D4 \u05DC\u05E9\u05E7\u05D5\u05E2?"),
+                        masses,
+                        liquids) : mode === 1 ? react_1.default.createElement(react_1.default.Fragment, null,
+                        react_1.default.createElement("h2", null, "\u05E9\u05DC\u05D5\u05E9\u05D4 \u05E0\u05D5\u05D6\u05DC\u05D9\u05DD"),
+                        react_1.default.createElement("p", null, "\u05D1\u05DB\u05DC \u05E0\u05D5\u05D6\u05DC \u05D1\u05D5\u05D3\u05E7\u05D9\u05DD \u05D0\u05EA \u05D0\u05D5\u05EA\u05D4 \u05EA\u05D9\u05D1\u05D4. \u05D0\u05D9\u05D6\u05D4 \u05DE\u05D4\u05DD \u05D9\u05DB\u05D5\u05DC \u05DC\u05D4\u05D7\u05D6\u05D9\u05E7 \u05DE\u05E1\u05D4 \u05D2\u05D3\u05D5\u05DC\u05D4 \u05D9\u05D5\u05EA\u05E8 \u05D1\u05D0\u05D5\u05EA\u05D5 \u05E0\u05E4\u05D7?"),
+                        tank3d_1.fluids.map((x, i) => react_1.default.createElement("button", { className: "fluid13", key: i, "aria-pressed": f === i, onClick: () => { F(i); D(k => k + 1); } },
+                            react_1.default.createElement("i", { style: { background: x.c } }),
+                            x.name,
+                            react_1.default.createElement("span", null,
+                                x.rho,
+                                " \u05D2\u05E8\u05DD \u05DC\u05DE\u05F4\u05DC"),
+                            react_1.default.createElement("b", null, (0, density_1.floatInfo)(m, v, x.rho).state)))) : mode === 2 ? react_1.default.createElement(react_1.default.Fragment, null,
+                        react_1.default.createElement("h2", null, "\u05DE\u05D4 \u05D3\u05D5\u05D7\u05E3 \u05DB\u05DC\u05E4\u05D9 \u05DE\u05E2\u05DC\u05D4?"),
+                        react_1.default.createElement("p", null, "\u05DB\u05D5\u05D7 \u05D4\u05E6\u05D9\u05E4\u05D4 \u05E9\u05D5\u05D5\u05D4 \u05DC\u05DE\u05E9\u05E7\u05DC \u05D4\u05E0\u05D5\u05D6\u05DC \u05E9\u05D4\u05EA\u05D9\u05D1\u05D4 \u05D3\u05D5\u05D7\u05E7\u05EA. \u05DE\u05D5\u05D3\u05D3\u05D9\u05DD \u05DB\u05D5\u05D7 \u05D1\u05E0\u05D9\u05D5\u05D8\u05D5\u05DF (N)."),
+                        react_1.default.createElement("b", { style: { color: '#bc4333' } },
+                            "\u2193 \u05DE\u05E9\u05E7\u05DC \u05D4\u05EA\u05D9\u05D1\u05D4 \u00B7 ",
+                            (0, workshop_1.num)(m * .00981),
+                            " N"),
+                        react_1.default.createElement("b", { style: { color: '#00766c' } },
+                            "\u2191 \u05DB\u05D5\u05D7 \u05D4\u05E6\u05D9\u05E4\u05D4 \u00B7 ",
+                            (0, workshop_1.num)(info.displaced * fluid.rho * .00981),
+                            " N"),
+                        sunk && react_1.default.createElement("b", { style: { color: '#605198' } },
+                            "\u2191 \u05EA\u05DE\u05D9\u05DB\u05EA \u05D4\u05E7\u05E8\u05E7\u05E2\u05D9\u05EA \u00B7 ",
+                            (0, workshop_1.num)((m - v * fluid.rho) * .00981),
+                            " N"),
+                        react_1.default.createElement("p", null, sunk ? 'כוח הציפה קטן מהמשקל. אחרי השקיעה הקרקעית משלימה את הכוח החסר.' : 'במנוחה שני הכוחות שווים בגודלם ומנוגדים בכיוונם.'),
+                        liquids) : react_1.default.createElement(react_1.default.Fragment, null,
+                        react_1.default.createElement("div", { className: "between" },
+                            react_1.default.createElement("h2", null, challenges[task][0]),
+                            react_1.default.createElement("small", null,
+                                task + 1,
+                                " / 3")),
+                        react_1.default.createElement("p", null, challenges[task][1]),
+                        task === 1 ? liquids : react_1.default.createElement(shared_1.Slider, { name: "\u05DE\u05E1\u05D4", min: 50, max: 1200, step: 10, v: m, unit: "\u05D2\u05E8\u05DD", set: x => { M(x); S(5); } }),
+                        wins[task] ? react_1.default.createElement("button", { className: "ptRun", onClick: () => task === 2 ? reset() : challenge(task + 1) }, task === 2 ? 'פתרתם הכול! חזרה לניסוי' : 'הצלחתם! לאתגר הבא') : react_1.default.createElement("div", { className: "between" },
+                            react_1.default.createElement("button", { className: "ptPlain", onClick: () => H(!hint) }, "\u05E8\u05DE\u05D6"),
+                            react_1.default.createElement("button", { className: "ptPlain", onClick: () => challenge(task) }, "\u05D4\u05EA\u05D7\u05DC\u05D4 \u05DE\u05D7\u05D3\u05E9")),
+                        hint && !wins[task] && react_1.default.createElement("p", null, challenges[task][2]))),
+                react_1.default.createElement("div", { className: "ptBox ptRead" },
+                    react_1.default.createElement("div", { className: "between" },
+                        react_1.default.createElement("h3", null, "\u05EA\u05D5\u05E6\u05D0\u05EA \u05D4\u05E0\u05D9\u05E1\u05D5\u05D9"),
+                        react_1.default.createElement("b", { className: "ptStatus", role: "status" }, info.state)),
+                    react_1.default.createElement("div", { className: "ptCalc" },
+                        "\u05E6\u05E4\u05D9\u05E4\u05D5\u05EA (\u05D2\u05E8\u05DD \u05DC\u05DE\u05F4\u05DC) ",
+                        react_1.default.createElement("b", { dir: "ltr" },
+                            m,
+                            " \u00F7 ",
+                            v,
+                            " ",
+                            m / v === (0, workshop_1.num)(m / v) ? '=' : '≈',
+                            " ",
+                            (0, workshop_1.num)(m / v))),
+                    react_1.default.createElement("div", { className: "ptCalc" },
+                        "\u05E6\u05E4\u05D9\u05E4\u05D5\u05EA \u05D4\u05E0\u05D5\u05D6\u05DC ",
+                        react_1.default.createElement("b", null,
+                            fluid.rho,
+                            " \u05D2\u05E8\u05DD \u05DC\u05DE\u05F4\u05DC")),
+                    react_1.default.createElement("div", { className: "ptScale" },
+                        react_1.default.createElement("i", { style: { width: info.ratio * 100 + '%', background: fluid.c } })),
+                    react_1.default.createElement("p", null,
+                        sunk ? 'התיבה מונחת על הקרקעית.' : floating ? 'התיבה צפה וחלק ממנה בולט החוצה.' : 'הצפיפויות שוות. התיבה יכולה לרחף בכל עומק כשהיא שקועה כולה.',
+                        " ",
+                        (0, workshop_1.num)(info.ratio * 100),
+                        "% \u05DE\u05D4\u05E0\u05E4\u05D7 \u05D1\u05EA\u05D5\u05DA \u05D4\u05E0\u05D5\u05D6\u05DC."),
+                    react_1.default.createElement("button", { className: "ptRun", onClick: () => D(k => k + 1) }, "\u25B6 \u05E9\u05D7\u05E8\u05D5\u05E8 \u05DE\u05D7\u05D3\u05E9")))),
+        react_1.default.createElement("div", { className: "ptShelf" },
+            react_1.default.createElement("h3", null, mode === 3 ? 'בחירת אתגר' : 'תיבות לניסוי'),
+            react_1.default.createElement("div", null, mode === 3 ? challenges.map((c, i) => react_1.default.createElement("button", { key: i, "aria-pressed": task === i, onClick: () => challenge(i) },
+                i + 1,
+                " \u00B7 ",
+                c[0])) : tank3d_1.samples.map((o, i) => react_1.default.createElement("button", { key: i, "aria-pressed": s === i, onClick: () => { sample(i); P(0); } },
+                react_1.default.createElement(tank3d_1.Sample, { skin: o.skin }),
+                react_1.default.createElement("span", null,
+                    o.name,
+                    react_1.default.createElement("small", null,
+                        s === i ? m : o.m,
+                        " \u05D2\u05E8\u05DD")))))));
+}
 
 };
 modules["./pyQuestions"]=function(exports,require){
@@ -1544,4 +2270,317 @@ exports.stats = { id: 'stats', category: 'סטטיסטיקה', title: 'ממוצ�
     ] };
 
 };
+modules["./tank3d"]=function(exports,require){
+"use strict";
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.samples = exports.fluids = void 0;
+exports.Sample = Sample;
+exports.Bench = Bench;
+const react_1 = __importStar(require("react"));
+const workshop_1 = require("./workshop");
+const density_1 = require("./density");
+exports.fluids = [
+    { name: 'שמן', rho: .8, c: '#edaa20', ink: '#aa6912' },
+    { name: 'מים', rho: 1, c: '#39b9e7', ink: '#176691' },
+    { name: 'מי מלח', rho: 1.2, c: '#22c5bc', ink: '#087d77' }
+];
+exports.samples = [
+    { name: 'עץ אורן', m: 270, v: 600, skin: ['#ffde91', '#e7a550', '#bc7334'] },
+    { name: 'שעם', m: 120, v: 600, skin: ['#efb77f', '#c58754', '#a0643c'] },
+    { name: 'קרח', m: 460, v: 500, skin: ['#f0feff', '#b4e9ff', '#78bfdc'] },
+    { name: 'גומי', m: 550, v: 500, skin: ['#fe9782', '#e66553', '#b74643'] },
+    { name: 'אבן', m: 1100, v: 400, skin: ['#abb7c6', '#8997ac', '#5b6d82'] },
+    { name: 'תיבה אישית', m: 540, v: 600, skin: ['#ffcc74', '#f59443', '#e16d2c'] }
+];
+function Sample({ skin }) {
+    return react_1.default.createElement("svg", { width: "50", viewBox: "0 0 60 55", "aria-hidden": "true" },
+        react_1.default.createElement("g", { stroke: "#333648", strokeWidth: "1.7", strokeLinejoin: "round" },
+            react_1.default.createElement("path", { d: "M5 14 34 5 55 16 27 26Z", fill: skin[0] }),
+            react_1.default.createElement("path", { d: "M5 14 27 26V50L5 38Z", fill: skin[2] }),
+            react_1.default.createElement("path", { d: "M27 26 55 16V40L27 50Z", fill: skin[1] }),
+            react_1.default.createElement("path", { d: "M30 29 52 21", stroke: "white", opacity: ".6" })));
+}
+const line = (a, b) => 'M' + a + 'L' + b;
+function plane(a, b, d) { return 'matrix(' + [(b[0] - a[0]) / 100, (b[1] - a[1]) / 100, (d[0] - a[0]) / 100, (d[1] - a[1]) / 100, ...a].join(' ') + ')'; }
+function Call({ x, y, to, title, value, go }) {
+    const right = x > 360;
+    return react_1.default.createElement("g", { onClick: go, className: "call13", transform: 'translate(' + x + ' ' + y + ')' },
+        react_1.default.createElement("path", { d: 'M' + (right ? 0 : 162) + ' 33L' + (right ? -15 : 177) + ' 33L' + (to[0] - x) + ' ' + (to[1] - y), fill: "none", stroke: "#26334b", strokeDasharray: "4 4", strokeWidth: "1.6" }),
+        react_1.default.createElement("circle", { cx: to[0] - x, cy: to[1] - y, r: "5", strokeWidth: "3", stroke: "#0b999a", fill: "white" }),
+        react_1.default.createElement("rect", { width: "162", height: "65", rx: "7", fill: "#fffaf1", stroke: "#ccc2ad" }),
+        react_1.default.createElement("text", { x: "81", y: "20", fontSize: "17", fill: "#243044" }, title),
+        react_1.default.createElement("text", { x: "81", y: "44", fontSize: "16", style: { direction: "rtl" }, fill: "#336265" }, value));
+}
+function Bench({ m, v, f, s, angle, rotate, zoom, select, labels, forces, drop, side }) {
+    const fluid = exports.fluids[f], info = (0, density_1.floatInfo)(m, v, fluid.rho);
+    const [fall, set] = (0, react_1.useState)(1);
+    (0, react_1.useEffect)(() => {
+        if (!drop || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            set(1);
+            return;
+        }
+        const start = performance.now();
+        let id = 0;
+        function tick(now) { const t = Math.max(0, Math.min(1, (now - start) / 1150)); set(t === 1 ? 1 : 1 - (1 + 7 * t) * Math.exp(-7 * t)); if (t < 1)
+            id = requestAnimationFrame(tick); }
+        set(0);
+        id = requestAnimationFrame(tick);
+        return () => cancelAnimationFrame(id);
+    }, [drop]);
+    const drag = (0, react_1.useRef)(null), moved = (0, react_1.useRef)(false);
+    const t = (side ? 0 : angle) * Math.PI / 180, C = Math.cos(t), S = Math.sin(t), pitch = side ? 0 : .34, up = Math.sqrt(1 - pitch * pitch);
+    const project = (x, y, z) => [370 + (x * C - z * S) * zoom, 276 + ((x * S + z * C) * pitch - (y - 111) * up) * zoom];
+    const edge = 11 * Math.cbrt(v), level = 164 + info.displaced * 11 ** 3 / (332 * 242);
+    const goal = info.state === 'צפה' ? level - edge * info.ratio : info.state === 'מרחפת' ? (level - edge) / 2 : 0;
+    const bottom = goal + (1 - fall) * (Math.min(248, 305 - edge) - goal);
+    function quad(w, l, y) { return [[-w, -l], [w, -l], [w, l], [-w, l]].map(([x, z]) => project(x, y, z)); }
+    const front = (i) => [-C, S, C, -S][i] > 1e-6;
+    function walls(w, l, y, height, fill, edgeColor, visible = true, opacity = 1, sw = 1.6) {
+        const top = quad(w, l, y + height), base = quad(w, l, y);
+        return (0, workshop_1.seq)(4).map(i => {
+            const j = (i + 1) % 4;
+            return visible === front(i) ? react_1.default.createElement("polygon", { key: i, points: [top[i], top[j], base[j], base[i]].join(' '), fill: typeof fill === 'string' ? fill : fill[i % 2], fillOpacity: opacity, stroke: edgeColor, strokeWidth: sw, strokeLinejoin: "round" }) : null;
+        });
+    }
+    const board = (y, fill, w = 180, l = 135) => react_1.default.createElement("polygon", { points: quad(w, l, y).join(' '), fill: fill, stroke: "#273650", strokeWidth: "2" });
+    const top = quad(edge / 2, edge / 2, bottom + edge), low = quad(edge / 2, edge / 2, bottom);
+    const skin = exports.samples[s].skin, high = project(0, bottom + edge, 0), mid = project(0, bottom + edge / 2, 0);
+    const partial = Math.min(1, Math.max(0, (level - bottom) / edge));
+    const massForce = m * 9.81 / 1000, liftForce = v * fluid.rho * partial * 9.81 / 1000;
+    const unit = 86 / Math.max(liftForce, massForce);
+    function arrow(x, y, h, c, txt) {
+        const dy = h > 0 ? 1 : -1;
+        return react_1.default.createElement("g", { transform: 'translate(' + x + ' ' + y + ')' },
+            react_1.default.createElement("path", { d: 'M0 0V' + h, stroke: c, strokeWidth: "6" }),
+            react_1.default.createElement("path", { d: 'M0 ' + (h + dy * 9) + 'l-9 ' + (-15 * dy) + 'h18Z', fill: c }),
+            react_1.default.createElement("rect", { x: "-46", width: "92", y: h + dy * 27 - 14, height: "28", fill: "white", rx: "6" }),
+            react_1.default.createElement("text", { y: h + dy * 27, fontSize: "16", fill: c }, txt));
+    }
+    const selectPart = i => { if (!moved.current)
+        select(i); };
+    return react_1.default.createElement("svg", { viewBox: "0 0 740 528", className: "tank13", role: "img", "aria-label": "\u05D3\u05D2\u05DD \u05DE\u05E1\u05EA\u05D5\u05D1\u05D1 \u05E9\u05DC \u05EA\u05D9\u05D1\u05D4 \u05D1\u05DE\u05DB\u05DC \u05E0\u05D5\u05D6\u05DC", onPointerDown: e => { moved.current = false; drag.current = { x: e.clientX, base: angle }; }, onPointerMove: e => {
+            if (!drag.current || side)
+                return;
+            const dx = e.clientX - drag.current.x;
+            if (Math.abs(dx) > 4) {
+                moved.current = true;
+                e.currentTarget.setPointerCapture(e.pointerId);
+                rotate(drag.current.base + dx * .45);
+            }
+        }, onPointerUp: () => drag.current = null, onPointerCancel: () => drag.current = null, onPointerLeave: () => drag.current = null },
+        react_1.default.createElement("defs", null,
+            react_1.default.createElement("pattern", { id: "paper13", width: "60", height: "34", patternUnits: "userSpaceOnUse" },
+                react_1.default.createElement("path", { d: "M0 0L60 34M0 34L60 0", stroke: "#b0a893", strokeWidth: ".65", opacity: ".4" })),
+            react_1.default.createElement("linearGradient", { id: "fluid13", x2: "0", y2: "1" },
+                react_1.default.createElement("stop", { stopColor: fluid.c, stopOpacity: ".24" }),
+                react_1.default.createElement("stop", { offset: "1", stopColor: fluid.ink, stopOpacity: ".55" })),
+            react_1.default.createElement("pattern", { id: "grain13", width: "110", height: "38", patternUnits: "userSpaceOnUse" },
+                react_1.default.createElement("path", { d: "M-10 5Q35 0 63 8T112 9M0 18C22 15 57 30 111 16M0 28Q45 35 110 27", stroke: "#765237", opacity: ".5", fill: "none", strokeWidth: "1.6" }),
+                react_1.default.createElement("ellipse", { cx: "42", cy: "14", rx: "12", ry: "3", fill: "none", stroke: "#875126" }))),
+        react_1.default.createElement("rect", { width: "740", height: "528", fill: "url(#paper13)" }),
+        react_1.default.createElement("polygon", { points: quad(188, 142, -34).join(' '), fill: "#776644", opacity: ".23" }),
+        walls(180, 135, -25, 19, ['#47576b', '#233449'], '#1a2535', true, 1, 2.5),
+        board(-6, '#f5dfb8'),
+        walls(173, 128, -6, 6, '#b69167', '#253348'),
+        board(0, '#fff4d7', 173, 128),
+        (0, workshop_1.seq)(4).map(i => react_1.default.createElement("circle", { key: i, cx: quad(169, 124, 1)[i][0], cy: quad(169, 124, 1)[i][1], r: "3", fill: "#405067" })),
+        react_1.default.createElement("g", { onClick: () => selectPart(1), style: { cursor: 'pointer' } },
+            walls(166, 121, 0, 245, '#ceeff6', '#4f7183', false, .18),
+            walls(166, 121, 0, level, fluid.c, fluid.ink, false, .48),
+            react_1.default.createElement("polygon", { points: quad(166, 121, level).join(' '), stroke: fluid.ink, strokeWidth: "2", fill: fluid.c, fillOpacity: ".51" }),
+            (0, workshop_1.seq)(3).map(i => react_1.default.createElement("path", { key: i, d: line(project(-140 + i * 11, level, 72 + i * 9), project(-78, level, 72 + i * 9)), stroke: "white", strokeWidth: "2.5", opacity: ".8" }))),
+        react_1.default.createElement("g", { onClick: () => selectPart(0), style: { cursor: 'pointer' } },
+            walls(edge / 2, edge / 2, bottom, edge, [skin[1], skin[2]], '#343242', true, 1, 2.4),
+            (0, workshop_1.seq)(4).map(i => front(i) && react_1.default.createElement("g", { key: i, transform: plane(top[(i + 1) % 4], top[i], low[(i + 1) % 4]) },
+                s < 2 && react_1.default.createElement("rect", { width: "100", height: "100", fill: "url(#grain13)" }),
+                react_1.default.createElement("path", { d: "M4 4H96V96H4Z", fill: "none", stroke: "#fff", strokeWidth: "2", opacity: ".5" }),
+                react_1.default.createElement("rect", { x: "21", y: "37", width: "58", height: "26", rx: "4", fill: "#fff8df", stroke: "#3c3743", strokeWidth: "1.5" }),
+                react_1.default.createElement("text", { x: "50", y: "50", fill: "#263650", fontSize: "15" },
+                    m,
+                    " g"))),
+            react_1.default.createElement("polygon", { points: top.join(' '), stroke: "#343242", strokeWidth: "2.5", fill: skin[0] }),
+            s < 2 && react_1.default.createElement("polygon", { points: top.join(' '), fill: "url(#grain13)" }),
+            partial > 0 && walls(edge / 2, edge / 2, bottom, edge * partial, fluid.c, fluid.ink, true, .35, 1)),
+        react_1.default.createElement("g", { pointerEvents: "none" },
+            walls(166, 121, 0, level, 'url(#fluid13)', fluid.ink, true, .78, 1.6),
+            walls(166, 121, 0, 245, '#ebffff', '#395970', true, .07, 2.4),
+            react_1.default.createElement("polygon", { points: quad(166, 121, 245).join(' '), stroke: "#395970", strokeWidth: "2.7", fill: "none" }),
+            react_1.default.createElement("polygon", { points: quad(161, 116, 241).join(' '), stroke: "#78949b", strokeWidth: "1.2", fill: "none" }),
+            (0, workshop_1.seq)(4).map(i => front(i) && react_1.default.createElement("g", { key: i, transform: plane(quad(166, 121, 245)[i], quad(166, 121, 245)[(i + 1) % 4], quad(166, 121, 0)[i]) },
+                react_1.default.createElement("path", { stroke: "white", fill: "none", strokeWidth: "1.5", opacity: ".86", d: "M3 3H97V96M5 7V91M7 9V47" }),
+                (0, workshop_1.seq)(20).map(j => react_1.default.createElement("path", { key: j, d: 'M94 ' + (91 - j * 4.25) + 'h' + (j % 5 === 0 ? -9 : -4), fill: "none", stroke: "#1e4d62", strokeWidth: ".7" })),
+                react_1.default.createElement("path", { d: "M1 98H99", stroke: "white", strokeWidth: "1.1" })))),
+        labels && !forces && fall === 1 && react_1.default.createElement(react_1.default.Fragment, null,
+            react_1.default.createElement(Call, { x: 26, y: 44, to: high, title: exports.samples[s].name, value: m + ' גרם', go: () => selectPart(0) }),
+            react_1.default.createElement(Call, { x: 548, y: 74, to: project(110 * C, level, -110 * S), title: fluid.name, value: fluid.rho + ' גרם למ״ל', go: () => selectPart(1) }),
+            react_1.default.createElement(Call, { x: 24, y: 385, to: project(-95 * C, 0, 95 * S), title: "\u05E0\u05E4\u05D7 \u05E0\u05D5\u05D6\u05DC \u05E9\u05E0\u05D3\u05D7\u05E7", value: (0, workshop_1.num)(info.displaced) + ' מ״ל', go: () => selectPart(2) }),
+            react_1.default.createElement(Call, { x: 551, y: 369, to: project(edge * .43 * C, bottom + edge * partial, edge * -.43 * S), title: "\u05D7\u05DC\u05E7 \u05E9\u05E7\u05D5\u05E2", value: (0, workshop_1.num)(info.ratio * 100) + '%', go: () => selectPart(2) })),
+        forces && fall === 1 && react_1.default.createElement("g", { pointerEvents: "none" },
+            arrow(mid[0] - 30, mid[1], unit * massForce, '#bc4333', (0, workshop_1.num)(massForce) + ' N ↓'),
+            arrow(mid[0] + 30, mid[1], -unit * liftForce, '#00766c', (0, workshop_1.num)(liftForce) + ' N ↑'),
+            info.state === 'שוקעת' && fall === 1 && arrow(mid[0] + 123, project(0, 0, 0)[1], -unit * (massForce - liftForce), '#605198', (0, workshop_1.num)(massForce - liftForce) + ' N ↑')));
+}
+
+};
+modules["./workshop"]=function(exports,require){
+"use strict";
+var __createBinding = (this && this.__createBinding) || (Object.create ? (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    var desc = Object.getOwnPropertyDescriptor(m, k);
+    if (!desc || ("get" in desc ? !m.__esModule : desc.writable || desc.configurable)) {
+      desc = { enumerable: true, get: function() { return m[k]; } };
+    }
+    Object.defineProperty(o, k2, desc);
+}) : (function(o, m, k, k2) {
+    if (k2 === undefined) k2 = k;
+    o[k2] = m[k];
+}));
+var __setModuleDefault = (this && this.__setModuleDefault) || (Object.create ? (function(o, v) {
+    Object.defineProperty(o, "default", { enumerable: true, value: v });
+}) : function(o, v) {
+    o["default"] = v;
+});
+var __importStar = (this && this.__importStar) || (function () {
+    var ownKeys = function(o) {
+        ownKeys = Object.getOwnPropertyNames || function (o) {
+            var ar = [];
+            for (var k in o) if (Object.prototype.hasOwnProperty.call(o, k)) ar[ar.length] = k;
+            return ar;
+        };
+        return ownKeys(o);
+    };
+    return function (mod) {
+        if (mod && mod.__esModule) return mod;
+        var result = {};
+        if (mod != null) for (var k = ownKeys(mod), i = 0; i < k.length; i++) if (k[i] !== "default") __createBinding(result, mod, k[i]);
+        __setModuleDefault(result, mod);
+        return result;
+    };
+})();
+Object.defineProperty(exports, "__esModule", { value: true });
+exports.num = exports.seq = void 0;
+exports.Q = Q;
+exports.Choices = Choices;
+exports.ExplainSteps = ExplainSteps;
+exports.Die = Die;
+exports.Cube = Cube;
+exports.NewArt = NewArt;
+exports.Cart = Cart;
+const react_1 = __importStar(require("react"));
+const seq = (n) => Array.from({ length: n }, (_, i) => i);
+exports.seq = seq;
+const num = (n) => +(n.toFixed(2));
+exports.num = num;
+function Q(title, options, correct, hint, why) { return { title, options, correct, hint, why }; }
+function Choices({ items, value, on, label = 'בחירה' }) {
+    return react_1.default.createElement("div", { className: "pick13", role: "group", "aria-label": label }, items.map((s, i) => react_1.default.createElement("button", { key: i, "aria-pressed": value === i, onClick: () => on(i) }, s)));
+}
+function ExplainSteps({ steps, draw }) {
+    const [s, set] = (0, react_1.useState)(0);
+    return react_1.default.createElement("div", { className: "split panel science newLab" },
+        react_1.default.createElement("div", { className: "controls" },
+            react_1.default.createElement("b", { className: "sub13" },
+                "\u05E9\u05DC\u05D1 ",
+                s + 1,
+                " \u05DE\u05EA\u05D5\u05DA ",
+                steps.length),
+            react_1.default.createElement("h2", null, steps[s][0]),
+            react_1.default.createElement("p", null, steps[s][1]),
+            react_1.default.createElement("div", { className: "note" }, steps[s][2]),
+            react_1.default.createElement("div", { className: "gActions" },
+                react_1.default.createElement("button", { className: "soft", disabled: !s, onClick: () => set(s - 1) }, "\u05D4\u05E7\u05D5\u05D3\u05DD"),
+                react_1.default.createElement("button", { className: "primary", onClick: () => set((s + 1) % steps.length) }, s === steps.length - 1 ? 'מהתחלה' : 'הבא'))),
+        react_1.default.createElement("div", { className: "board", key: s }, draw(s)));
+}
+function Die({ n, x = 0, y = 0, size = 74, blue = false }) {
+    const dots = [[4], [0, 8], [0, 4, 8], [0, 2, 6, 8], [0, 2, 4, 6, 8], [0, 2, 3, 5, 6, 8]][n - 1];
+    return react_1.default.createElement("g", { transform: 'translate(' + x + ' ' + y + ') scale(' + size / 80 + ')', strokeWidth: "2.5", stroke: blue ? '#1455aa' : '#b43d49' },
+        react_1.default.createElement("rect", { y: "6", width: "80", height: "80", rx: "17", fill: blue ? '#419aff' : '#ff8576' }),
+        react_1.default.createElement("rect", { width: "80", height: "80", rx: "17", fill: blue ? '#ebf7ff' : '#fff5eb' }),
+        react_1.default.createElement("path", { d: "M6 23Q6 6 23 6H60", stroke: "#fff", strokeWidth: "5", fill: "none", strokeLinecap: "round" }),
+        dots.map(i => react_1.default.createElement("circle", { key: i, cx: 19 + 21 * (i % 3), cy: 19 + 21 * Math.floor(i / 3), r: "7.2", stroke: "none", fill: blue ? '#206cd4' : '#ef4654' })));
+}
+function Cube({ n = 3, size = 140, depth = n }) {
+    const d = size / n;
+    return react_1.default.createElement("g", { strokeWidth: "1.65", strokeLinejoin: "round" },
+        (0, exports.seq)(n).flatMap(i => (0, exports.seq)(n).map(j => react_1.default.createElement("rect", { key: i + 'f' + j, x: i * d, y: -j * d - d, width: d, height: d, fill: "#90ccff", stroke: "#2664b7" }))),
+        react_1.default.createElement("g", { transform: 'translate(0 ' + (-size) + ') matrix(1 0 .56 -.32 0 0)' }, (0, exports.seq)(n).flatMap(i => (0, exports.seq)(depth).map(j => react_1.default.createElement("rect", { key: i + 'u' + j, x: i * d, y: j * d, width: d, height: d, fill: "#a4f1d7", stroke: "#207e7b" })))),
+        react_1.default.createElement("g", { transform: 'translate(' + size + ' 0) matrix(.56 -.32 0 1 0 0)' }, (0, exports.seq)(depth).flatMap(i => (0, exports.seq)(n).map(j => react_1.default.createElement("rect", { key: i + 's' + j, x: i * d, y: -j * d - d, width: d, height: d, fill: "#a991f9", stroke: "#6546b0" })))));
+}
+function NewArt({ id }) {
+    if (id === 'dimensions')
+        return react_1.default.createElement("g", { transform: "translate(78 183)" },
+            react_1.default.createElement("ellipse", { cx: "92", cy: "-12", rx: "123", ry: "23", fill: "#b1d6eb" }),
+            react_1.default.createElement("g", { className: "lift13" },
+                react_1.default.createElement(Cube, { size: 117 })),
+            react_1.default.createElement("path", { d: "M-25 -92V15H80m-110 -100 5 -9 5 9M70 10l10 5 -10 5", stroke: "#365583", strokeWidth: "3", fill: "none" }),
+            react_1.default.createElement("circle", { cx: "-25", cy: "15", r: "7", fill: "#ef6152" }));
+    if (id === 'chance')
+        return react_1.default.createElement("g", null,
+            react_1.default.createElement("ellipse", { cx: "169", cy: "182", rx: "112", ry: "16", fill: "#f4cc9b" }),
+            react_1.default.createElement("g", { className: "lift13" },
+                react_1.default.createElement("g", { transform: "translate(52 84) rotate(-16)" },
+                    react_1.default.createElement(Die, { n: 5, size: 104 })),
+                react_1.default.createElement("g", { transform: "translate(182 56) rotate(16)" },
+                    react_1.default.createElement(Die, { n: 2, size: 102, blue: true }))),
+            react_1.default.createElement("path", { d: "M73 48L61 31M60 60L42 54M280 145l15 5", fill: "none", stroke: "#ee9536", strokeWidth: "6", strokeLinecap: "round" }));
+    if (id === 'loop')
+        return react_1.default.createElement("g", { strokeLinecap: "round" },
+            react_1.default.createElement("path", { d: "M43 193V57M66 194V98M90 194V139M166 195l23 -85 30 85", fill: "none", stroke: "#7795b0", strokeWidth: "6" }),
+            react_1.default.createElement("path", { d: "M28 195H313", stroke: "#77c5a8", strokeWidth: "9" }),
+            [11, 5].map(w => react_1.default.createElement("path", { key: w, d: "M29 44 C70 44 80 181 171 181 A65 65 0 1 0 170.9 181 H310", fill: "none", stroke: w === 11 ? '#34396f' : '#ffae39', strokeWidth: w })),
+            react_1.default.createElement("g", { className: "lift13", transform: "translate(65 74) rotate(55)" },
+                react_1.default.createElement(Cart, null)));
+    return react_1.default.createElement("g", { transform: "translate(0 3)" },
+        react_1.default.createElement("path", { d: "M52 71L174 38 284 74 160 111Z", fill: "#fafdff", stroke: "#436e88", strokeWidth: "3" }),
+        react_1.default.createElement("path", { d: "M52 71L160 111 284 74V172L160 212 52 170Z", fill: "#c4f1ff", stroke: "#436e88", strokeWidth: "3" }),
+        react_1.default.createElement("path", { d: "M52 106L174 71 284 107 160 146Z", fill: "#47ccde" }),
+        react_1.default.createElement("g", { className: "lift13", transform: "translate(125 136)" },
+            react_1.default.createElement(Cube, { n: 1, size: 60 })),
+        react_1.default.createElement("path", { d: "M52 106L160 146 284 107V172L160 212 52 170Z", fill: "#208ebd", opacity: ".47" }),
+        react_1.default.createElement("path", { d: "M160 111V212M65 116v43M78 126v20", stroke: "white", strokeWidth: "4" }));
+}
+function Cart() {
+    return react_1.default.createElement("g", { stroke: "#482a53", strokeWidth: "2.4", strokeLinejoin: "round" },
+        react_1.default.createElement("path", { d: "M-15 -17V-29Q-6 -31 -5 -16M4 -17V-29Q13 -31 14 -16", fill: "#ffcb43" }),
+        react_1.default.createElement("path", { d: "M-23 -19H24L19 -5H-18Z", fill: "#ff665c" }),
+        react_1.default.createElement("path", { d: "M-16 -14H16", stroke: "#ffdf9c", strokeWidth: "3" }),
+        [-12, 12].map(x => react_1.default.createElement("circle", { key: x, cx: x, cy: "-4", r: "4", fill: "white" })));
+}
+
+};
 require("./main");})();</script></body></html>
+

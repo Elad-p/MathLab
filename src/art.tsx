@@ -1,3 +1,4 @@
+import {NewArt} from './workshop'
 import {FloatArt,RideArt} from './scenes'
 import React from 'react'
 export function Logo(){return <svg width="51" viewBox="0 0 56 54" aria-hidden="true"><g transform="rotate(-10 27 26)" stroke="#9b5c03" strokeWidth="2.5" strokeLinejoin="round"><path d="M7 6Q7 1 11 5L49 44Q52 48 46 48H10Q7 48 7 45Z" fill="#ffcf33"/><path fill="white" d="M18 26V38H30Z"/><path d="M14 48v-5m6 5v-3m6 3v-5m6 5v-3m6 3v-5"/></g><path d="M35 12l2-8m5 13 7-6m-3 13 8-1" fill="none" stroke="#7740ef" strokeWidth="4" strokeLinecap="round"/></svg>}
@@ -29,7 +30,7 @@ export function Stack({x,n,i,h=23,w=41}){
  <circle cy={h/2+1} r={h*.22} fill={edge} opacity=".48"/></g>)}</g>
 }
 export function Art({id}){return <svg viewBox="0 0 340 238" aria-hidden="true" className="art">
- {id==='density'?<FloatArt/>:id==='motion'?<RideArt/>:id==='gauss'?<g transform="translate(47 55)">
+ {['dimensions','chance','loop','archimedes'].includes(id)?<NewArt id={id}/>:id==='density'?<FloatArt/>:id==='motion'?<RideArt/>:id==='gauss'?<g transform="translate(47 55)">
  <ellipse cx="123" cy="156" rx="137" ry="9" fill="#bed4fa" opacity=".5"/>
  {Array.from({length:6},(_,i)=><g key={i} transform={'translate('+i*41+' 0)'}>
  {Array.from({length:7},(_,j)=>{

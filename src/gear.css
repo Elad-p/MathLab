@@ -1,0 +1,121 @@
+/* The engineering notebook */
+.gears{--bg:#fff1d6;--dot:#f1d5ad}
+.planet20{width:2.1em;min-width:38px}
+.card:is(:hover,:focus-visible) .ccw20{animation:gSpin 7.5s linear infinite}
+.card:is(:hover,:focus-visible) .cw20{animation:gSpin 2.5s linear reverse infinite}
+@keyframes gSpin{to{transform:rotate(-360deg)}}
+.gearLab{--navy:#132746;--blue:#243d67;--teal:#008e89;--paper:#fff8ea;--edge:#b6a583;--tone:#0caca3;--light:#def9ed;
+ display:grid;grid-template-rows:clamp(66px,9vh,92px) minmax(476px,1fr) clamp(113px,17vh,174px);gap:10px;height:100dvh;min-height:fit-content;padding:10px;max-width:2100px;margin:0 auto;color:var(--navy);background:#f4ebd9;font:18px/1.35 Arial,"Segoe UI",sans-serif}
+.gearLab button{font:inherit;font-weight:700;border-radius:10px;color:inherit;gap:7px;padding:7px 9px}
+.gearLab button:disabled{opacity:.36}
+.gearLab button:focus-visible{outline-offset:1px;outline:3px solid #00a6a2}
+.gearTop,.gearStage,.gearSide,.gearShelf{background:var(--paper);border:1.5px solid var(--blue);border-radius:16px;box-shadow:0 2px 0 #3c2d1618}
+.gearTop{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 clamp(12px,1.55vw,28px);gap:14px}
+.gearTop .gearBrand{font-size:clamp(22px,2.08vw,36px);letter-spacing:-1.1px;font-weight:900;justify-self:start;padding:0;white-space:nowrap}
+.gearTop nav{height:100%;gap:clamp(4px,1.5vw,36px)}
+.gearTop nav button{font-size:clamp(18px,1.55vw,28px);color:var(--navy);padding-inline:clamp(12px,1.5vw,32px);border-radius:0}
+.gearTop nav button:hover,.gearLab .gWhich:hover{background:#e7f6ef}
+.gearTop nav button[aria-current]:after{right:12%;width:76%;background:#0eb1a6;height:5px;border-radius:4px;bottom:5px}
+.gearTop nav button+button:before{position:absolute;content:"";height:35%;border-right:1px solid #8e8a83;right:clamp(-18px,-.75vw,-2px)}
+.gearUtilities{display:flex;justify-self:end;gap:10px;direction:ltr}
+.gearLab .gTool,.gOps button,.gPager button,.gearLab .gStepper{background:linear-gradient(#fffdf6,#fff4e2);border:1.4px solid #b4a68d;box-shadow:inset 0 1.5px 1px white,0 2px 2px #47391724}
+.gearLab .gTool{min-width:44px;min-height:40px}
+.gearLab .gTool:hover,.gearLab .gPager button:hover,.gearLab .gOps button:hover,.gearPart:hover{border-color:#087c81;box-shadow:0 2px 5px #188e852e}
+.gearLab .gTool[aria-pressed=true],.gearLab .gOps button[aria-pressed=true]{background:#d2f5ea;color:#075c60;border-color:#54b6a7}
+.gearMain{display:grid;grid-template-columns:minmax(330px,29.3%) minmax(0,1fr);gap:10px;min-height:0}
+.gearStage{grid-area:1/2;position:relative;overflow:hidden;isolation:isolate;direction:ltr;min-width:0;background:linear-gradient(30deg,transparent 49%,#bd996e38 50%,transparent 51%) center/56px 32px,linear-gradient(-30deg,transparent 49%,#bd996e38 50%,transparent 51%) center/56px 32px,radial-gradient(#fffaf0,#f9eacf)}
+.gCross,.gRuler{pointer-events:none;position:absolute}
+.gCross{inset:12px;background:linear-gradient(#55697a,#55697a) 0 9px/20px 1px,linear-gradient(#55697a,#55697a) 9px 0/1px 20px,linear-gradient(#55697a,#55697a) 100% 9px/20px 1px,linear-gradient(#55697a,#55697a) right 9px top 0/1px 20px,linear-gradient(#55697a,#55697a) left 0 bottom 9px/20px 1px,linear-gradient(#55697a,#55697a) left 9px bottom 0/1px 20px,linear-gradient(#55697a,#55697a) right 0 bottom 9px/20px 1px,linear-gradient(#55697a,#55697a) right 9px bottom 0/1px 20px;background-repeat:no-repeat}
+.gRuler{top:17%;bottom:17%;left:6px;width:14px;border-left:1px solid #5e7383;opacity:.73;background:repeating-linear-gradient(#5e7383 0 1px,transparent 1px 10px) 0 0/6px 100% no-repeat,repeating-linear-gradient(#5e7383 0 1px,transparent 1px 50px)}
+.gearStage canvas{display:block;width:100%;height:calc(100% - 46px);position:absolute;top:0;left:0;touch-action:none;cursor:grab}
+.gearStage canvas:active{cursor:grabbing}
+.gearStage .gearTag{position:absolute;z-index:2;transform:translateX(-50%);background:#fffaf0;display:grid;gap:0;border:1.6px solid currentColor;padding:4px 10px;min-width:112px;line-height:1.1;direction:rtl;box-shadow:0 2px 3px #7058391c}
+.gearStage .gearTag:active{transform:translateX(-50%)}
+.gearTag b{font-size:21px;display:flex;justify-content:center;align-items:baseline;gap:5px}
+.gearTag small{font-size:15px}
+.gearTag span{font-size:13px;margin-top:2px;font-weight:500;color:#46546b}
+.gearTag i{position:absolute;left:50%;top:100%;height:18px;border-left:1.6px dashed #18395c;transform-origin:top;pointer-events:none}
+.gearTag i:after{content:'';position:absolute;bottom:-3px;left:-6px;border-radius:50%;border:2px solid white;background:#09b3a6;width:8px;height:8px;box-shadow:0 0 0 1px #164d6d66}
+.gearStage .gearTag[aria-pressed=true],.gearStage .gearTag.dropping{border-color:#008e89;box-shadow:0 0 0 2px #38cabe40,0 3px 6px #1c353519}
+.gearCam{position:absolute;bottom:11px;display:flex;gap:5px;align-items:center;left:50%;transform:translateX(-50%)}
+.gearCam s{height:24px;border-right:1px solid #948672;margin-inline:3px}
+.gearCam .gTool{padding:5px;min-height:37px;min-width:40px;border-radius:8px}
+.gearNotice{position:absolute;bottom:66px;left:50%;transform:translateX(-50%);width:max-content;max-width:92%;pointer-events:none;text-align:center;border-radius:10px;background:#14274bf0;color:white;padding:7px 14px;font-size:16px;direction:rtl}
+.gearSide{grid-area:1/1;display:flex;flex-direction:column;justify-content:space-evenly;padding:clamp(12px,1.4vw,26px);gap:clamp(8px,1.25vh,19px);min-width:0;background:linear-gradient(120deg,#fff9ed,#fff5e4)}
+.gearIntro h1{font-size:clamp(32px,3.1vw,56px);margin:0;letter-spacing:-1.5px}
+.gearIntro p{font-size:clamp(19px,1.6vw,30px);font-weight:bold;margin-top:4px}
+.gearRows{border-block:1px solid var(--edge);padding-block:5px;display:grid;gap:4px}
+.gearRow,.gOps,.gRun,.gPager,.gSpeed>span{display:flex;align-items:center;gap:8px;justify-content:space-between}
+.gearRow{border-radius:9px;padding:2px 3px;gap:3px;border:1px solid transparent}
+.gearRow[data-selected=true]{background:#028e8410;border-color:#449d994d}
+.gearRow .gWhich{font-size:clamp(16px,1.29vw,23px);padding:1px 0;gap:3px;white-space:nowrap}
+.gWhich svg{width:clamp(34px,3.6vw,66px)}
+.gStepper{display:flex;align-items:center;justify-content:space-between;border-radius:8px;overflow:hidden;font-size:clamp(19px,1.55vw,26px);flex-basis:43%;min-width:116px}
+.gStepper b{min-width:2em;text-align:center;border-inline:1px solid #ccbfaa}
+.gearLab .gStepper button{flex:1;padding:3px 4px;line-height:1.25;border-radius:0}
+.gStepper button:hover{background:#e5f8f2}
+.gSpeed,.gFixed{font-weight:700;font-size:clamp(17px,1.35vw,24px)}
+.gSpeed small{color:#526479;font-size:.78em;font-weight:400;margin-right:5px}
+.gSpeed>span{margin-top:5px;gap:14px}
+.gSpeed output{min-width:2.9em;font-size:1.08em;line-height:1.45;padding:0 8px;text-align:center;color:var(--navy);border:1.5px solid var(--blue);border-radius:7px;background:#fffdf7}
+.gSpeed input[type=range]{width:0;flex:1;--rail:linear-gradient(to right,#00aea6 var(--p),#d8d5cc var(--p))}
+.gRatio{display:grid;grid-template-columns:auto 1fr;padding:6px 14px;align-items:center;border-radius:10px;background:linear-gradient(120deg,#cff2e8,#edfff3);border:1.4px solid #339d94}
+.gRatio b{font-size:clamp(25px,2.7vw,46px);text-align:left;line-height:1.35}
+.gRatio strong{font-size:clamp(17px,1.4vw,25px)}
+.gRatio small{grid-column:span 2;font-size:15px;text-align:center;color:#0d6059}
+.gOps{gap:6px}
+.gOps button{font-size:clamp(13px,1vw,18px);gap:4px;padding:8px 2px;flex:1 1 auto;white-space:nowrap;min-height:38px}
+.gRun .gPrimary{flex:1;color:white;border:1px solid #191367;background:linear-gradient(#4138c2,#231983);box-shadow:inset 0 2px 3px #ffffff44,0 3px 0 #170f5d;min-height:clamp(45px,6.2vh,72px);font-size:clamp(20px,1.7vw,28px);gap:12px}
+.gRun .gPrimary:hover{filter:brightness(1.15)}
+.gRun .gTool{align-self:stretch;aspect-ratio:1;border-color:var(--blue);min-width:50px}
+.gStep{font-size:14px;color:#0c787b;font-weight:bold}
+.gearGuide h2{font-size:clamp(21px,1.7vw,30px);margin:2px 0 5px}
+.gearGuide p{font-size:clamp(16px,1.14vw,20px);line-height:1.35}
+.gGuide b{font-weight:900}
+.gPager{margin-top:9px}
+.gPager button{font-size:15px;padding:5px 14px;min-height:33px;border-radius:7px}
+.gPager button:last-child{background:#146e70;color:white;border-color:#135f5f;box-shadow:none}
+.gHint{padding-top:5px;color:#815416}
+.gearShelf{display:grid;grid-template-columns:1.32fr repeat(6,1fr);gap:clamp(6px,.78vw,17px);padding:clamp(8px,1vh,13px) clamp(9px,1vw,20px);align-items:stretch}
+.gearShelf>div{align-self:center;padding:0 .5vw}
+.gearShelf h3{font-size:clamp(19px,1.6vw,29px);margin:0 0 4px}
+.gearShelf p{font-size:clamp(14px,1.1vw,19px);color:#455266}
+.gearShelf .gearPart{border:1px solid #bbac97;background:linear-gradient(#fff8e9,#ffefda);display:flex;flex-direction:column;gap:1px;min-height:0;min-width:0;padding:3px 2px;box-shadow:inset 0 3px 7px #50330a12;border-radius:13px;cursor:grab;font-size:clamp(14px,1vw,18px)}
+.gearPart svg{max-height:calc(100% - 22px);width:min(96%,150px);filter:drop-shadow(2px 4px 2px #44281729);transition:transform .18s;pointer-events:none}
+.gearPart:hover svg{transform:translateY(-3px)}
+.gearPart[aria-pressed=true]{background:#dcf6e8;border-color:var(--teal);box-shadow:inset 0 0 0 1.8px var(--teal)}
+@media(min-width:901px){
+.gearLab:has(.gearGuide){height:auto;min-height:100dvh;grid-template-rows:clamp(66px,9vh,92px) minmax(min-content,1fr) clamp(113px,17vh,174px)}
+.gearLab:has(.gearGuide) .gearMain{min-height:560px}
+.gearLab:has(.gearGuide) .gearSide{gap:8px;padding:12px 16px}
+.gearLab:has(.gearGuide) .gWhich svg{max-width:42px}
+}
+@media(min-width:901px) and (max-height:785px){
+.gearLab{gap:7px;padding:7px;grid-template-rows:60px minmax(471px,1fr) 110px}
+.gearSide{gap:7px;padding:11px 14px}.gearIntro h1{font-size:34px}.gearIntro p{font-size:19px}.gRatio b{font-size:28px}.gearRow .gWhich svg{width:42px}.gSpeed>span{margin-top:2px}.gRatio{padding-block:4px}
+.gearLab:has(.gearGuide) .gearMain{min-height:490px}.gearLab:has(.gearGuide) .gearSide{gap:6px}
+}
+@media(max-width:900px){
+.gearLab{height:auto;min-height:100dvh;grid-template-rows:auto auto auto;gap:7px;padding:7px}
+.gearTop{grid-template-columns:1fr auto;gap:0 8px;padding:6px 10px 0}.gearTop nav{grid-area:2/1/3/3;justify-self:stretch;justify-content:center;height:44px}.gearTop nav button{font-size:17px;flex:1;padding-inline:2px}
+.gearTop .gearBrand{font-size:22px}.gearUtilities{gap:5px}.gearUtilities .gTool{min-width:36px;min-height:34px;padding:5px}
+.gearMain{display:flex;flex-direction:column;gap:7px}
+.gearStage{height:clamp(286px,72vw,490px)}
+.gearSide{display:grid;grid-template-columns:1fr 1fr;gap:9px 14px;align-items:center;padding:14px}
+.gearRows{grid-area:1/2/3/3}.gearGuide{grid-column:1/-1}.gearSide:has(.gearGuide) .gearRows{grid-area:auto;grid-row:span 2}
+.gearShelf{grid-template-columns:repeat(6,1fr)}.gearShelf>div{grid-column:1/-1;display:flex;align-items:baseline;gap:10px}.gearShelf .gearPart{height:98px}
+.gearCam{bottom:7px}.gearTag b{font-size:17px}.gearStage .gearTag{min-width:81px;padding:3px 4px}.gearTag span{font-size:12px}
+}
+@media(max-width:670px){
+.gearSide{display:flex;gap:9px;align-items:stretch;padding:12px}
+.gearSide .gearIntro{display:flex;align-items:baseline;justify-content:space-between;gap:4px}.gearIntro h1{font-size:25px;letter-spacing:-1px}.gearIntro p{font-size:16px}
+.gearSide .gearRows{gap:1px;padding:3px 0}.gearRow .gWhich{font-size:17px}.gWhich svg{width:41px}
+.gSpeed{display:flex;align-items:center;gap:12px;font-size:15px}.gSpeed small{display:none}.gSpeed>span{flex:1;margin:0;gap:9px}
+.gearCam{gap:4px}.gearCam .gTool{min-width:35px;min-height:34px;padding:5px}.gearCam s{margin-inline:1px}
+.gearShelf{grid-template-columns:repeat(3,1fr)}.gearShelf .gearPart{height:85px}.gearShelf p{font-size:14px}
+.gearShelf h3{white-space:nowrap}.gearNotice{font-size:14px;bottom:50px}
+.gRatio{padding:3px 11px}.gRatio b{font-size:24px}.gRun .gPrimary{min-height:42px}
+.gearStage canvas{height:calc(100% - 38px)}.gearTop nav button{font-size:16px}.gCross{inset:6px;opacity:.46}.gRuler{width:7px;opacity:.38}
+}
+@media(max-width:380px){.gOps button{font-size:12px}.gearTop .gearBrand{font-size:19px}.gearSide .gearIntro p{font-size:14px}.gearCam .gTool{min-width:32px;padding:3px}.gearCam{gap:2px}.gRatio small{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.gearLab *,.card .cw20,.card .ccw20{transition:none!important;animation:none!important}}
